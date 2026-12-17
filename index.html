@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f4faf9,#061a1d);--ink:light-dark(#10282b,#ecf6f4);--mut:light-dark(#4b666a,#9dbdbb);--card:light-dark(#ffffff,#0e3036);--line:light-dark(#d4e4e2,#22505a);--teal:#0b464d;--acc:#ff5a3c;--sun:#ffc83d;--ok:#16a06a;--bad:#e23b3b}
+:root{color-scheme:light dark;--bg:light-dark(#f6f1ff,#120726);--ink:light-dark(#1d1033,#f3eeff);--mut:light-dark(#6b5b8a,#b9acd9);--card:light-dark(#ffffff,#1f1140);--line:light-dark(#e4d9fb,#3a2670);--teal:#2b1055;--acc:#ff4f79;--sun:#ffd23f;--ok:#16a34a;--bad:#e23b3b}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
@@ -30,7 +30,7 @@ input,textarea,select{min-height:46px;border-radius:12px;border:2px solid var(--
 .hero{background:var(--teal);color:#fff}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:center;padding-block:30px 26px}
 .hero h1{font-size:clamp(42px,6.4vw,70px);color:var(--sun)}
-.hero p{font-size:17px;max-width:50ch;color:#d4ecea;margin:8px 0 16px}
+.hero p{font-size:17px;max-width:50ch;color:#e3d8ff;margin:8px 0 16px}
 .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .hero .bar button{background:#ffffff14;border-color:#ffffff38;color:#fff}
 .hero .bar .pri{background:var(--acc);border-color:var(--acc)}
@@ -50,7 +50,7 @@ input,textarea,select{min-height:46px;border-radius:12px;border:2px solid var(--
    <div class="bar">
     <button class="pri" data-go="players">الفرق والأسماء</button>
     <button class="sun" data-go="room">باركود الجوالات <span class="badge" id="phN" hidden>0</span></button>
-    <button data-go="custom">محتواك الخاص</button>
+    <button data-go="custom">محتواك الخاص (صور ومقاطع)</button>
     <button data-go="settings">الإعدادات</button>
     <button data-go="joinme">أنا لاعب، معي رمز</button>
     <claude-share></claude-share>
@@ -59,11 +59,11 @@ input,textarea,select{min-height:46px;border-radius:12px;border:2px solid var(--
   </div>
   <svg viewBox="0 0 420 300" aria-hidden="true">
    <ellipse cx="210" cy="276" rx="175" ry="14" fill="#00000030"/>
-   <g transform="rotate(-14 140 170)"><rect x="70" y="64" width="140" height="190" rx="18" fill="#fff"/><rect x="70" y="64" width="140" height="74" rx="18" fill="#ff5a3c"/><rect x="70" y="118" width="140" height="20" fill="#ff5a3c"/><circle cx="140" cy="100" r="22" fill="none" stroke="#fff" stroke-width="6"/><path d="M118 100h44M140 78c-9 9-9 35 0 44M140 78c9 9 9 35 0 44" stroke="#fff" stroke-width="4" fill="none"/><text x="140" y="196" font-family="Lalezar" font-size="46" fill="#0b464d" text-anchor="middle">400</text><text x="140" y="232" font-family="Lalezar" font-size="22" fill="#ff5a3c" text-anchor="middle">جغرافيا</text></g>
-   <g transform="rotate(9 270 160)"><rect x="200" y="46" width="140" height="190" rx="18" fill="#ffc83d"/><text x="270" y="110" font-family="Lalezar" font-size="30" fill="#0b464d" text-anchor="middle">هات</text><text x="270" y="146" font-family="Lalezar" font-size="30" fill="#0b464d" text-anchor="middle">الجواب</text><rect x="226" y="170" width="88" height="40" rx="12" fill="#0b464d"/><text x="270" y="198" font-family="Lalezar" font-size="24" fill="#ffc83d" text-anchor="middle">600</text></g>
-   <g transform="rotate(12 360 220)"><rect x="318" y="178" width="76" height="76" rx="16" fill="#fff"/><g fill="#0b464d"><rect x="328" y="188" width="18" height="18"/><rect x="366" y="188" width="18" height="18"/><rect x="328" y="226" width="18" height="18"/><rect x="352" y="212" width="8" height="8"/><rect x="368" y="228" width="8" height="8"/><rect x="380" y="240" width="6" height="6"/></g></g>
-   <g><circle cx="62" cy="62" r="40" fill="#fff" stroke="#ffc83d" stroke-width="8"/><path d="M62 62V36" stroke="#0b464d" stroke-width="6" stroke-linecap="round"/><path d="M62 62l20 10" stroke="#ff5a3c" stroke-width="6" stroke-linecap="round"/></g>
-   <text x="34" y="258" font-family="Lalezar" font-size="52" fill="#ffc83d">ح</text>
+   <g transform="rotate(-14 140 170)"><rect x="70" y="64" width="140" height="190" rx="18" fill="#fff"/><rect x="70" y="64" width="140" height="74" rx="18" fill="#ff4f79"/><rect x="70" y="118" width="140" height="20" fill="#ff4f79"/><circle cx="140" cy="100" r="22" fill="none" stroke="#fff" stroke-width="6"/><path d="M118 100h44M140 78c-9 9-9 35 0 44M140 78c9 9 9 35 0 44" stroke="#fff" stroke-width="4" fill="none"/><text x="140" y="196" font-family="Lalezar" font-size="46" fill="#2b1055" text-anchor="middle">400</text><text x="140" y="232" font-family="Lalezar" font-size="22" fill="#ff4f79" text-anchor="middle">جغرافيا</text></g>
+   <g transform="rotate(9 270 160)"><rect x="200" y="46" width="140" height="190" rx="18" fill="#ffd23f"/><text x="270" y="110" font-family="Lalezar" font-size="30" fill="#2b1055" text-anchor="middle">هات</text><text x="270" y="146" font-family="Lalezar" font-size="30" fill="#2b1055" text-anchor="middle">الجواب</text><rect x="226" y="170" width="88" height="40" rx="12" fill="#2b1055"/><text x="270" y="198" font-family="Lalezar" font-size="24" fill="#ffd23f" text-anchor="middle">600</text></g>
+   <g transform="rotate(12 360 220)"><rect x="318" y="178" width="76" height="76" rx="16" fill="#fff"/><g fill="#2b1055"><rect x="328" y="188" width="18" height="18"/><rect x="366" y="188" width="18" height="18"/><rect x="328" y="226" width="18" height="18"/><rect x="352" y="212" width="8" height="8"/><rect x="368" y="228" width="8" height="8"/><rect x="380" y="240" width="6" height="6"/></g></g>
+   <g><circle cx="62" cy="62" r="40" fill="#fff" stroke="#ffd23f" stroke-width="8"/><path d="M62 62V36" stroke="#2b1055" stroke-width="6" stroke-linecap="round"/><path d="M62 62l20 10" stroke="#ff4f79" stroke-width="6" stroke-linecap="round"/></g>
+   <text x="34" y="258" font-family="Lalezar" font-size="52" fill="#ffd23f">ح</text>
   </svg>
  </div>
 </header>
@@ -84,6 +84,7 @@ input,textarea,select{min-height:46px;border-radius:12px;border:2px solid var(--
 <div id="home">
 <main class="wrap">
  <div class="sec-h"><h2>اختاروا لعبة</h2><span class="mut" id="who"></span></div>
+ <div id="msBan"></div>
  <div class="games" id="games"></div>
 </main>
 </div>
@@ -136,14 +137,12 @@ input,textarea,select{min-height:46px;border-radius:12px;border:2px solid var(--
 <div id="game" hidden>
  <div class="top">
   <div class="wrap">
-   <button data-go="home">رجوع</button>
-   <h2 id="gName"></h2>
-   <span class="pill" id="gRound"></span>
-   <span class="pill" id="gTurn" hidden></span>
-   <span class="tm" id="tmBox" hidden><span class="pill" id="tm">0</span><button id="tmP">إيقاف</button><button id="tmA">+15</button></span>
-   <button data-go="rules">الشرح</button>
-   <button id="undo">تراجع</button>
-   <button data-go="room">الباركود <span class="badge" id="phN2" hidden>0</span></button>
+   <button data-go="home" class="ib" aria-label="رجوع">→</button>
+   <div class="ttl"><h2 id="gName"></h2><span class="sub"><span id="gRound"></span> <span id="gTurn" hidden></span></span></div>
+   <span class="tm" id="tmBox" hidden><span class="pill" id="tm">0</span><button id="tmP" class="ib">إيقاف</button><button id="tmA" class="ib">+15</button></span>
+   <button data-go="room" class="ib wide-only">الباركود <span class="badge" id="phN2" hidden>0</span></button>
+   <button id="undo" class="ib wide-only">تراجع</button>
+   <button data-go="menu" class="ib" aria-label="القائمة">☰</button>
   </div>
   <div class="tbar"><i id="tbar"></i></div>
  </div>
@@ -233,18 +232,90 @@ input,textarea,select{min-height:46px;border-radius:12px;border:2px solid var(--
 .link{font-size:13px;word-break:break-all;direction:ltr;text-align:left;background:var(--card);border-radius:10px;padding:8px}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px}
 </style>
+<style>
+@keyframes pop{from{transform:scale(.94) translateY(6px);opacity:0}to{transform:none;opacity:1}}
+.card,.hjb .cat,.g,.team,.qrc{animation:pop .35s ease both}
+.hjb .cat:nth-child(2){animation-delay:.04s}.hjb .cat:nth-child(3){animation-delay:.08s}.hjb .cat:nth-child(4){animation-delay:.12s}.hjb .cat:nth-child(5){animation-delay:.16s}.hjb .cat:nth-child(6){animation-delay:.2s}
+@keyframes bump{40%{transform:scale(1.45);color:var(--acc)}}
+.sc b.bump,.team h3 span.bump{animation:bump .6s ease}
+.cat .pts button:not(.done):hover{background:var(--sun);border-color:var(--sun);color:#1b1400}
+.flash{position:fixed;inset:0;z-index:30;display:grid;place-items:center;pointer-events:none;animation:fl 1.4s ease forwards}
+.flash b{font-family:Lalezar;font-weight:400;font-size:clamp(46px,10vw,120px);color:#fff;text-shadow:0 4px 30px #0007;text-align:center;padding:0 20px}
+@keyframes fl{0%{opacity:0}12%{opacity:.96}70%{opacity:.96}100%{opacity:0}}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:29;width:100%;height:100%}
+.flag{text-align:center}.flag svg{width:min(100%,420px);height:auto;border-radius:10px;box-shadow:0 8px 28px #0004;border:1px solid #0002}
+.media iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:16px}
+.ropts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ropts div{border-radius:18px;padding:14px 16px;font-size:clamp(18px,2.6vw,26px);font-weight:700;color:#fff;display:flex;gap:12px;align-items:center;min-height:76px}
+.ropts div i{font-style:normal;font-family:Lalezar;font-size:30px;background:#ffffff33;border-radius:10px;min-width:44px;text-align:center}
+.ropts div.no{opacity:.25}.ropts div.yes{outline:5px solid var(--sun);outline-offset:-5px}
+@media(max-width:560px){.ropts{grid-template-columns:1fr}}
+.lead{display:grid;gap:6px;margin-top:12px}.lead div{display:flex;justify-content:space-between;background:var(--bg);border-radius:12px;padding:6px 12px;font-weight:700}
+.msban{background:var(--sun);color:#1b1400;border-radius:18px;padding:12px 16px;margin-bottom:16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-weight:700}
+.msban button{margin-inline-start:auto}
+.mscard{display:grid;gap:10px;margin-top:12px}.mscard>div{background:var(--bg);border-radius:16px;padding:12px;border-inline-start:8px solid var(--c,var(--line))}
+.big-tm{font-family:Lalezar;font-size:clamp(70px,16vw,150px);text-align:center;color:var(--teal);line-height:1}
+</style>
+<canvas id="confetti" hidden></canvas>
+<style>
+.wv{margin:18px 0 6px}
+.wl{display:flex;justify-content:space-between;gap:10px;font-size:19px;margin-bottom:8px}.wl b:first-child{color:#2563eb}.wl b:last-child{color:var(--acc)}
+.wt{position:relative;height:64px;border-radius:18px;background:var(--bg);border:2px solid var(--line);overflow:hidden}
+.wt i{position:absolute;top:0;bottom:0;display:block}
+.wn{position:absolute;top:-2px;bottom:-2px;width:6px;margin-inline-start:-3px;background:var(--ink);border-radius:3px;transition:inset-inline-start .15s}
+#wvR{width:100%;margin-top:12px;min-height:44px;accent-color:var(--acc);padding:0;border:0;background:none}
+.big-btn{min-height:68px!important;min-width:220px;font-size:22px!important;border-radius:20px!important}
+.bomb{width:min(56vw,230px);aspect-ratio:1;margin:8px auto;display:grid;place-items:center}
+.bomb svg{width:100%;height:100%}
+.bomb.tk{animation:tk .14s}
+@keyframes tk{50%{transform:scale(1.07) rotate(-3deg)}}
+.bomb.boom b{font-family:Lalezar;font-weight:400;font-size:clamp(60px,16vw,120px);color:#fff;background:var(--acc);border-radius:50%;width:100%;aspect-ratio:1;display:grid;place-items:center;animation:boom .5s}
+@keyframes boom{0%{transform:scale(.3)}60%{transform:scale(1.2)}}
+.qopts{display:grid;gap:10px;margin-top:8px}
+.qopts div{display:flex;gap:12px;align-items:center;background:var(--bg);border:2px solid var(--line);border-radius:18px;padding:12px 14px;font-size:20px;font-weight:700}
+.qopts i{font-style:normal;font-family:Lalezar;font-size:26px;min-width:1.6em;height:1.6em;border-radius:50%;display:grid;place-items:center;background:var(--sun);color:#1b1400}
+.qopts small{display:block;font-size:14px;color:var(--mut)}
+.qopts .win{border-color:var(--sun);background:light-dark(#fff6d6,#3a2d0b)}
+.hgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.hgs button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px;border-radius:18px;background:var(--bg);min-height:96px}
+.hgs b{font-size:20px}.hgs span{font-family:Lalezar;font-size:30px;color:var(--acc)}.hgs small{font-weight:400;color:var(--mut);font-size:13px}
+.hgs .on{border-color:var(--sun);box-shadow:0 0 0 3px var(--sun)}.hgs .win{background:var(--ok);color:#fff;border-color:var(--ok);opacity:1}.hgs .win span,.hgs .win small{color:#fff}
+.hgs .cow{background:#ff8fab;border-color:#ff8fab;color:#1d1033;opacity:1}
+.cng{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.cng button{min-height:58px;padding:4px;font-size:clamp(13px,2.6vw,19px);border-radius:12px;word-break:break-word}
+.cng button.rv{opacity:1;text-decoration:line-through}
+#player .cng button{min-height:46px;font-size:13px}
+/* أزرار التحكم الثابتة أسفل الشاشة بالجوال */
+@media(max-width:700px){
+ .stage .card>.row.end:last-child{position:sticky;bottom:0;z-index:3;background:var(--card);margin:16px calc(-1*clamp(16px,4vw,32px)) calc(-1*clamp(16px,4vw,32px));padding:10px clamp(16px,4vw,32px);border-top:2px solid var(--line);border-radius:0 0 24px 24px}
+ .stage .card>.row.end:last-child>button{flex:1 1 auto;min-height:52px}
+}
+/* شريط علوي مضغوط */
+.top .wrap{flex-wrap:nowrap;gap:6px}
+.top h2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:clamp(19px,4.6vw,26px)}
+.top .ib{min-width:42px;padding:0 10px;font-size:18px}
+.top .sub{font-size:13px;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .ttl{display:flex;flex-direction:column;margin-inline-end:auto;min-width:0;line-height:1.15}
+@media(max-width:560px){.top .wide-only{display:none}.tm .pill{min-width:48px;font-size:16px}#tmA{display:none}}
+.mnu{display:grid;gap:10px;margin-top:14px}.mnu button{min-height:56px;font-size:18px;text-align:start}
+@media(max-width:700px){.board{padding:8px 12px;gap:6px}.sc{padding:2px 4px 2px 8px;border-radius:12px;font-size:14px}.sc b{font-size:19px}.sc button{min-height:30px;min-width:30px;font-size:16px}}
+</style>
 <div class="ov" id="ov" hidden><div class="md" id="md" role="dialog" aria-modal="true"></div></div>
 
 <style>
 #player{min-height:100vh;background:var(--pc,var(--teal));color:#fff;padding:18px;transition:background .3s}
 #player .pc{background:var(--bg);color:var(--ink);border-radius:24px;padding:20px;max-width:520px;margin:12px auto}
 #player h1{color:var(--sun);font-size:36px;text-align:center}
-#player .who{text-align:center;color:#eaf6f4;font-size:15px;font-weight:700}
-#player .buzz{width:100%;aspect-ratio:1;border-radius:50%;background:var(--acc);color:#fff;font-family:Lalezar;font-size:56px;border:0;box-shadow:0 10px 0 #b83a22}
-#player .buzz:active{transform:translateY(6px);box-shadow:0 4px 0 #b83a22}
+#player .who{text-align:center;color:#efe8ff;font-size:15px;font-weight:700}
+#player .buzz{width:100%;aspect-ratio:1;border-radius:50%;background:var(--acc);color:#fff;font-family:Lalezar;font-size:56px;border:0;box-shadow:0 10px 0 #c2335a}
+#player .buzz:active{transform:translateY(6px);box-shadow:0 4px 0 #c2335a}
 #player .sec{font-family:Lalezar;font-size:clamp(30px,9vw,48px);text-align:center;color:var(--acc);margin:12px 0;line-height:1.2}
 #player .opts button{width:100%}
 #player .opts button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+#player .rbtns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+#player .rbtns button{min-height:58px;font-size:16px}
+#player .rinfo{background:var(--card);border:2px dashed var(--line);border-radius:14px;padding:10px;font-weight:700;margin-bottom:10px}
+#player details{margin-top:12px;background:#ffffff14;border-radius:14px;padding:8px 12px;max-width:520px;margin-inline:auto}
 #player .code-in{font-family:Lalezar;font-size:40px;text-align:center;letter-spacing:8px;direction:ltr;text-transform:uppercase}
 </style>
 <div id="player" hidden></div>
@@ -273,6 +344,11 @@ window.WK_CONFIG = {
 /* محتوى ألعاب الويكند */
 window.D = (() => {
 const I = {
+bomb:'<circle cx="28" cy="38" r="18"/><path d="M40 24l6-6M46 18c2-4 6-4 8-2M50 10v4M56 16h4"/>',
+wave:'<path d="M6 40c6-12 12-12 18 0s12 12 18 0 12-12 18 0"/><path d="M32 12v14M26 20l6 6 6-6"/>',
+laugh:'<circle cx="32" cy="32" r="24"/><path d="M20 36c3 8 21 8 24 0z"/><path d="M22 24l5 3M42 24l-5 3"/>',
+herd:'<circle cx="18" cy="24" r="7"/><circle cx="46" cy="24" r="7"/><circle cx="32" cy="20" r="8"/><path d="M6 50c2-10 22-10 24 0M34 50c2-10 22-10 24 0M18 46c2-12 26-12 28 0"/>',
+key:'<circle cx="20" cy="32" r="10"/><path d="M30 32h28M50 32v8M42 32v6"/>',
 bulb:'<path d="M32 8a16 16 0 0 0-9 29v7h18v-7a16 16 0 0 0-9-29z"/><path d="M25 50h14M27 56h10"/>',
 palm:'<path d="M32 58V28"/><path d="M32 28c-6-8-16-8-22-4M32 28c6-8 16-8 22-4M32 28c-2-10-10-16-18-16M32 28c2-10 10-16 18-16"/><path d="M22 58h20"/>',
 globe:'<circle cx="32" cy="32" r="22"/><path d="M10 32h44M32 10c-8 8-8 36 0 44M32 10c8 8 8 36 0 44"/>',
@@ -298,477 +374,792 @@ star:'<path d="M32 8l7 15 16 2-12 11 3 16-14-8-14 8 3-16L9 25l16-2z"/>',
 mic:'<rect x="24" y="8" width="16" height="28" rx="8"/><path d="M16 30a16 16 0 0 0 32 0M32 46v10M24 56h16"/>'
 };
 const cats = [
-{id:'gen',n:'معلومات عامة',ic:'bulb',col:'#ff5a3c',q:`1|كم يوماً في الأسبوع؟|7
-1|كم شهراً في السنة؟|12
-1|كم ضلعاً للمثلث؟|3
-1|كم عدد حروف اللغة العربية؟|28
-1|ما اللون الناتج من خلط الأزرق والأصفر؟|الأخضر
-1|كم ساعة في اليوم؟|24
-2|كم يوماً في السنة الكبيسة؟|366
-2|كم ثانية في الساعة؟|3600
-2|كم عدد أوراق الشدة بدون الجوكر؟|52
-2|كم مربعاً في رقعة الشطرنج؟|64
-2|ما اسم الشكل الذي له 8 أضلاع؟|المثمن
-2|كم عدد ألوان قوس قزح؟|7
-3|كم ساعة في الأسبوع؟|168
-3|كم يساوي الرقم الروماني L؟|50
-3|كم يساوي الرقم الروماني M؟|1000
-3|ما أكثر لغة لها متحدثون أصليون في العالم؟|الصينية (الماندرين)
-3|كم حجراً في طقم الدومينو العادي؟|28
-3|كم دقيقة في اليوم الواحد؟|1440`},
-{id:'ksa',n:'السعودية',ic:'palm',col:'#13795b',q:`1|ما عاصمة المملكة العربية السعودية؟|الرياض
-1|متى اليوم الوطني السعودي؟|23 سبتمبر
-1|متى يوم التأسيس السعودي؟|22 فبراير
-1|ما لون علم المملكة؟|الأخضر
-1|ما البحر الذي يقع غرب المملكة؟|البحر الأحمر
-1|في أي مدينة تقع الكعبة المشرفة؟|مكة المكرمة
-2|في أي عام توحدت المملكة باسمها الحالي؟|1932
-2|ما عاصمة الدولة السعودية الأولى؟|الدرعية
-2|كم عدد مناطق المملكة الإدارية؟|13
-2|في أي محافظة يقع موقع الحِجر (مدائن صالح)؟|العلا
-2|في أي منطقة تقع مدينة أبها؟|عسير
-2|ما اسم الصحراء الكبيرة في جنوب المملكة؟|الربع الخالي
-3|في أي عام استرد الملك عبدالعزيز الرياض؟|1902
-3|في أي عام تأسست الدولة السعودية الأولى؟|1727
-3|ما أول جامعة تأسست في السعودية؟|جامعة الملك سعود
-3|ما اسم السلسلة الجبلية التي تمتد وسط نجد؟|جبال طويق
+{id:'gen',n:'معلومات عامة',ic:'bulb',col:'#ff3d7f',q:`1|ما عملة اليابان؟|الين
+1|ما اللغة الرسمية في البرازيل؟|البرتغالية
+1|كم يساوي الرقم الروماني L؟|50
+1|كم سنة يرمز لها اليوبيل الذهبي؟|50 سنة
+1|ما المادة الأساسية اللي يُصنع منها الزجاج؟|الرمل (السيليكا)
+1|كم سنة يرمز لها اليوبيل الفضي؟|25 سنة
+1|من مؤلف رواية "البؤساء"؟|فيكتور هوغو
+1|ما الآلة الموسيقية اللي فيها 88 مفتاح؟|البيانو
+2|كم حجراً في طقم الدومينو العادي؟|28
+2|كم يساوي الرقم الروماني M؟|1000
+2|كم سنة يرمز لها اليوبيل الماسي؟|60 سنة
+2|كم عدد اللغات الرسمية في الأمم المتحدة؟|6
+2|من أي دولة أصل رياضة القولف؟|اسكتلندا
+2|متى اليوم العالمي للغة العربية؟|18 ديسمبر
+2|ما أقدم جامعة في العالم ما زالت تعمل حسب غينيس؟|جامعة القرويين في فاس
+2|ما الدولة اللي عاصمتها أعلى عاصمة في العالم عن سطح البحر؟|بوليفيا (لاباز)
+3|ما الدولة اللي فيها أكبر عدد من الأهرامات في العالم؟|السودان
+3|كيف يُكتب الرقم 2000 بالأرقام الرومانية؟|MM
+3|ما اسم الخوف المرضي من الأماكن المغلقة؟|الكلوستروفوبيا
+3|كم عدد الدول اللي لها حدود مع ليبيا؟|6
+3|ما عملة تشاد؟|الفرنك الأفريقي (CFA)
+3|ما اسم الجسر المعلق الياباني اللي يعد من أطول الجسور المعلقة في العالم؟|جسر أكاشي كايكيو
+3|كم سنة يرمز لها اليوبيل البلاتيني؟|70 سنة
+3|من أي مدينة حكم الملك نبوخذ نصر؟|بابل`},
+{id:'ksa',n:'السعودية',ic:'palm',col:'#18b56b',q:`1|في أي عام توحدت المملكة باسمها الحالي؟|1932
+1|ما عاصمة الدولة السعودية الأولى؟|الدرعية
+1|كم عدد مناطق المملكة الإدارية؟|13
+1|في أي محافظة يقع موقع الحِجر (مدائن صالح)؟|العلا
+1|في أي منطقة تقع جزر فرسان؟|جازان
+1|ما اسم السلسلة الجبلية اللي تمتد وسط نجد؟|جبال طويق
+1|في أي منطقة تقع مدينة بريدة؟|القصيم
+1|في أي عام أُطلقت رؤية السعودية 2030؟|2016
+2|في أي عام استرد الملك عبدالعزيز الرياض؟|1902
+2|في أي عام تأسست الدولة السعودية الأولى؟|1727
+2|ما أول جامعة تأسست في السعودية؟|جامعة الملك سعود
+2|ما اسم الحي التاريخي في جدة المسجل في اليونسكو؟|جدة التاريخية (البلد)
+2|في أي عام اكتُشف النفط تجارياً في السعودية؟|1938
+2|ما أكبر منطقة إدارية في المملكة مساحةً؟|المنطقة الشرقية
+2|ما الفن الشعبي السعودي المسجل في اليونسكو اللي يجمع الشعر والطبول والسيوف؟|العرضة
+2|ما المدينة اللي كانت عاصمة الدولة السعودية الثانية؟|الرياض
 3|ما اسم أول بئر نفط تجاري في السعودية؟|بئر الدمام رقم 7 (بئر الخير)
-3|في أي عام اكتُشف النفط تجارياً في السعودية؟|1938`},
-{id:'geo',n:'جغرافيا',ic:'globe',col:'#2563eb',q:`1|ما أكبر محيط في العالم؟|المحيط الهادئ
-1|ما أعلى جبل في العالم؟|إيفرست
-1|في أي قارة تقع مصر؟|أفريقيا
-1|ما أكبر دولة في العالم مساحةً؟|روسيا
-1|ما عاصمة فرنسا؟|باريس
-1|في أي دولة تقع الأهرامات؟|مصر
-2|ما أكبر دولة عربية مساحةً؟|الجزائر
-2|ما أصغر دولة في العالم؟|الفاتيكان
-2|ما أكبر جزيرة في العالم؟|جرينلاند
-2|ما أكبر صحراء حارة في العالم؟|الصحراء الكبرى
-2|ما عاصمة تركيا؟|أنقرة
+3|في أي عام تأسست الدولة السعودية الثانية؟|1824
+3|من مؤسس الدولة السعودية الثانية؟|الإمام تركي بن عبدالله
+3|في أي عام سُجّل الحِجر كأول موقع سعودي في اليونسكو؟|2008
+3|ما اسم الحي الطيني التاريخي في الدرعية المسجل في اليونسكو؟|حي الطريف
+3|في أي عام سقطت الدرعية على يد حملة إبراهيم باشا؟|1818
+3|من آخر أئمة الدولة السعودية الأولى؟|الإمام عبدالله بن سعود
+3|ما المعركة اللي قُتل فيها عبدالعزيز بن متعب بن رشيد عام 1906؟|روضة مهنا`},
+{id:'geo',n:'جغرافيا',ic:'globe',col:'#2f80ff',q:`1|ما أكبر دولة عربية مساحةً؟|الجزائر
+1|ما أصغر دولة في العالم؟|الفاتيكان
+1|ما أكبر جزيرة في العالم؟|جرينلاند
+1|ما عاصمة تركيا؟|أنقرة
+1|ما عاصمة المغرب؟|الرباط
+1|ما المضيق اللي يفصل أوروبا عن أفريقيا؟|مضيق جبل طارق
+1|ما عاصمة كينيا؟|نيروبي
+1|ما عاصمة السنغال؟|داكار
+2|ما عاصمة أستراليا؟|كانبرا
+2|ما عاصمة كندا؟|أوتاوا
+2|ما أكبر بحيرة في العالم؟|بحر قزوين
+2|ما أعمق نقطة معروفة في المحيطات؟|خندق ماريانا
 2|كم عدد الدول الأعضاء في جامعة الدول العربية؟|22
-3|ما أكبر بحيرة في العالم؟|بحر قزوين
-3|ما أعمق نقطة معروفة في المحيطات؟|خندق ماريانا
-3|ما عاصمة أستراليا؟|كانبرا
-3|ما عاصمة كندا؟|أوتاوا
-3|ما الدولة التي لها أكبر عدد من المناطق الزمنية؟|فرنسا
-3|ما أطول سلسلة جبال على اليابسة؟|جبال الأنديز`},
-{id:'his',n:'تاريخ',ic:'column',col:'#9a5b13',q:`1|من أول إنسان مشى على سطح القمر؟|نيل أرمسترونغ
-1|من القائد الذي فتح الأندلس؟|طارق بن زياد
-1|من القائد الذي حرر القدس في معركة حطين؟|صلاح الدين الأيوبي
-1|في أي قرن ميلادي نعيش الآن؟|الحادي والعشرين
-1|من بنى أهرامات الجيزة؟|المصريون القدماء (الفراعنة)
-1|ما عاصمة الدولة العباسية؟|بغداد
-2|في أي عام انتهت الحرب العالمية الثانية؟|1945
-2|من فتح القسطنطينية؟|محمد الفاتح
-2|ما عاصمة الدولة الأموية؟|دمشق
-2|في أي عام بدأت الحرب العالمية الأولى؟|1914
-2|من أول رائد فضاء عربي؟|الأمير سلطان بن سلمان
-2|في أي عام سقط جدار برلين؟|1989
-3|من باني مدينة بغداد؟|أبو جعفر المنصور
-3|في أي عام سقطت غرناطة؟|1492
-3|من أول خليفة أموي؟|معاوية بن أبي سفيان
-3|في أي مدينة كانت مكتبة بيت الحكمة؟|بغداد
-3|من مؤلف كتاب "المقدمة" في علم الاجتماع؟|ابن خلدون
-3|في أي عام ميلادي كانت الهجرة النبوية؟|622`},
-{id:'isl',n:'إسلاميات',ic:'star',col:'#047857',q:`1|كم عدد سور القرآن الكريم؟|114
-1|ما أطول سورة في القرآن؟|البقرة
-1|كم عدد أركان الإسلام؟|5
-1|كم عدد الصلوات المفروضة في اليوم؟|5
-1|من أول مؤذن في الإسلام؟|بلال بن رباح
-1|في أي شهر يصوم المسلمون؟|رمضان
-2|ما أقصر سورة في القرآن؟|الكوثر
-2|ما السورة التي لا تبدأ بالبسملة؟|التوبة
-2|كم جزءاً في القرآن الكريم؟|30
-2|من الصحابي الملقب بالفاروق؟|عمر بن الخطاب
-2|من الصحابي الملقب بسيف الله المسلول؟|خالد بن الوليد
-2|كم عدد أركان الإيمان؟|6
-3|من الصحابي الملقب بذي النورين؟|عثمان بن عفان
-3|من الملقبة بذات النطاقين؟|أسماء بنت أبي بكر
-3|في أي سنة هجرية كانت غزوة بدر؟|2 هـ
-3|من أول شهيدة في الإسلام؟|سمية بنت خياط
-3|ما السورة التي تعدل ثلث القرآن؟|الإخلاص
-3|من الصحابي الذي جمع القرآن في عهد أبي بكر؟|زيد بن ثابت`},
-{id:'sci',n:'علوم',ic:'flask',col:'#7a3cff',q:`1|أي كوكب يلقب بالكوكب الأحمر؟|المريخ
-1|ما الغاز الذي نتنفسه لنعيش؟|الأكسجين
-1|عند كم درجة مئوية يتجمد الماء؟|0
-1|كم حالة شائعة للمادة؟|3 (صلبة وسائلة وغازية)
-1|ما القوة التي تجذب الأشياء نحو الأرض؟|الجاذبية
-1|ما الرمز الكيميائي للماء؟|H2O
-2|ما العملية التي يصنع بها النبات غذاءه؟|البناء الضوئي
-2|ما أصلب مادة طبيعية؟|الألماس
-2|عند كم درجة مئوية يغلي الماء عند سطح البحر؟|100
-2|ما الرمز الكيميائي للذهب؟|Au
-2|ما أخف عنصر في الكون؟|الهيدروجين
-2|ما الغاز الأكثر وفرة في الغلاف الجوي؟|النيتروجين
-3|ما الرمز الكيميائي للحديد؟|Fe
-3|ما العدد الذري للكربون؟|6
-3|ما وحدة قياس المقاومة الكهربائية؟|الأوم
-3|ما وحدة قياس القوة؟|النيوتن
-3|كم تبلغ سرعة الضوء تقريباً؟|300 ألف كم في الثانية
-3|كم الرقم الهيدروجيني pH للماء النقي؟|7`},
-{id:'fb',n:'كرة القدم',ic:'ball',col:'#0f766e',q:`1|من بطل كأس العالم 2022؟|الأرجنتين
-1|أين أقيم كأس العالم 2022؟|قطر
-1|كم لاعباً لكل فريق داخل الملعب؟|11
-1|أي دولة ستستضيف كأس العالم 2034؟|السعودية
-1|كم دقيقة زمن المباراة الأصلي؟|90
-1|ما لون البطاقة التي يُطرد بها اللاعب؟|الحمراء
-2|بكم فازت السعودية على الأرجنتين في مونديال 2022؟|2-1
-2|أي منتخب فاز بأكبر عدد من بطولات كأس العالم؟|البرازيل
-2|في أي مونديال شاركت السعودية لأول مرة؟|مونديال 1994
-2|من سجل هدف السعودية الشهير في مرمى بلجيكا بمونديال 1994؟|سعيد العويران
-2|ما النادي الأكثر فوزاً بدوري أبطال أوروبا؟|ريال مدريد
-2|كم بطاقة صفراء في نفس المباراة تساوي بطاقة حمراء؟|2
-3|كم مرة فاز المنتخب السعودي بكأس آسيا؟|3 مرات
-3|في أي عام أقيم أول كأس عالم؟|1930
-3|أي دولة استضافت أول كأس عالم؟|الأوروغواي
-3|كم متراً تبعد نقطة الجزاء عن خط المرمى؟|11 متراً
-3|كم منتخباً يشارك في كأس العالم 2026؟|48
-3|من الهداف التاريخي لبطولات كأس العالم؟|ميروسلاف كلوزه`},
-{id:'spt',n:'رياضات',ic:'trophy',col:'#c2410c',q:`1|كم لاعباً لكل فريق في كرة السلة داخل الملعب؟|5
-1|كم حلقة في الشعار الأولمبي؟|5
-1|في أي لعبة يقال "كش ملك"؟|الشطرنج
-1|كم شوطاً في مباراة كرة القدم؟|2
-1|ما الرياضة التي تُلعب بمضرب وكرة صفراء صغيرة وشبكة؟|التنس
-1|الحزام الأسود مرتبط بأي رياضة؟|الكاراتيه
-2|كم لاعباً لكل فريق في كرة الطائرة داخل الملعب؟|6
-2|كل كم سنة تقام الألعاب الأولمبية الصيفية؟|4 سنوات
-2|في أي رياضة يقال "هول إن ون"؟|القولف
-2|كم ربعاً في مباراة كرة السلة؟|4
-2|في أي مدينة أقيمت أولمبياد 2024؟|باريس
-2|ما الرياضة التي تستخدم كرة الريشة؟|الريشة الطائرة
-3|كم نقطة لرمية السلة من خارج القوس؟|3
-3|كم طول سباق الماراثون؟|42.195 كم
-3|كم لاعباً لكل فريق في كرة الماء داخل المسبح؟|7
-3|كم كرة في البلياردو (8 بول) مع البيضاء؟|16
-3|في أي مدينة ستقام أولمبياد 2028؟|لوس أنجلوس
-3|كم جولة في نزال الملاكمة الاحترافي على اللقب؟|12`},
-{id:'ani',n:'حيوانات',ic:'paw',col:'#a16207',q:`1|ما الحيوان الملقب بسفينة الصحراء؟|الجمل
-1|ما أطول حيوان؟|الزرافة
-1|ما الحيوان الملقب بملك الغابة؟|الأسد
-1|ما أسرع حيوان بري؟|الفهد
-1|ما أكبر حيوان على الأرض؟|الحوت الأزرق
-1|ما الحشرة التي تصنع العسل؟|النحلة
-2|كم عدد أرجل الحشرة؟|6
-2|كم عدد أرجل العنكبوت؟|8
-2|ما اسم صغير الأسد؟|الشبل
-2|ما اسم صوت الأسد؟|الزئير
-2|ما أكبر طائر في العالم؟|النعامة
-2|ما الحيوان الثديي الوحيد القادر على الطيران؟|الخفاش
-3|ما اسم صغير الجمل؟|الحُوار
-3|كم قلباً للأخطبوط؟|3
-3|ما أسرع طائر عند الانقضاض؟|الشاهين
-3|ما اسم صوت الحصان؟|الصهيل
-3|ما اسم صغير الحصان؟|المُهر
-3|ما الطائر الذي يقدر يطير للخلف؟|الطائر الطنان`},
-{id:'food',n:'أكلات',ic:'pot',col:'#d97706',q:`1|ما الطبق السعودي المشهور بالرز واللحم؟|الكبسة
-1|ما المشروب الذي يقدم مع التمر في الضيافة؟|القهوة العربية
-1|من أي دولة أصل البيتزا؟|إيطاليا
-1|من أي فاكهة يصنع الدبس عندنا؟|التمر
-1|ما الحلى المقلي الدائري اللي يُغطى بالدبس؟|اللقيمات
-1|ما الفاكهة الصفراء الطويلة؟|الموز
-2|من أي حبوب يُصنع الجريش؟|القمح
-2|من أي دولة أصل السوشي؟|اليابان
-2|ما البهار المشهور في القهوة العربية؟|الهيل
-2|ما المكون الرئيسي في الفلافل؟|الحمص أو الفول
-2|من أي بذور تُصنع الطحينة؟|السمسم
-2|ما الطبق الذي يُطبخ لحمه في حفرة تحت الأرض؟|المندي
-3|ما أغلى بهار في العالم؟|الزعفران
-3|من أي نبات يُستخرج السكر غالباً؟|قصب السكر
-3|ما الطبق الإيطالي المكون من طبقات معكرونة ولحم وبشاميل؟|اللازانيا
-3|ما المكون الأساسي في الغواكامولي؟|الأفوكادو
-3|من أي حليب يُصنع جبن الموزاريلا تقليدياً؟|حليب الجاموس
-3|من أي دولة أصل طبق الباييلا؟|إسبانيا`},
-{id:'tech',n:'تقنية',ic:'phone',col:'#0e7490',q:`1|ما الشركة المصنعة لهاتف آيفون؟|أبل
-1|ما الشركة التي طورت نظام ويندوز؟|مايكروسوفت
-1|من مؤسس فيسبوك؟|مارك زوكربيرغ
-1|ماذا يعني اختصار AI؟|الذكاء الاصطناعي
-1|ما اسم متجر تطبيقات أبل؟|آب ستور
-1|ما نظام تشغيل الجوالات الذي تطوره جوجل؟|أندرويد
-2|ماذا يعني اختصار CPU؟|وحدة المعالجة المركزية
-2|ماذا يعني اختصار RAM؟|ذاكرة الوصول العشوائي
-2|كم بت في البايت؟|8
-2|من مؤسس شركة أمازون؟|جيف بيزوس
-2|ما الشركة المالكة لواتساب؟|ميتا
-2|ما الشركة المالكة لمتصفح كروم؟|جوجل
-3|كم ميغابايت في الغيغابايت (بالنظام الثنائي)؟|1024
-3|ما لغة البرمجة التي تعمل داخل متصفحات الويب؟|جافاسكربت
-3|في أي عام أُطلق أول آيفون؟|2007
-3|ما الشركة الأم المالكة لجوجل؟|ألفابت
-3|من اخترع شبكة الويب العالمية؟|تيم بيرنرز لي
-3|كم بت في عنوان IPv4؟|32`},
-{id:'space',n:'الفضاء',ic:'planet',col:'#4338ca',q:`1|ما أقرب نجم إلى الأرض؟|الشمس
-1|ما أكبر كوكب في المجموعة الشمسية؟|المشتري
-1|كم عدد كواكب المجموعة الشمسية؟|8
-1|كم قمراً طبيعياً للأرض؟|1
-1|ما اسم وكالة الفضاء الأمريكية؟|ناسا
-1|ما الكوكب المشهور بحلقاته؟|زحل
-2|ما أقرب كوكب إلى الشمس؟|عطارد
-2|ما أسخن كوكب في المجموعة الشمسية؟|الزهرة
-2|من أول إنسان صعد إلى الفضاء؟|يوري غاغارين
-2|ما اسم المجرة التي نعيش فيها؟|درب التبانة
-2|كم يوماً تقريباً تحتاج الأرض لتدور حول الشمس؟|365 يوماً
-2|من أول رائدة فضاء سعودية؟|ريانة برناوي
-3|كم دقيقة تقريباً يحتاج ضوء الشمس ليصل للأرض؟|8 دقائق
-3|ما الكوكب الذي يدور وهو مائل على جنبه تقريباً؟|أورانوس
-3|ما اسم أول قمر صناعي في التاريخ؟|سبوتنيك 1
-3|ما اسم التلسكوب الفضائي الذي أُطلق عام 2021؟|جيمس ويب
-3|كم قمراً للمريخ؟|2
-3|ما أبعد كوكب عن الشمس؟|نبتون`},
-{id:'body',n:'جسم الإنسان',ic:'heart',col:'#e11d48',q:`1|ما العضو الذي يضخ الدم؟|القلب
-1|ما العضو الذي نفكر به؟|الدماغ
-1|ما العضو المسؤول عن التنفس؟|الرئتان
-1|كم إصبعاً في اليد الواحدة؟|5
-1|بأي عضو نشم؟|الأنف
-1|كم عيناً للإنسان؟|2
-2|كم عدد حجرات القلب؟|4
-2|ما أكبر عضو في جسم الإنسان؟|الجلد
-2|كم عدد عظام جسم الإنسان البالغ؟|206
-2|ما العضو الذي ينقي الدم ويخرج البول؟|الكلى
-2|كم عدد أسنان الإنسان البالغ عادة؟|32
-2|ما اسم العظام التي تحمي القلب والرئتين؟|القفص الصدري
-3|ما أصغر عظمة في الجسم؟|الركاب (في الأذن)
-3|ما أطول عظمة في الجسم؟|عظمة الفخذ
-3|ما فصيلة الدم التي تسمى المعطي العام؟|O سالب
-3|ما اسم الصبغة التي تعطي الجلد لونه؟|الميلانين
-3|كم لتراً من الدم تقريباً في جسم البالغ؟|5 لترات
-3|ما الخلايا التي تنقل الأكسجين في الدم؟|كريات الدم الحمراء`},
-{id:'arab',n:'لغة عربية',ic:'letter',col:'#15803d',q:`1|ما جمع كلمة "كتاب"؟|كُتُب
-1|ما عكس كلمة "طويل"؟|قصير
-1|ما مفرد كلمة "أقلام"؟|قلم
-1|ما عكس كلمة "حار"؟|بارد
-1|ما جمع كلمة "ولد"؟|أولاد
-1|كم حرفاً في كلمة "مدرسة"؟|5
-2|ما جمع كلمة "قلب"؟|قلوب
-2|ما معنى كلمة "العَسْجَد"؟|الذهب
-2|ما معنى كلمة "اللُّجين"؟|الفضة
-2|ما معنى كلمة "الهِزَبْر"؟|الأسد
-2|من يُلقب بأمير الشعراء؟|أحمد شوقي
-2|ما ضد كلمة "الدُّجى"؟|النور
-3|ما معنى كلمة "اليَراع"؟|القلم
-3|من صاحب المعلقة التي تبدأ بـ "قفا نبكِ"؟|امرؤ القيس
-3|ما الحرف الذي يُكتب ولا يُنطق في اسم "عمرو"؟|الواو
-3|كم عدد الحروف الشمسية؟|14
-3|من مؤلف كتاب "البخلاء"؟|الجاحظ
-3|من الشاعر صاحب البيت "أنا الذي نظر الأعمى إلى أدبي"؟|المتنبي`},
-{id:'prov',n:'أمثال',ic:'bubble',col:'#be185d',q:`1|أكمل المثل: "الجار قبل..."|الدار
-1|أكمل المثل: "من جدّ..."|وجد
-1|أكمل المثل: "الصديق وقت..."|الضيق
-1|أكمل المثل: "الوقت كالسيف إن لم تقطعه..."|قطعك
-1|أكمل المثل: "اللي ما يعرف الصقر..."|يشويه
-1|أكمل المثل: "القرد في عين أمه..."|غزال
-2|أكمل المثل: "رب أخٍ لك..."|لم تلده أمك
-2|أكمل المثل: "اللي استحوا..."|ماتوا
-2|أكمل المثل: "مد رجولك على قد..."|لحافك
-2|أكمل المثل: "إذا كان الكلام من فضة فالسكوت من..."|ذهب
-2|أكمل المثل: "عادت حليمة..."|لعادتها القديمة
-2|أكمل المثل: "الباب اللي يجيك منه الريح..."|سده واستريح
-3|أكمل المثل: "يا غريب كن..."|أديب
-3|أكمل المثل: "إن كنت ريحاً فقد لاقيت..."|إعصاراً
-3|أكمل المثل: "سبق السيف..."|العذل
-3|أكمل المثل: "أعطِ القوس..."|باريها
-3|أكمل المثل: "كل إناء بما فيه..."|ينضح
-3|أكمل: "ما كل ما يتمنى المرء..."|يدركه`},
-{id:'puz',n:'ألغاز',ic:'puzzle',col:'#6d28d9',q:`1|ما الشيء الذي كلما أخذت منه كبر؟|الحفرة
-1|ما الشيء الذي له أسنان ولا يعض؟|المشط
-1|ما الشيء الذي يكتب ولا يقرأ؟|القلم
-1|ما الشيء الذي له عين ولا يرى؟|الإبرة
-1|ما ناتج 7 × 8؟|56
-1|بيت بلا أبواب ولا شبابيك، وش هو؟|البيضة
-2|ما الشيء الذي يمشي بلا رجلين ويبكي بلا عينين؟|السحاب
-2|ما الشيء الذي كلما زاد نقص؟|العمر
-2|ما الشيء الذي يتكلم كل اللغات؟|الصدى
-2|ما الشيء اللي يلحقك وين ما رحت في الشمس؟|الظل
-2|ما العدد التالي: 2، 4، 8، 16، ...؟|32
-2|ما ناتج 12 × 12؟|144
-3|ما الجذر التربيعي للعدد 169؟|13
-3|عمر أبوك ضعف عمرك، وعمرك 20. كم عمره بعد 10 سنوات؟|50
-3|ما العدد التالي: 1، 1، 2، 3، 5، 8، ...؟|13
-3|كم مرة تقدر تطرح 5 من 25؟|مرة وحدة (بعدها تصير 20)
-3|كم شهراً في السنة فيه 28 يوماً؟|كلها (12)
-3|عندك 3 تفاحات وأخذت منها 2، كم تفاحة معك؟|2`},
-{id:'cars',n:'سيارات',ic:'car',col:'#334155',q:`1|من أي دولة شركة تويوتا؟|اليابان
-1|من أي دولة شركة مرسيدس؟|ألمانيا
-1|من أي دولة شركة فيراري؟|إيطاليا
-1|ما الشركة المصنعة لسيارة كامري؟|تويوتا
-1|ما الشركة المصنعة لسيارة باترول؟|نيسان
-1|ما الشركة المصنعة لسيارة لاندكروزر؟|تويوتا
-2|من أي دولة شركة هيونداي؟|كوريا الجنوبية
-2|من أي دولة شركة فولفو أصلاً؟|السويد
-2|ما الشركة المصنعة لسيارة تاهو؟|شفروليه
-2|من أي دولة شركة بيجو؟|فرنسا
-2|ما الشركة الأم لعلامة لكزس؟|تويوتا
-2|ما الشركة المصنعة لسيارة موستنج؟|فورد
-3|ما الحيوان في شعار لامبورغيني؟|الثور
-3|ما الحيوان في شعار فيراري؟|الحصان
-3|من أي دولة شركة سكودا؟|التشيك
-3|ما اسم علامة السيارات الكهربائية السعودية؟|سير (Ceer)
-3|ما الشركة المصنعة لسيارة سييرا؟|جي إم سي
-3|من أي دولة شركة كيا؟|كوريا الجنوبية`},
-{id:'gulf',n:'الخليج',ic:'dhow',col:'#0369a1',q:`1|ما عاصمة قطر؟|الدوحة
-1|ما عاصمة عُمان؟|مسقط
-1|ما عاصمة البحرين؟|المنامة
-1|ما الدولة الخليجية التي استضافت كأس العالم 2022؟|قطر
-1|في أي مدينة يقع برج خليفة؟|دبي
-1|ما عاصمة الكويت؟|مدينة الكويت
-2|ما عاصمة الإمارات؟|أبوظبي
-2|ما عملة الكويت؟|الدينار الكويتي
-2|كم عدد دول مجلس التعاون الخليجي؟|6
-2|كم عدد إمارات دولة الإمارات؟|7
-2|ما اسم الجسر الذي يربط السعودية بالبحرين؟|جسر الملك فهد
-2|ما اسم الجزيرة الصناعية على شكل نخلة في دبي؟|نخلة جميرا
-3|في أي عام تأسس مجلس التعاون الخليجي؟|1981
-3|أين مقر الأمانة العامة لمجلس التعاون؟|الرياض
-3|ما أكبر إمارة في الإمارات مساحة؟|أبوظبي
-3|في أي عام تأسست دولة الإمارات؟|1971
-3|ما أعلى قمة في عُمان؟|جبل شمس
-3|ما عملة عُمان؟|الريال العماني`},
-{id:'inv',n:'اختراعات',ic:'gear',col:'#b45309',q:`1|من مخترع الهاتف؟|ألكسندر غراهام بيل
-1|من صاحب نظرية النسبية؟|ألبرت أينشتاين
-1|من صاحب قصة التفاحة والجاذبية؟|إسحاق نيوتن
-1|من أصحاب أول طيران ناجح بطائرة؟|الأخوان رايت
-1|من يُنسب له المصباح الكهربائي العملي؟|توماس إديسون
-1|من مؤسس شركة أبل مع وزنياك؟|ستيف جوبز
-2|العالم المسلم الذي يُنسب له علم الجبر؟|الخوارزمي
-2|من رائد علم البصريات؟|ابن الهيثم
-2|من يُنسب له اختراع الراديو؟|ماركوني
-2|من مؤلف "القانون في الطب"؟|ابن سينا
-2|من اكتشف البنسلين؟|ألكسندر فليمنغ
-2|من اخترع آلة الطباعة الحديثة؟|يوهان غوتنبرغ
-3|من صاحب أشهر محاولة طيران في الأندلس؟|عباس بن فرناس
-3|ما الذي اخترعه صامويل مورس؟|شفرة مورس (والتلغراف)
-3|من اخترع الديناميت؟|ألفريد نوبل
-3|من طوّر المحرك البخاري الشهير في القرن الثامن عشر؟|جيمس واط
-3|من اكتشف الإلكترون؟|طومسون
-3|من اخترع شبكة الويب العالمية؟|تيم بيرنرز لي`},
-{id:'tv',n:'مسلسلات',ic:'mic',col:'#9333ea',q:`1|من بطلا مسلسل "طاش ما طاش"؟|ناصر القصبي وعبدالله السدحان
-1|ما المسلسل الكويتي الشهير اللي فيه حسينوه وقحطه؟|درب الزلق
-1|ما المسلسل السوري عن حارة دمشقية وفيه "أبو عصام"؟|باب الحارة
-1|ما المسلسل السعودي الكرتوني الشهير على يوتيوب؟|مسامير
-1|من بطل مسلسل "سيلفي"؟|ناصر القصبي
-1|من بطل مسلسل "غشمشم"؟|فايز المالكي
-2|من بطل مسلسل "شباب البومب"؟|فيصل العيسى
-2|مسلسل "العاصوف" تدور أحداثه في أي مدينة؟|الرياض
-2|من بطل مسلسل "الزير سالم"؟|سلوم حداد
-2|من بطل مسلسل "رأفت الهجان"؟|محمود عبدالعزيز
-2|من بطل مسلسل "الكبير أوي"؟|أحمد مكي
-2|مسلسل "خيوط المعازيب" عن أي حرفة؟|صناعة البشوت
-3|في أي عام عُرض "درب الزلق"؟|1977
-3|ما اسم شخصية سعد الفرج في "درب الزلق"؟|قحطه
-3|في أي عام بدأ عرض "طاش ما طاش"؟|1993
-3|ما المسلسل الكويتي عن طلبة يدرسون في القاهرة بالسبعينات؟|دفعة القاهرة
-3|من مخرج الأجزاء الأولى من "باب الحارة"؟|بسام الملا
-3|ما اسم شخصية عبدالحسين عبدالرضا في "درب الزلق"؟|حسينوه`},
-{id:'film',n:'أفلام عربية',ic:'star',col:'#b91c1c',q:`1|ما فيلم مصطفى العقاد عن بداية الإسلام؟|الرسالة
-1|ما لقب عادل إمام؟|الزعيم
-1|من بطل فيلم "اللمبي"؟|محمد سعد
-1|من بطل فيلم "صعيدي في الجامعة الأمريكية"؟|محمد هنيدي
-1|من بطل فيلم "الإرهاب والكباب"؟|عادل إمام
-1|ما الفيلم السعودي الكوميدي اللي كسر أرقام شباك التذاكر عام 2023؟|سطار
-2|من مثّل دور عمر المختار في فيلم "عمر المختار"؟|أنتوني كوين
-2|من بطل فيلم "الفيل الأزرق"؟|كريم عبدالعزيز
-2|من مخرجة فيلم "وجدة"؟|هيفاء المنصور
-2|من مخرج فيلم "الناصر صلاح الدين"؟|يوسف شاهين
-2|من مخرج فيلم "عمر المختار"؟|مصطفى العقاد
-2|فيلم "هجان" السعودي يدور حول؟|سباقات الهجن
-3|في أي عام صدر فيلم "الرسالة"؟|1976
-3|فيلم "المصير" ليوسف شاهين عن أي فيلسوف؟|ابن رشد
-3|من بطل فيلم "الكيت كات"؟|محمود عبدالعزيز
-3|ما أول فيلم سعودي صُوّر بالكامل داخل المملكة؟|وجدة
-3|من بطل فيلم "شمس الزناتي"؟|عادل إمام
-3|من مثّل دور صلاح الدين في فيلم "الناصر صلاح الدين"؟|أحمد مظهر`},
-{id:'toon',n:'كرتون سبيستون',ic:'planet',col:'#f97316',q:`1|كرتون "كابتن ماجد" عن أي رياضة؟|كرة القدم
-1|كرتون "سلام دنك" عن أي رياضة؟|كرة السلة
-1|"بيكاتشو" من أي كرتون؟|بوكيمون
-1|ما اسم صديقة المحقق كونان؟|ران
-1|"لوفي" صاحب القبعة القشية من أي أنمي؟|ون بيس
-1|"هايدي" تعيش في جبال؟|الألب
-2|ما الاسم الحقيقي للمحقق كونان؟|شينيتشي كودو
-2|من بطل كرتون "القناص"؟|غون
-2|كرتون "النمر المقنع" عن أي رياضة؟|المصارعة
-2|من بطل "مغامرات الفضاء غريندايزر"؟|دوق فليد
-2|من المنافس الشهير لماجد في "كابتن ماجد"؟|بسام
-2|ما اسم الدكتور جار المحقق كونان؟|أغاسا
-3|في أي عام انطلقت قناة سبيستون؟|2000
-3|ما الاسم الياباني الأصلي لـ"كابتن ماجد"؟|كابتن تسوباسا
-3|ما الاسم الأصلي لـ"أبطال الديجيتال"؟|ديجيمون
-3|ما اسم صديق عدنان في "عدنان ولينا"؟|عبسي
-3|عائلة "فلونة" عاشت بعد غرق السفينة في؟|جزيرة مهجورة
-3|في "المحقق كونان" ما اسم المنظمة الشريرة؟|المنظمة السوداء (الرجال بالأسود)`},
-{id:'hrf',n:'حروف',ic:'letter',col:'#0d9488',note:'أي جواب صحيح يبدأ بالحرف ينقبل',q:`1|دولة عربية تبدأ بحرف (ق)|قطر
-1|دولة عربية تبدأ بحرف (م)|مصر / المغرب / موريتانيا
-1|حيوان يبدأ بحرف (ج)|جمل / جاموس
-1|فاكهة تبدأ بحرف (ت)|تفاح / تمر / توت / تين
-1|لون يبدأ بحرف (أ)|أحمر / أخضر / أزرق / أصفر / أسود / أبيض
-1|مدينة سعودية تبدأ بحرف (ج)|جدة / جازان / الجبيل
-2|حيوان يبدأ بحرف (ز)|زرافة / زرزور
-2|عاصمة أوروبية تبدأ بحرف (ب)|برلين / باريس / بروكسل / بودابست / براغ / برن / بلغراد
-2|أكلة تبدأ بحرف (ك)|كبسة / كنافة / كباب / كفتة
-2|دولة تبدأ بحرف (ي)|اليمن / اليابان / اليونان
-2|كوكب يبدأ بحرف (ع)|عطارد
-2|سورة تبدأ بحرف (ط)|طه / الطور / الطلاق / الطارق
-3|حيوان يبدأ بحرف (ض)|ضب / ضفدع / ضبع
-3|عاصمة تبدأ بحرف (ك)|كابول / كاتماندو / كانبرا / كوالالمبور / كاراكاس / كييف / كوبنهاغن
-3|عنصر كيميائي يبدأ بحرف (ن)|نيتروجين / نحاس / نيون / نيكل
-3|عملة تبدأ بحرف (ي)|يورو / ين / يوان
-3|دولة أفريقية تبدأ بحرف (غ)|غانا / غينيا / الغابون / غامبيا
-3|نهر يبدأ بحرف (د)|دجلة / الدانوب / دنيبر`},
-{id:'act',n:'تمثيل',ic:'star',col:'#db2777',t:'act',q:`1|مثّل لفريقك بدون كلام|قطوة
-1|مثّل لفريقك بدون كلام|طيارة
-1|مثّل لفريقك بدون كلام|سباحة
-1|مثّل لفريقك بدون كلام|يتكلم بالجوال
-1|مثّل لفريقك بدون كلام|نوم
-1|مثّل لفريقك بدون كلام|ياكل كبسة
-2|مثّل لفريقك بدون كلام|يغير كفر
-2|مثّل لفريقك بدون كلام|مصور أعراس
-2|مثّل لفريقك بدون كلام|حارس مرمى يصد ضربة جزاء
-2|مثّل لفريقك بدون كلام|يركّب خيمة
-2|مثّل لفريقك بدون كلام|شيف يقطع بصل
-2|مثّل لفريقك بدون كلام|يلعب بلوت
+2|ما عاصمة البرازيل؟|برازيليا
+2|ما أطول نهر في أوروبا؟|الفولغا
+2|ما عاصمة نيوزيلندا؟|ويلينغتون
+3|ما الدولة اللي لها أكبر عدد من المناطق الزمنية؟|فرنسا
+3|ما الدولة الحبيسة الوحيدة في جنوب شرق آسيا؟|لاوس
+3|ما أخفض نقطة على اليابسة؟|ساحل البحر الميت
+3|ما الدولتان الوحيدتان المحاطتان بدول حبيسة بالكامل؟|ليختنشتاين وأوزبكستان
+3|ما عاصمة كازاخستان؟|أستانا
+3|في أي دولة تقع مدينة تمبكتو؟|مالي
+3|ما الدولة اللي فيها أكبر عدد من البراكين النشطة؟|الولايات المتحدة
+3|ما عاصمة بوتان؟|تيمفو`},
+{id:'his',n:'تاريخ',ic:'column',col:'#c2410c',q:`1|في أي عام بدأت الحرب العالمية الأولى؟|1914
+1|في أي عام سقط جدار برلين؟|1989
+1|من أول خليفة أموي؟|معاوية بن أبي سفيان
+1|ما الحضارة اللي بنت مدينة ماتشو بيتشو؟|الإنكا
+1|من القائد المغولي اللي اجتاح بغداد عام 1258؟|هولاكو
+1|ما عاصمة الدولة العثمانية بعد فتح القسطنطينية؟|إسطنبول
+1|في أي مدينة اغتيل ولي عهد النمسا فاشتعلت الحرب العالمية الأولى؟|سراييفو
+1|في أي عام افتُتحت قناة السويس؟|1869
+2|من باني مدينة بغداد؟|أبو جعفر المنصور
+2|في أي عام سقطت غرناطة؟|1492
+2|من مؤلف كتاب "المقدمة" في علم الاجتماع؟|ابن خلدون
+2|ما المعركة اللي انتصر فيها المماليك على المغول عام 1260؟|عين جالوت
+2|من أول من سك عملة إسلامية خالصة؟|عبدالملك بن مروان
+2|ما اسم الاتفاقية اللي قسمت المشرق العربي بين بريطانيا وفرنسا عام 1916؟|سايكس بيكو
+2|من القائد القرطاجي اللي عبر جبال الألب بالفيلة؟|هانيبال
+2|في أي مدينة كانت مكتبة بيت الحكمة؟|بغداد
+3|من السلطان المملوكي اللي قاد المسلمين في عين جالوت؟|سيف الدين قطز
+3|ما المعركة اللي هزم فيها الإسكندر الأكبر الملك الفارسي دارا قرب أربيل؟|غوغميلا
+3|ما اللغة اللي كان يتكلمها المسيح عليه السلام؟|الآرامية
+3|ما اسم الأسرة اللي حكمت روسيا لين ثورة 1917؟|آل رومانوف
+3|ما الأسرة اللي حكمت مصر وكانت منها الملكة كليوباترا؟|البطالمة
+3|ما أقصر حرب في التاريخ؟|الحرب الإنجليزية الزنجبارية (1896)
+3|كم سنة استمرت حرب المئة عام فعلياً؟|116 سنة
+3|في أي مدينة كانت الحدائق المعلقة حسب الروايات؟|بابل`},
+{id:'isl',n:'إسلاميات',ic:'star',col:'#0f9d76',q:`1|من الصحابي الملقب بالفاروق؟|عمر بن الخطاب
+1|من الصحابي الملقب بسيف الله المسلول؟|خالد بن الوليد
+1|كم عدد أركان الإيمان؟|6
+1|من الصحابي الملقب بذي النورين؟|عثمان بن عفان
+1|كم عدد الأنبياء المذكورين في القرآن بالاسم؟|25
+1|ما أطول آية في القرآن؟|آية الدَّين (البقرة 282)
+1|في أي عام هجري فُتحت مكة؟|8 هـ
+1|من النبي الملقب بكليم الله؟|موسى عليه السلام
+2|من الملقبة بذات النطاقين؟|أسماء بنت أبي بكر
+2|في أي سنة هجرية كانت غزوة بدر؟|2 هـ
+2|من أول شهيدة في الإسلام؟|سمية بنت خياط
+2|ما السورة اللي تعدل ثلث القرآن؟|الإخلاص
+2|من الصحابي اللي جمع القرآن في عهد أبي بكر؟|زيد بن ثابت
+2|من الصحابي الملقب بأمين هذه الأمة؟|أبو عبيدة بن الجراح
+2|ما السورة اللي فيها بسملتان؟|النمل
+2|ما اسم الغزوة اللي حُفر فيها الخندق؟|الأحزاب
+3|ما السورة الملقبة بالمُقشقِشة؟|التوبة
+3|من الرجل الوحيد اللي قتله النبي ﷺ بيده؟|أُبي بن خلف
+3|في أي غزوة كُسرت رباعية النبي ﷺ؟|أحد
+3|في من نزلت سورة المجادلة؟|خولة بنت ثعلبة
+3|من الصحابي الملقب بالطيار أو ذي الجناحين؟|جعفر بن أبي طالب
+3|في أي سنة هجرية تولى عمر بن عبدالعزيز الخلافة؟|99 هـ
+3|في أي سنة هجرية كانت معركة صفين؟|37 هـ
+3|من أول من صنّف في علم أصول الفقه؟|الإمام الشافعي`},
+{id:'sci',n:'علوم',ic:'flask',col:'#9b5cff',q:`1|ما الرمز الكيميائي للذهب؟|Au
+1|ما الرمز الكيميائي للحديد؟|Fe
+1|ما الغاز الأكثر وفرة في الغلاف الجوي؟|النيتروجين
+1|ما وحدة قياس المقاومة الكهربائية؟|الأوم
+1|ما الرمز الكيميائي للصوديوم؟|Na
+1|ما وحدة قياس التردد؟|الهرتز
+1|من العالم اللي وضع الجدول الدوري؟|مندلييف
+1|ما الرمز الكيميائي للفضة؟|Ag
+2|ما العدد الذري للكربون؟|6
+2|كم تبلغ سرعة الضوء تقريباً؟|300 ألف كم في الثانية
+2|ما العنصر الأكثر وفرة في القشرة الأرضية؟|الأكسجين
+2|ما الرمز الكيميائي للبوتاسيوم؟|K
+2|كم عدد العناصر المعروفة في الجدول الدوري؟|118
+2|ما الصيغة الكيميائية للميثان؟|CH4
+2|ما اسم تحول المادة الصلبة إلى غاز مباشرة؟|التسامي
+2|ما وحدة قياس شدة التيار الكهربائي؟|الأمبير
+3|ما ثاني أكثر عنصر وفرة في القشرة الأرضية؟|السيليكون
+3|ما الصيغة الكيميائية لغاز الضحك؟|N2O
+3|ما المبدأ اللي يفسر قوة الرفع في جناح الطائرة؟|مبدأ برنولي
+3|ما أندر عنصر طبيعي على سطح الأرض؟|الأستاتين
+3|ما اسم تحول الغاز إلى صلب مباشرة؟|الترسيب
+3|ما أثقل أنواع الكواركات؟|الكوارك القمي (Top)
+3|ما وحدة قياس شدة الإضاءة في النظام الدولي؟|الشمعة (كانديلا)
+3|ما اسم عملية التهام الخلية لجسيم صلب؟|البلعمة`},
+{id:'fb',n:'كرة عالمية',ic:'ball',col:'#0aa39a',q:`1|من الهداف التاريخي لبطولات كأس العالم؟|ميروسلاف كلوزه
+1|كم منتخباً شارك في كأس العالم 2026؟|48
+1|أي دولة استضافت أول كأس عالم؟|الأوروغواي
+1|ما اسم ملعب ريال مدريد؟|سانتياغو برنابيو
+1|كم مرة فاز ميسي بالكرة الذهبية؟|8
+1|أي منتخب فاز بكأس العالم 2010؟|إسبانيا
+1|أي دولة استضافت كأس العالم 1998؟|فرنسا
+1|من هداف دوري أبطال أوروبا التاريخي؟|كريستيانو رونالدو
+2|من هداف كأس العالم 2022؟|كيليان مبابي (8 أهداف)
+2|من الحارس الوحيد اللي فاز بالكرة الذهبية؟|ليف ياشين
+2|كم عدد المنتخبات اللي فازت بكأس العالم قبل 2026؟|8
+2|من مدرب إسبانيا الفائز بكأس العالم 2010؟|فيسنتي ديل بوسكي
+2|أي منتخب فاز بأول بطولة أمم أوروبا 1960؟|الاتحاد السوفيتي
+2|من أي دولة حكم نهائي كأس العالم 2022؟|بولندا
+2|من سجل هدف ألمانيا في نهائي كأس العالم 2014؟|ماريو غوتزه
+2|في أي عام فازت اليونان ببطولة أمم أوروبا؟|2004
+3|أي نادٍ برتغالي لعب له رونالدو قبل مانشستر يونايتد؟|سبورتنغ لشبونة
+3|من الحارس صاحب أكبر عدد من الشباك النظيفة في الدوري الإنجليزي الممتاز؟|بيتر تشيك
+3|من مدرب ريال مدريد في ثلاثية دوري الأبطال المتتالية 2016 إلى 2018؟|زين الدين زيدان
+3|ما المنتخب اللي خسر نهائي كأس العالم 3 مرات بدون ما يفوز باللقب؟|هولندا
+3|أي نادٍ فاز بأول نسخة من الدوري الإنجليزي الممتاز 1992-1993؟|مانشستر يونايتد
+3|من أول لاعب فاز بدوري الأبطال مع 3 أندية مختلفة؟|كلارنس سيدورف
+3|ما النادي اللي فاز بأول نسخة من كأس أوروبا للأندية 1956؟|ريال مدريد
+3|كم مرة فازت إيطاليا بكأس العالم؟|4 مرات`},
+{id:'rsl',n:'الكرة السعودية',ic:'trophy',col:'#2f80ff',q:`1|ما أقدم نادٍ سعودي؟|الاتحاد (1927)
+1|في أي نادٍ سعودي لعب كريم بنزيما؟|الاتحاد
+1|في أي نادٍ سعودي لعب نيمار؟|الهلال
+1|ما لقب نادي الاتفاق؟|فارس الدهناء
+1|ما لقب نادي التعاون؟|سكري القصيم
+1|في أي مدينة يقع نادي الاتفاق؟|الدمام
+1|من سجل هدف السعودية الشهير في مرمى بلجيكا بمونديال 1994؟|سعيد العويران
+1|ما لقب نادي الفتح؟|النموذجي
+2|كم مرة فاز الهلال بدوري أبطال آسيا حتى 2021؟|4 مرات
+2|في أي عام تأسس نادي الهلال؟|1957
+2|في أي عام تأسس نادي النصر؟|1955
+2|كم مرة فاز المنتخب السعودي بكأس آسيا؟|3 مرات
+2|في أي سنوات فازت السعودية بكأس آسيا؟|1984 و1988 و1996
+2|ما لقب ملعب مدينة الملك عبدالله الرياضية في جدة؟|الجوهرة المشعة
+2|من مدرب المنتخب السعودي في الفوز على الأرجنتين 2022؟|هيرفي رينارد
+2|في أي مونديال وصل المنتخب السعودي لدور الـ16 لأول مرة؟|1994
+3|من أول بطل للدوري السعودي الممتاز موسم 1975-1976؟|النصر
+3|من هداف الدوري السعودي التاريخي حتى 2020؟|ماجد عبدالله
+3|من اللاعب اللي لعب 19 موسماً متتالياً في الدوري السعودي؟|محمد الشلهوب
+3|ما أول نادٍ سعودي فاز بدوري أبطال آسيا بنظامه الحديث عام 2004؟|الاتحاد
+3|كم مرة فاز الاتحاد بدوري أبطال آسيا؟|مرتين (2004 و2005)
+3|من سجل هدف التعادل للسعودية في شباك الأرجنتين 2022؟|صالح الشهري
+3|من سجل هدف الفوز للسعودية على الأرجنتين 2022؟|سالم الدوسري
+3|من المدافع اللي فاز بالدوري السعودي 5 مرات واشتهر بالكرات الرأسية مع الهلال والأهلي؟|أسامة هوساوي`},
+{id:'spt',n:'رياضات',ic:'trophy',col:'#ff9f1c',q:`1|كم نقطة لرمية السلة من خارج القوس؟|3
+1|كم ربعاً في مباراة كرة السلة؟|4
+1|من السباح صاحب أكبر عدد من الذهبيات الأولمبية؟|مايكل فيلبس
+1|من أي دولة أصل رياضة الكاراتيه؟|اليابان
+1|ما بطولة التنس الكبرى اللي تُلعب على العشب؟|ويمبلدون
+1|من أسرع إنسان في سباق 100 متر؟|يوسين بولت
+1|كم طول حوض السباحة الأولمبي؟|50 متراً
+1|من الملاكم الملقب بـ"الأعظم"؟|محمد علي كلاي
+2|كم طول سباق الماراثون؟|42.195 كم
+2|كم لاعباً لكل فريق في كرة الماء داخل المسبح؟|7
+2|في أي مدينة ستقام أولمبياد 2028؟|لوس أنجلوس
+2|كم جولة في نزال الملاكمة الاحترافي على اللقب؟|12
+2|ما الرياضة اللي تُلعب فيها كأس ديفيز؟|التنس
+2|كم ثانية الرقم القياسي العالمي لسباق 100 متر؟|9.58
+2|ما بطولة التنس الكبرى اللي تُلعب على الملاعب الترابية؟|رولان غاروس
+2|كم لاعباً في فريق الكريكيت؟|11
+3|في أي مدينة أقيمت أول ألعاب أولمبية حديثة عام 1896؟|أثينا
+3|في أي رياضة يُستخدم مصطلح "إيبون"؟|الجودو
+3|كم كيلومتر مسافة الدراجة في الترايثلون الأولمبي؟|40 كم
+3|من صاحب الرقم القياسي لعدد ألقاب الغراند سلام في التنس للرجال؟|نوفاك ديوكوفيتش
+3|كم لاعباً لكل فريق في الرغبي (اتحاد الرغبي)؟|15
+3|كم وزن كرة رمي الجلة للرجال؟|7.26 كغ
+3|في أي رياضة تُستخدم كلمة "سترايك" عند إسقاط كل القطع من أول رمية؟|البولينغ
+3|كم عدد ثقوب ملعب القولف القياسي؟|18`},
+{id:'ani',n:'حيوانات',ic:'paw',col:'#c08a00',q:`1|ما اسم صغير الجمل؟|الحُوار
+1|كم قلباً للأخطبوط؟|3
+1|ما أسرع طائر عند الانقضاض؟|الشاهين
+1|ما اسم صوت الحصان؟|الصهيل
+1|ما اسم صغير الحصان؟|المُهر
+1|ما الطائر اللي يقدر يطير للخلف؟|الطائر الطنان
+1|ما اسم صغير الضفدع؟|الشرغوف (أبو ذنيبة)
+1|ما الطائر اللي ينام وهو واقف على رجل وحدة؟|الفلامنجو
+2|ما الحيوان صاحب أكبر دماغ؟|حوت العنبر
+2|كم حجرة في معدة البقرة؟|4
+2|ما الثديي اللي يضع البيض؟|خلد الماء (البلاتيبوس)
+2|ما أسرع سمكة في البحر؟|سمكة الشراع
+2|ما اسم الطائر الأسترالي المشهور بتقليد الأصوات؟|طائر القيثارة
+2|ما الحيوان اللي يقدر يعيش بدون ماء أطول مدة؟|جرذ الكنغر
+2|ما الحيوان اللي يغير لونه ويحرك عيونه كل وحدة لحالها؟|الحرباء
+2|ما أكبر حيوان مفترس على اليابسة؟|الدب القطبي
+3|ما الحيوان اللي ما عنده مرارة؟|الغزال (الأيل)
+3|ما اسم الحيوان الناتج من أسد ذكر ونمرة أنثى؟|الليغر
+3|ما اسم صغير الكنغر؟|الجوي
+3|ما الحيوان اللي بصماته تشبه بصمات أصابع الإنسان؟|الكوالا
+3|ما الحيوان الثديي الكبير اللي ما يقدر يقفز؟|الفيل
+3|كم عيناً للنحلة؟|5
+3|ما الطائر اللي يضع أكبر بيضة نسبة لحجم جسمه؟|الكيوي
+3|كم عضلة في أذن القطة؟|32`},
+{id:'food',n:'أكلات',ic:'pot',col:'#ff7a1a',q:`1|ما أغلى بهار في العالم؟|الزعفران
+1|من أي نبات يُستخرج السكر غالباً؟|قصب السكر
+1|ما الطبق الإيطالي المكون من طبقات معكرونة ولحم وبشاميل؟|اللازانيا
+1|من أي دولة أصل طبق الباييلا؟|إسبانيا
+1|من أي دولة أصل الكيمتشي؟|كوريا
+1|ما الصلصة الإيطالية المصنوعة من الريحان والصنوبر والجبن؟|البيستو
+1|ما البهار اللي يعطي الكاري لونه الأصفر؟|الكركم
+1|ما الجبن اليوناني المصنوع من حليب الغنم والماعز؟|الفيتا
+2|ما المادة اللي تخلي الفلفل حار؟|الكابسيسين
+2|من أي نبات يُستخرج التابيوكا؟|الكسافا
+2|ما اسم الحلوى التركية من النشا والسكر بالقطع المربعة؟|راحة الحلقوم
+2|ما اسم الفطر الأغلى في العالم؟|الكمأة البيضاء (الترافل)
+2|ما اسم الشوربة الإسبانية الباردة من الطماطم؟|الغازباتشو
+2|من أي دولة أصل طبق البوتين (بطاطس وجبن وصلصة)؟|كندا
+2|من أي حليب يُصنع جبن الموزاريلا تقليدياً؟|حليب الجاموس
+2|ما اسم السمك النيء المقطع شرائح بدون أرز في المطبخ الياباني؟|الساشيمي
+3|ما النبات اللي يسمونه "قاتل أبيه"؟|الموز
+3|ما الحمض الموجود في الخل؟|حمض الأسيتيك (الخليك)
+3|ما اسم الجبن الفرنسي الأزرق الشهير من حليب الغنم؟|روكفور
+3|من أي دولة أصل فطائر البيروغي؟|بولندا
+3|ما اسم طريقة الطبخ الفرنسية بكيس مفرغ في ماء بحرارة ثابتة؟|سو فيد
+3|ما الطبق الياباني من سمك منتفخ سام يحتاج طباخ مرخّص؟|الفوغو
+3|ما الدولة الأكثر إنتاجاً للتمور في العالم؟|مصر
+3|ما الحبوب الأساسية في طبق الريزوتو الإيطالي؟|الأرز`},
+{id:'tech',n:'تقنية',ic:'phone',col:'#00a8cc',q:`1|كم ميغابايت في الغيغابايت (بالنظام الثنائي)؟|1024
+1|ما لغة البرمجة اللي تشتغل داخل متصفحات الويب؟|جافاسكربت
+1|في أي عام أُطلق أول آيفون؟|2007
+1|ما الشركة الأم المالكة لجوجل؟|ألفابت
+1|ماذا يعني اختصار USB؟|الناقل التسلسلي العالمي
+1|ما لغة البرمجة اللي شعارها ثعبانين؟|بايثون
+1|ماذا يعني اختصار GPU؟|وحدة معالجة الرسوميات
+1|ماذا يعني اختصار HTML؟|لغة ترميز النص التشعبي
+2|من اخترع شبكة الويب العالمية؟|تيم بيرنرز لي
+2|كم بت في عنوان IPv4؟|32
+2|كم بت في عنوان IPv6؟|128
+2|في أي عام تأسست جوجل؟|1998
+2|ما اسم الحاسوب اللي هزم كاسباروف في الشطرنج 1997؟|ديب بلو
+2|ما الشركة اللي طورت لغة جافا أصلاً؟|صن مايكروسيستمز
+2|ما اسم أول متصفح ويب رسومي انتشر بشكل واسع؟|موزاييك
+2|ما اسم نظام التشغيل مفتوح المصدر اللي أسسه لينوس تورفالدس؟|لينكس
+3|ما لغة البرمجة اللي أطلقتها أبل عام 2014؟|سويفت
+3|ما اسم أول دودة حاسوب انتشرت عبر الإنترنت عام 1988؟|دودة موريس
+3|ما اسم أول حاسوب إلكتروني عام الأغراض (1945)؟|إنياك (ENIAC)
+3|من مؤسس شركة إنفيديا ورئيسها التنفيذي؟|جنسن هوانغ
+3|ما رقم المنفذ الافتراضي لبروتوكول HTTPS؟|443
+3|في أي عام أُرسلت أول رسالة SMS؟|1992
+3|من مخترع لغة البرمجة C؟|دينيس ريتشي
+3|ماذا يعني اختصار DNS؟|نظام أسماء النطاقات`},
+{id:'space',n:'الفضاء',ic:'planet',col:'#5b5bd6',q:`1|ما الكوكب اللي يدور وهو مائل على جنبه تقريباً؟|أورانوس
+1|ما اسم أول قمر صناعي في التاريخ؟|سبوتنيك 1
+1|ما اسم التلسكوب الفضائي اللي أُطلق عام 2021؟|جيمس ويب
+1|كم قمراً للمريخ؟|2
+1|ما أبعد كوكب عن الشمس؟|نبتون
+1|ما اسم المجرة الكبيرة الأقرب لمجرتنا؟|أندروميدا (المرأة المسلسلة)
+1|على أي كوكب توجد البقعة الحمراء العظيمة؟|المشتري
+1|من أول رائد فضاء سعودي؟|الأمير سلطان بن سلمان
+2|كم دقيقة تقريباً يحتاج ضوء الشمس ليصل للأرض؟|8 دقائق
+2|ما أكبر قمر في المجموعة الشمسية؟|غانيميد
+2|ما أقرب نجم للأرض بعد الشمس؟|بروكسيما قنطورس
+2|ما اسم أكبر بركان معروف في المجموعة الشمسية؟|أوليمبوس مونس (على المريخ)
+2|ما اسما قمري المريخ؟|فوبوس وديموس
+2|ما الكوكب صاحب أقصر يوم في المجموعة الشمسية؟|المشتري
+2|ما اسم أول حيوان دار حول الأرض في الفضاء؟|الكلبة لايكا
+2|ما اسم أكبر قمر لكوكب زحل؟|تيتان
+3|ما اسم أكبر جسم في حزام الكويكبات (كوكب قزم)؟|سيريس
+3|ما اسم المسبار اللي هبط على مذنب لأول مرة عام 2014؟|فيلة (مهمة روزيتا)
+3|كم سنة أرضية تقريباً تستغرق دورة نبتون حول الشمس؟|165 سنة
+3|ما أبعد مسبار فضائي صنعه الإنسان؟|فوياجر 1
+3|من أول من اقترح أن الشمس مركز النظام الشمسي في العصر الحديث؟|كوبرنيكوس
+3|ما اسم ظاهرة انحناء الضوء حول الأجسام الضخمة؟|عدسة الجاذبية
+3|كم كوكباً في المجموعة الشمسية له حلقات؟|4 (المشتري وزحل وأورانوس ونبتون)
+3|كم سنة ضوئية تقريباً يبعد أقرب نجم بعد الشمس؟|4.2 سنة ضوئية`},
+{id:'body',n:'جسم الإنسان',ic:'heart',col:'#ef3b5d',q:`1|كم عدد عظام جسم الإنسان البالغ؟|206
+1|ما أصغر عظمة في الجسم؟|الركاب (في الأذن)
+1|ما أطول عظمة في الجسم؟|عظمة الفخذ
+1|ما أكبر عضو صلب في الجسم؟|الكبد
+1|كم فصيلة دم رئيسية في نظام ABO؟|4
+1|ما البروتين اللي ينقل الأكسجين في الدم؟|الهيموغلوبين
+1|ما الجزء من الدماغ المسؤول عن التوازن؟|المخيخ
+1|كم عدد أزواج الكروموسومات عند الإنسان؟|23
+2|ما فصيلة الدم اللي تسمى المعطي العام؟|O سالب
+2|ما اسم الصبغة اللي تعطي الجلد لونه؟|الميلانين
+2|كم عظمة في يد الإنسان الواحدة مع الرسغ؟|27
+2|ما اسم أصغر عضلة في الجسم؟|العضلة الركابية
+2|ما الغدة اللي تسمى سيدة الغدد؟|الغدة النخامية
+2|ما العضلة الأقوى نسبة لحجمها في الجسم؟|العضلة الماضغة (عضلة الفك)
+2|كم عظمة صغيرة في الأذن الوسطى؟|3
+2|ما العنصر الموجود في الهيموغلوبين؟|الحديد
+3|كم زوجاً من الأعصاب القحفية عند الإنسان؟|12
+3|ما العضو اللي يفرز هرمون الإريثروبويتين؟|الكلى
+3|ما الغدة اللي تفرز الأدرينالين؟|الغدة الكظرية
+3|ما الهرمون اللي ينظم دورة النوم والاستيقاظ؟|الميلاتونين
+3|ما العظمة الوحيدة اللي ما تتصل بأي عظمة ثانية؟|العظم اللامي
+3|ما أكبر شريان في جسم الإنسان؟|الأبهر (الأورطي)
+3|كم عظمة في جمجمة الإنسان البالغ؟|22
+3|ما العضيّة الملقبة بمحطة طاقة الخلية؟|الميتوكوندريا`},
+{id:'arab',n:'لغة عربية',ic:'letter',col:'#1f9d55',q:`1|ما معنى كلمة "اليَراع"؟|القلم
+1|من صاحب المعلقة اللي تبدأ بـ "قفا نبكِ"؟|امرؤ القيس
+1|ما الحرف اللي يُكتب ولا يُنطق في اسم "عمرو"؟|الواو
+1|كم عدد الحروف الشمسية؟|14
+1|من مؤلف كتاب "البخلاء"؟|الجاحظ
+1|من صاحب البيت "أنا الذي نظر الأعمى إلى أدبي"؟|المتنبي
+1|من مترجم "كليلة ودمنة" إلى العربية؟|ابن المقفع
+1|من الشاعرة المشهورة برثاء أخيها صخر؟|الخنساء
+2|كم عدد المعلقات في الرواية المشهورة؟|7
+2|من صاحب القصيدة الشهيرة "إذا الشعب يوماً أراد الحياة"؟|أبو القاسم الشابي
+2|من مؤلف المقامات اللي بطلها أبو زيد السروجي؟|الحريري
+2|ما إعراب كلمة "السماءُ" في جملة "السماءُ صافيةٌ"؟|مبتدأ مرفوع
+2|من الشاعر الملقب بشاعر النيل؟|حافظ إبراهيم
+2|ما اسم البحر الشعري: مستفعلن فاعلن مستفعلن فاعلن؟|البسيط
+2|من واضع علم العروض؟|الخليل بن أحمد الفراهيدي
+2|من الشاعر الملقب بشاعر الرسول ﷺ؟|حسان بن ثابت
+3|كم عدد بحور الشعر العربي؟|16
+3|من أي أصل كان عالم النحو ابن جني؟|رومي
+3|من مؤلف معجم "لسان العرب"؟|ابن منظور
+3|من صاحب الألفية الشهيرة في النحو؟|ابن مالك
+3|من الشاعر الصعلوك صاحب "لامية العرب"؟|الشنفرى
+3|من أضاف البحر السادس عشر (المتدارك) لبحور الشعر؟|الأخفش
+3|ما وزن كلمة "استغفار"؟|استفعال
+3|ما اسم أشهر كتب سيبويه في النحو؟|الكتاب`},
+{id:'eng',n:'إنجليزي',ic:'bubble',col:'#1e88e5',q:`1|ما معنى كلمة Elbow؟|كوع
+1|ما معنى كلمة Eyebrow؟|حاجب
+1|ما معنى كلمة Ladder؟|سلّم
+1|ما معنى كلمة Ankle؟|كاحل
+1|ما معنى كلمة Thunder؟|رعد
+1|ما معنى كلمة Wheat؟|قمح
+1|ما معنى كلمة Owl؟|بومة
+1|ما معنى كلمة Spinach؟|سبانخ
+2|ما معنى كلمة Grateful؟|ممتن
+2|ما معنى كلمة Reluctant؟|متردد
+2|ما معنى كلمة Thrive؟|يزدهر
+2|ما معنى كلمة Shrink؟|ينكمش
+2|ما معنى كلمة Squirrel؟|سنجاب
+2|ما معنى كلمة Hoof؟|حافر
+2|ما معنى كلمة Hazard؟|خطر
+2|ما معنى كلمة Bargain؟|صفقة رابحة
+3|ما معنى كلمة Ubiquitous؟|موجود في كل مكان
+3|ما معنى كلمة Procrastinate؟|يماطل ويؤجل
+3|ما معنى كلمة Eloquent؟|فصيح وبليغ
+3|ما معنى كلمة Meticulous؟|دقيق جداً
+3|ما معنى كلمة Ephemeral؟|زائل وقصير الأمد
+3|ما معنى كلمة Candid؟|صريح
+3|ما معنى كلمة Resilient؟|مرن وسريع التعافي
+3|ما معنى كلمة Benevolent؟|خيّر ومحسن`},
+{id:'prov',n:'أمثال',ic:'bubble',col:'#d6336c',q:`1|أكمل المثل: "يا غريب كن..."|أديب
+1|أكمل المثل: "إن كنت ريحاً فقد لاقيت..."|إعصاراً
+1|أكمل المثل: "سبق السيف..."|العذل
+1|أكمل المثل: "أعطِ القوس..."|باريها
+1|أكمل المثل: "كل إناء بما فيه..."|ينضح
+1|أكمل المثل: "رجع بخفي..."|حنين
+1|أكمل المثل: "إذا حضر الماء بطل..."|التيمم
+1|أكمل المثل: "لكل جواد..."|كبوة
+2|أكمل المثل: "الصيفَ ضيعتِ..."|اللبن
+2|أكمل المثل: "قطعت جهيزة قول كل..."|خطيب
+2|أكمل المثل: "وافق شنٌّ..."|طبقة
+2|أكمل المثل: "إنك لا تجني من الشوك..."|العنب
+2|أكمل المثل: "أحشفاً وسوء..."|كيلة
+2|أكمل المثل: "تجوع الحرة ولا تأكل..."|بثدييها
+2|أكمل المثل: "يداك أوكتا وفوك..."|نفخ
+2|أكمل: "ما كل ما يتمنى المرء..."|يدركه
+3|مثل "جزاء سنمار" يُضرب لمين؟|لمن يُجازى على الإحسان بالإساءة
+3|أكمل المثل: "عند جهينة الخبر..."|اليقين
+3|أكمل المثل: "أبصر من..."|زرقاء اليمامة
+3|أكمل المثل: "أشأم من..."|البسوس
+3|أكمل المثل: "على أهلها جنت..."|براقش
+3|أكمل المثل: "أسمع جعجعة ولا أرى..."|طحناً
+3|أكمل المثل: "مكرهٌ أخاك لا..."|بطل
+3|أكمل: "ما هكذا يا سعد تُورد..."|الإبل`},
+{id:'puz',n:'ألغاز',ic:'puzzle',col:'#7c4dff',q:`1|ما الشيء اللي فيه مدن بلا بيوت وأنهار بلا ماء؟|الخريطة
+1|أخو أبوك وما هو عمك، مين هو؟|أبوك
+1|كم شهراً في السنة فيه 28 يوماً؟|كلها (12)
+1|عندك 3 تفاحات وأخذت منها 2، كم تفاحة معك؟|2
+1|ما العدد التالي: 1، 4، 9، 16، 25، ...؟|36
+1|ما الشيء اللي يتكلم كل اللغات؟|الصدى
+1|ما ناتج 15 × 15؟|225
+1|شيء ينكسر إذا قلت اسمه؟|الصمت
+2|ما الجذر التربيعي للعدد 169؟|13
+2|عمر أبوك ضعف عمرك، وعمرك 20. كم عمره بعد 10 سنوات؟|50
+2|ما العدد التالي: 1، 1، 2، 3، 5، 8، ...؟|13
+2|كم مرة تقدر تطرح 5 من 25؟|مرة وحدة (بعدها تصير 20)
+2|5 مكائن تصنع 5 قطع في 5 دقائق، كم دقيقة تحتاج 100 مكينة لصنع 100 قطعة؟|5 دقائق
+2|مضرب وكرة سعرهم 1.10 ريال، والمضرب أغلى من الكرة بريال. كم سعر الكرة؟|5 هللات
+2|ما العدد التالي: 2، 3، 5، 7، 11، ...؟|13
+2|رجل يقول عن صورة: "ما لي إخوان، وأبو هذا الرجل هو ولد أبوي". صورة مين؟|ولده
+3|ما العدد التالي: 1، 11، 21، 1211، 111221، ...؟|312211
+3|كم مرة يتطابق عقربا الساعات والدقائق خلال 12 ساعة؟|11 مرة
+3|حلزون في بئر عمقه 10 أمتار، يطلع 3 بالنهار وينزل 2 بالليل. بعد كم يوم يطلع؟|8 أيام
+3|أب وابنه مجموع عمريهما 36، والأب أكبر بـ 30 سنة. كم عمر الابن؟|3 سنوات
+3|كم مثلثاً في النجمة الخماسية المرسومة بخمسة خطوط؟|10
+3|ما الكلمة اللي تنكتب "غلط" في كل القواميس؟|كلمة "غلط"
+3|قطار طوله 1 كم يمشي 1 كم بالدقيقة ويدخل نفق طوله 1 كم. كم دقيقة لين يطلع بالكامل؟|دقيقتين
+3|ما أكبر عدد من 3 خانات مجموع خاناته 1؟|100`},
+{id:'cars',n:'سيارات',ic:'car',col:'#475569',q:`1|ما الحيوان في شعار لامبورغيني؟|الثور
+1|ما الحيوان في شعار فيراري؟|الحصان
+1|من أي دولة شركة سكودا؟|التشيك
+1|ما اسم علامة السيارات الكهربائية السعودية؟|سير (Ceer)
+1|ما الشركة المصنعة لسيارة سييرا؟|جي إم سي
+1|ما الشركة الأم لعلامة أودي؟|فولكس فاجن
+1|من أي دولة شركة رولز رويس؟|بريطانيا
+1|ما الحيوان في شعار بيجو؟|الأسد
+2|ما الشركة الأم لعلامة بنتلي؟|فولكس فاجن
+2|ما معنى اسم فولكس فاجن؟|سيارة الشعب
+2|ما الشركة المصنعة لسيارة كورفيت؟|شفروليه
+2|من أي دولة شركة كوينيغسيغ؟|السويد
+2|ما الشركة اليابانية المالكة لعلامة إنفينيتي؟|نيسان
+2|ما الشركة اليابانية المالكة لعلامة أكيورا؟|هوندا
+2|ما شركة السيارات الكهربائية الأمريكية اللي لها مصنع في مدينة الملك عبدالله الاقتصادية؟|لوسيد
+2|من أي دولة شركة سيات؟|إسبانيا
+3|من صنع أول سيارة بمحرك احتراق داخلي عام 1886؟|كارل بنز
+3|ما السيارة اللي بدأت الإنتاج الشامل عند فورد عام 1908؟|فورد موديل T
+3|ما الشركة الصينية المالكة لفولفو للسيارات؟|جيلي
+3|ما الشركة الهندية المالكة لجاكوار ولاند روفر؟|تاتا موتورز
+3|ما المجموعة اللي اندمجت فيها فيات كرايسلر وبيجو عام 2021؟|ستيلانتيس
+3|من أي اسم عائلي جاء اسم تويوتا؟|تويودا
+3|ما معنى اسم "سوبارو" اللي يظهر في شعارها؟|عنقود الثريا
+3|ما سيارة بوغاتي اللي تجاوزت 490 كم/س عام 2019؟|شيرون سوبر سبورت 300+`},
+{id:'gulf',n:'الخليج',ic:'dhow',col:'#0288d1',q:`1|في أي عام تأسس مجلس التعاون الخليجي؟|1981
+1|أين مقر الأمانة العامة لمجلس التعاون؟|الرياض
+1|ما أكبر إمارة في الإمارات مساحة؟|أبوظبي
+1|في أي عام تأسست دولة الإمارات؟|1971
+1|ما المضيق اللي يربط الخليج العربي بخليج عُمان؟|مضيق هرمز
+1|ما الجزيرة البحرينية اللي فيها مطار البحرين الدولي؟|المحرق
+1|من أول رئيس لدولة الإمارات؟|الشيخ زايد بن سلطان آل نهيان
+1|ما أعلى عملة في العالم من حيث القيمة؟|الدينار الكويتي
+2|في أي مدينة تأسس مجلس التعاون الخليجي؟|أبوظبي
+2|في أي عام استقلت الكويت؟|1961
+2|في أي عام استقلت قطر؟|1971
+2|ما أعلى قمة في عُمان؟|جبل شمس
+2|ما المتحف في الدوحة اللي صممه المعماري آي إم بي؟|متحف الفن الإسلامي
+2|ما الموقع البحريني المسجل في اليونسكو عام 2005؟|قلعة البحرين
+2|ما عملة عُمان؟|الريال العماني
+2|في أي إمارة يقع جبل جيس أعلى قمة في الإمارات؟|رأس الخيمة
+3|من أول أمين عام لمجلس التعاون الخليجي؟|عبدالله بشارة
+3|ما الإمارة اللي كانت تُعرف قديماً باسم "جلفار"؟|رأس الخيمة
+3|ما الاسم القديم للبحرين في الحضارات القديمة؟|دلمون
+3|ما أطول برج في الكويت؟|برج الحمراء
+3|من مؤسس دولة قطر الحديثة؟|الشيخ جاسم بن محمد آل ثاني
+3|ما العملة اللي كانت متداولة في الخليج قبل الستينات؟|الروبية (روبية الخليج)
+3|ما المدينة اللي كانت عاصمة البحرين قبل المنامة؟|المحرق
+3|ما الإمارة اللي عاصمتها مدينة بنفس اسمها على الساحل الشرقي للإمارات؟|الفجيرة`},
+{id:'inv',n:'اختراعات وعلماء',ic:'gear',col:'#b45309',q:`1|من صاحب أشهر محاولة طيران في الأندلس؟|عباس بن فرناس
+1|ما الشيء اللي اخترعه صامويل مورس؟|شفرة مورس (والتلغراف)
+1|من اخترع الديناميت؟|ألفريد نوبل
+1|من طوّر المحرك البخاري الشهير في القرن الثامن عشر؟|جيمس واط
+1|من اكتشف الدورة الدموية الصغرى؟|ابن النفيس
+1|من صاحب نظرية التطور بالانتقاء الطبيعي؟|تشارلز داروين
+1|من اكتشف قانون الطفو؟|أرخميدس
+1|من اخترع البطارية الكهربائية؟|أليساندرو فولتا
+2|من اكتشف الإلكترون؟|طومسون
+2|من اخترع الهاتف المحمول وأجرى أول مكالمة عام 1973؟|مارتن كوبر
+2|من العالمة اللي فازت بنوبل مرتين في الفيزياء والكيمياء؟|ماري كوري
+2|من طوّر أول لقاح ضد الجدري؟|إدوارد جينر
+2|من صاحب ساعة الفيل المائية الشهيرة؟|الجزري
+2|من رسم خريطة العالم الشهيرة لملك صقلية روجر الثاني؟|الإدريسي
+2|من اخترع التلفاز الميكانيكي الأول؟|جون لوجي بيرد
+2|من اكتشف قوانين الوراثة على نبات البازلاء؟|غريغور مندل
+3|من أول امرأة حصلت على شهادة في الطب؟|إليزابيث بلاكويل
+3|من مؤلف "الجامع لمفردات الأدوية والأغذية"؟|ابن البيطار
+3|من مكتشف الأشعة السينية؟|فيلهلم رونتغن
+3|من اخترع نظام التيار المتردد والمحرك الحثي؟|نيكولا تسلا
+3|من اكتشفا الشكل اللولبي المزدوج للحمض النووي عام 1953؟|واتسون وكريك
+3|من اخترع الميزان الحراري الزئبقي؟|فهرنهايت
+3|من العالم المسلم صاحب كتاب "الحاوي" في الطب؟|أبو بكر الرازي
+3|من اكتشف غاز الأكسجين مع شيله ولافوازييه؟|جوزيف بريستلي`},
+{id:'tv',n:'مسلسلات',ic:'mic',col:'#a855f7',q:`1|مسلسل "العاصوف" تدور أحداثه في أي مدينة؟|الرياض
+1|من بطل مسلسل "رأفت الهجان"؟|محمود عبدالعزيز
+1|من بطل مسلسل "الكبير أوي"؟|أحمد مكي
+1|مسلسل "خيوط المعازيب" عن أي حرفة؟|صناعة البشوت
+1|ما المسلسل الكويتي عن طلبة كويتيين يدرسون في القاهرة بالسبعينات؟|دفعة القاهرة
+1|من بطل مسلسل "الهيبة"؟|تيم حسن
+1|ما اسم شخصية سعد الفرج في "درب الزلق"؟|قحطه
+1|من بطلة مسلسل "خالتي قماشة"؟|حياة الفهد
+2|في أي عام عُرض "درب الزلق"؟|1977
+2|في أي عام بدأ عرض "طاش ما طاش"؟|1993
+2|من مخرج الأجزاء الأولى من "باب الحارة"؟|بسام الملا
+2|مسلسل "خيوط المعازيب" يدور في أي منطقة؟|الأحساء
+2|من مؤلف مسلسل "ليالي الحلمية"؟|أسامة أنور عكاشة
+2|من مخرج مسلسل "الزير سالم"؟|حاتم علي
+2|ما اسم شخصية عبدالحسين عبدالرضا في "درب الزلق"؟|حسينوه
+2|مسلسل "رشاش" مبني على قصة حقيقية لمين؟|رشاش العتيبي
+3|من بطل مسلسل "التغريبة الفلسطينية"؟|جمال سليمان
+3|من مؤلف مسلسل "درب الزلق"؟|عبدالأمير التركي
+3|في أي عام عُرض الجزء الأول من "باب الحارة"؟|2006
+3|من مؤلف قصة "رأفت الهجان"؟|صالح مرسي
+3|في أي عام عُرض "طاش العودة"؟|2023
+3|من بطلة مسلسل "أم هارون"؟|حياة الفهد
+3|من مخرج الموسم الأول من "العاصوف"؟|المثنى صبح
+3|ما اسم القرية في المسلسل السوري "ضيعة ضايعة"؟|أم الطنافس`},
+{id:'film',n:'أفلام عربية',ic:'star',col:'#e11d48',q:`1|من مثّل دور عمر المختار في فيلم "عمر المختار"؟|أنتوني كوين
+1|من مخرجة فيلم "وجدة"؟|هيفاء المنصور
+1|من مخرج فيلم "الناصر صلاح الدين"؟|يوسف شاهين
+1|من مخرج فيلم "عمر المختار"؟|مصطفى العقاد
+1|فيلم "هجان" السعودي يدور حول؟|سباقات الهجن
+1|من بطل فيلم "عسل أسود"؟|أحمد حلمي
+1|من بطل فيلم "ولاد رزق"؟|أحمد عز
+1|من مثّل دور صلاح الدين في "الناصر صلاح الدين"؟|أحمد مظهر
+2|في أي عام صدر فيلم "الرسالة"؟|1976
+2|فيلم "المصير" ليوسف شاهين عن أي فيلسوف؟|ابن رشد
+2|من بطل فيلم "الكيت كات"؟|محمود عبدالعزيز
+2|ما أول فيلم سعودي صُوّر بالكامل داخل المملكة؟|وجدة
+2|من بطل فيلم "شمس الزناتي"؟|عادل إمام
+2|ما الفيلم العربي اللي فاز بالسعفة الذهبية في مهرجان كان 1975؟|وقائع سنين الجمر
+2|من بطل فيلم "البريء" عام 1986؟|أحمد زكي
+2|ما الفيلم السعودي على نتفليكس من إخراج مشعل الجاسر عن رحلة في الصحراء؟|ناقة
+3|من مخرج فيلم "وقائع سنين الجمر"؟|محمد الأخضر حامينا
+3|ما أول فيلم مصري ناطق؟|أولاد الذوات (1932)
+3|من أدى دور حمزة في النسخة العربية من فيلم "الرسالة"؟|عبدالله غيث
+3|من أدى دور حمزة في النسخة الإنجليزية من فيلم "الرسالة"؟|أنتوني كوين
+3|ما أول فيلم رشحته السعودية لجائزة الأوسكار؟|وجدة
+3|من مخرج فيلم "باب الحديد"؟|يوسف شاهين
+3|من بطلة فيلم "الزوجة الثانية"؟|سعاد حسني
+3|من بطلا فيلم "الكرنك"؟|سعاد حسني ونور الشريف`},
+{id:'toon',n:'كرتون وأنمي',ic:'planet',col:'#ff7a1a',q:`1|ما الاسم الحقيقي للمحقق كونان؟|شينيتشي كودو
+1|من بطل "مغامرات الفضاء غريندايزر"؟|دوق فليد
+1|من المنافس الشهير لماجد في "كابتن ماجد"؟|بسام
+1|ما اسم الدكتور جار المحقق كونان؟|أغاسا
+1|ما القناة المشهورة بشعار "قناة شباب المستقبل"؟|سبيستون
+1|في أنمي "ون بيس" وش الكنز اللي يدورون عليه؟|ون بيس
+1|ما اسم بطل "بوكيمون" في النسخة العربية؟|آش
+1|في "المحقق كونان" ما اسم المنظمة الشريرة؟|المنظمة السوداء (الرجال بالأسود)
+2|في أي عام انطلقت قناة سبيستون؟|2000
+2|ما الاسم الياباني الأصلي لـ"كابتن ماجد"؟|كابتن تسوباسا
+2|ما الاسم الأصلي لـ"أبطال الديجيتال"؟|ديجيمون
+2|ما اسم صديق عدنان في "عدنان ولينا"؟|عبسي
+2|عائلة "فلونة" عاشت بعد غرق السفينة في؟|جزيرة مهجورة
+2|من مؤلف مانغا "ون بيس"؟|إيتشيرو أودا
+2|من مؤلف مانغا "المحقق كونان"؟|غوشو أوياما
+2|كم عدد كرات التنين في "دراغون بول"؟|7
+3|ما اسم استوديو الأنمي اللي شارك في تأسيسه هاياو ميازاكي؟|استوديو جيبلي
+3|ما الأنمي اللي فاز بأوسكار أفضل فيلم رسوم متحركة 2003؟|المخطوفة (Spirited Away)
+3|من مؤلف مانغا "كابتن تسوباسا"؟|يويتشي تاكاهاشي
+3|من مؤلف مانغا "ناروتو"؟|ماساشي كيشيموتو
+3|من مؤلف مانغا "دراغون بول"؟|أكيرا تورياما
+3|ما اسم مركز الدبلجة السوري الشهير بأعمال سبيستون؟|مركز الزهرة
+3|ما الاسم الياباني لكرتون "عدنان ولينا"؟|فتى المستقبل كونان
+3|ما الاسم الياباني لبطل "سلام دنك"؟|هاناميتشي ساكوراغي`},
+{id:'brand',n:'ماركات وشعارات',ic:'coin',col:'#ec4899',q:`1|ماركة رياضية شعارها قطة قافزة؟|بوما
+1|ماركة سيارات شعارها 4 حلقات متداخلة؟|أودي
+1|ماركة مشروب طاقة شعارها ثوران أحمران وشمس صفراء؟|ريد بُل
+1|ماركة ساعات شعارها تاج؟|رولكس
+1|ماركة شعارها تمساح أخضر؟|لاكوست
+1|ماركة أزياء شعارها حرفا C متقابلان؟|شانيل
+1|تطبيق شعاره طائر أزرق قبل ما يتغير لحرف X؟|تويتر
+1|من أي دولة شركة إيكيا؟|السويد
+2|ماركة سيارات شعارها 6 نجوم (عنقود الثريا)؟|سوبارو
+2|ماركة سيارات شعارها ثعبان يبتلع إنساناً؟|ألفا روميو
+2|ماركة سيارات شعارها رمح ثلاثي الشعب؟|مازيراتي
+2|شركة يابانية اسمها يعني "ثلاث ماسات"؟|ميتسوبيشي
+2|ماركة ساعات سويسرية شعارها حرف Ω؟|أوميغا
+2|ماركة أزياء بريطانية شعارها فارس على حصان يحمل راية؟|بربري
+2|ماركة إيطالية شعارها رأس ميدوسا؟|فيرساتشي
+2|ماركة سيارات شعارها حصان أسود داخل درع وعليه اسم شتوتغارت؟|بورشه
+3|من أي دولة أصل شركة ألعاب ليغو؟|الدنمارك
+3|ما معنى كلمة "ليغو" بالدنماركية؟|العب جيداً
+3|ما الشركة الأم لعلامتي زارا وماسيمو دوتي؟|إنديتكس
+3|ما الماركة اللي اسمها مأخوذ من إلهة النصر عند الإغريق؟|نايكي
+3|ما الماركة اللي اسمها مأخوذ من اسم مؤسسها أدولف داسلر؟|أديداس
+3|ما معنى كلمة "سامسونج" بالكورية؟|ثلاث نجوم
+3|ما ماركة الشوكولاتة السويسرية اللي يختبئ دب في شعارها؟|توبليرون
+3|ما اسم الطائر في شعار تويتر القديم؟|لاري`},
+{id:'land',n:'معالم العالم',ic:'column',col:'#0d9488',q:`1|في أي دولة تقع آثار ماتشو بيتشو؟|بيرو
+1|في أي دولة يقع معبد أنغكور وات؟|كمبوديا
+1|في أي مدينة دار الأوبرا الشهيرة اللي شكلها أشرعة؟|سيدني
+1|في أي مدينة يقع قصر الحمراء؟|غرناطة
+1|في أي مدينة يقع جسر البوابة الذهبية؟|سان فرانسيسكو
+1|في أي مدينة يقع الجامع الأموي؟|دمشق
+1|في أي دولة يقع معبد أبو سمبل؟|مصر
+1|في أي مدينة تقع آيا صوفيا؟|إسطنبول
+2|في أي جزيرة تقع تماثيل المواي الحجرية العملاقة؟|جزيرة الفصح
+2|في أي دولة يقع موقع ستونهنج؟|بريطانيا
+2|في أي دولة تقع قلعة نويشفانشتاين؟|ألمانيا
+2|في أي دولة تقع أطلال تشيتشن إيتزا؟|المكسيك
+2|في أي مدينة يقع صومعة حسان؟|الرباط
+2|في أي مدينة يقع جامع القرويين؟|فاس
+2|في أي دولة تقع مدينة تيمقاد الأثرية؟|الجزائر
+2|في أي مدينة يقع برج ميرديكا 118 ثاني أطول مبنى في العالم؟|كوالالمبور
+3|في أي دولة يقع معبد بوروبودور البوذي؟|إندونيسيا
+3|في أي دولة تقع مدينة لاليبيلا بكنائسها المنحوتة في الصخر؟|إثيوبيا
+3|في أي دولة تقع مدينة شبام بناطحات سحابها الطينية؟|اليمن
+3|في أي دولة تقع آثار بعلبك؟|لبنان
+3|في أي دولة يقع قصر بوتالا؟|الصين (التبت)
+3|في أي دولة تقع منطقة كابادوكيا الصخرية؟|تركيا
+3|في أي دولة يقع مسجد جِنّي الطيني الكبير؟|مالي
+3|في أي دولة يقع جسر أكاشي كايكيو؟|اليابان`},
+{id:'hrf',n:'حروف',ic:'letter',col:'#0d9488',note:'أي جواب صحيح يبدأ بالحرف ينقبل',q:`1|حيوان يبدأ بحرف (ز)|زرافة / زرزور
+1|عاصمة أوروبية تبدأ بحرف (ب)|برلين / باريس / بروكسل / بودابست / براغ / برن / بلغراد
+1|أكلة تبدأ بحرف (ك)|كبسة / كنافة / كباب / كفتة
+1|دولة تبدأ بحرف (ي)|اليمن / اليابان / اليونان
+1|كوكب يبدأ بحرف (ع)|عطارد
+1|سورة تبدأ بحرف (ط)|طه / الطور / الطلاق / الطارق
+1|مدينة سعودية تبدأ بحرف (ح)|حائل / حفر الباطن
+1|عاصمة عربية تبدأ بحرف (م)|مسقط / المنامة / مقديشو
+2|حيوان يبدأ بحرف (ض)|ضب / ضفدع / ضبع
+2|عاصمة تبدأ بحرف (ك)|كابول / كاتماندو / كانبرا / كوالالمبور / كاراكاس / كييف / كوبنهاغن
+2|عنصر كيميائي يبدأ بحرف (ن)|نيتروجين / نحاس / نيون / نيكل
+2|عملة تبدأ بحرف (ي)|يورو / ين / يوان
+2|دولة أفريقية تبدأ بحرف (غ)|غانا / غينيا / الغابون / غامبيا
+2|نهر يبدأ بحرف (د)|دجلة / الدانوب / دنيبر
+2|لاعب كرة عالمي يبدأ اسمه بحرف (ر)|رونالدو / رونالدينيو / راموس / روبن
+2|نادي سعودي يبدأ بحرف (ف) بعد "ال"|الفتح / الفيحاء / الفيصلي
+3|دولة أوروبية تبدأ بحرف (ل)|لوكسمبورغ / لاتفيا / ليتوانيا / ليختنشتاين
+3|عاصمة آسيوية تبدأ بحرف (ت)|تبليسي / تيمفو
+3|عنصر كيميائي يبدأ بحرف (ك)|كربون / كالسيوم / كلور / كبريت / كوبالت / كروم
+3|شاعر عربي يبدأ اسمه بحرف (ع)|عنترة / عمرو بن كلثوم / عمر أبو ريشة
+3|مدينة أوروبية تبدأ بحرف (ف)|فيينا / فلورنسا / فرانكفورت / فينيسيا
+3|دولة في الأمريكتين تبدأ بحرف (ك)|كندا / كولومبيا / كوبا / كوستاريكا
+3|حيوان بحري يبدأ بحرف (ق)|قرش / قنديل البحر
+3|عاصمة أفريقية تبدأ بحرف (أ)|أديس أبابا / أبوجا / أكرا / أسمرة`},
+{id:'flags',n:'أعلام الدول',ic:'pin',col:'#ef4444',gen:'flags'},
+{id:'act',n:'تمثيل',ic:'star',col:'#db2777',t:'act',q:`1|مثّل لفريقك بدون كلام|يصلح مكيف
+1|مثّل لفريقك بدون كلام|طيار
+1|مثّل لفريقك بدون كلام|يصيد سمك
+1|مثّل لفريقك بدون كلام|حلاق
+1|مثّل لفريقك بدون كلام|مصور
+1|مثّل لفريقك بدون كلام|يغير كفر
+1|مثّل لفريقك بدون كلام|حارس مرمى
+1|مثّل لفريقك بدون كلام|شيف
+2|مثّل لفريقك بدون كلام|يطيّر طيارة ورق
+2|مثّل لفريقك بدون كلام|يحلب ناقة
+2|مثّل لفريقك بدون كلام|يركّب خيمة في الهوا
+2|مثّل لفريقك بدون كلام|مذيع نشرة جوية
+2|مثّل لفريقك بدون كلام|يلعب بلوت ويغش
+2|مثّل لفريقك بدون كلام|يتصور سيلفي مع أسد
+2|مثّل لفريقك بدون كلام|رجل إطفاء
+2|مثّل لفريقك بدون كلام|مدرب يعصب على الحكم
 3|مثّل لفريقك بدون كلام|طيار يهبط في عاصفة
-3|مثّل لفريقك بدون كلام|رجل إطفاء ينقذ قطوة
-3|مثّل لفريقك بدون كلام|مذيع نشرة جوية
-3|مثّل لفريقك بدون كلام|يحلب ناقة
-3|مثّل لفريقك بدون كلام|مدرب يعصب على الحكم
-3|مثّل لفريقك بدون كلام|حلاق يقص شعر واحد يتحرك`},
+3|مثّل لفريقك بدون كلام|جراح في عملية دقيقة
+3|مثّل لفريقك بدون كلام|ساحر يطلّع أرنب من القبعة
+3|مثّل لفريقك بدون كلام|حارس متحف ينام وتنسرق لوحة
+3|مثّل لفريقك بدون كلام|واحد علق في المصعد
+3|مثّل لفريقك بدون كلام|عريس متأخر على زواجه
+3|مثّل لفريقك بدون كلام|لاعب يمثّل إصابة عشان ضربة جزاء
+3|مثّل لفريقك بدون كلام|شخص يحاول يمسك ذبابة`},
 {id:'snd',n:'أصوات',ic:'mic',col:'#0891b2',t:'act',q:`1|قلّد هالصوت وفريقك يخمن|قطوة
 1|قلّد هالصوت وفريقك يخمن|ديك
-1|قلّد هالصوت وفريقك يخمن|بوري سيارة
 1|قلّد هالصوت وفريقك يخمن|إسعاف
+1|قلّد هالصوت وفريقك يخمن|بوري سيارة
 1|قلّد هالصوت وفريقك يخمن|جرس الباب
+1|قلّد هالصوت وفريقك يخمن|مكينة قهوة
 1|قلّد هالصوت وفريقك يخمن|ضحكة طفل
-2|قلّد هالصوت وفريقك يخمن|مكينة قهوة
+1|قلّد هالصوت وفريقك يخمن|حمار
 2|قلّد هالصوت وفريقك يخمن|غسالة
 2|قلّد هالصوت وفريقك يخمن|طيارة تقلع
 2|قلّد هالصوت وفريقك يخمن|دباب
 2|قلّد هالصوت وفريقك يخمن|قطار
 2|قلّد هالصوت وفريقك يخمن|مطر
+2|قلّد هالصوت وفريقك يخمن|نغمة رسالة
+2|قلّد هالصوت وفريقك يخمن|مكنسة كهربائية
+2|قلّد هالصوت وفريقك يخمن|خيل يركض
 3|قلّد هالصوت وفريقك يخمن|مودم الإنترنت القديم
 3|قلّد هالصوت وفريقك يخمن|طابعة
 3|قلّد هالصوت وفريقك يخمن|منبه قديم
 3|قلّد هالصوت وفريقك يخمن|قلي في زيت
 3|قلّد هالصوت وفريقك يخمن|مشجعين في ملعب
-3|قلّد هالصوت وفريقك يخمن|مروحة سقف`},
-{id:'drw',n:'ارسم',ic:'puzzle',col:'#0e7490',t:'drw',q:`1|ارسم لفريقك|شمس
-1|ارسم لفريقك|بيت
+3|قلّد هالصوت وفريقك يخمن|مروحة سقف
+3|قلّد هالصوت وفريقك يخمن|فتح علبة مشروب غازي
+3|قلّد هالصوت وفريقك يخمن|سيارة ما تبي تشتغل`},
+{id:'drw',n:'ارسم',ic:'puzzle',col:'#0e7490',t:'drw',q:`1|ارسم لفريقك|نظارة
+1|ارسم لفريقك|مظلة
+1|ارسم لفريقك|دلة
+1|ارسم لفريقك|خيمة
+1|ارسم لفريقك|كاس
+1|ارسم لفريقك|صاروخ
 1|ارسم لفريقك|سمكة
-1|ارسم لفريقك|قلب
-1|ارسم لفريقك|شجرة
-1|ارسم لفريقك|قمر
-2|ارسم لفريقك|نظارة
-2|ارسم لفريقك|مظلة
-2|ارسم لفريقك|دلة
-2|ارسم لفريقك|خيمة
-2|ارسم لفريقك|برج
-2|ارسم لفريقك|كاس
-3|ارسم لفريقك|مسجد
-3|ارسم لفريقك|قطار
-3|ارسم لفريقك|صقر
-3|ارسم لفريقك|فانوس
-3|ارسم لفريقك|سيف
-3|ارسم لفريقك|جمل`},
+1|ارسم لفريقك|ساعة
+2|ارسم لفريقك|مسجد
+2|ارسم لفريقك|قطار
+2|ارسم لفريقك|صقر
+2|ارسم لفريقك|فانوس
+2|ارسم لفريقك|سيف
+2|ارسم لفريقك|جمل
+2|ارسم لفريقك|برج إيفل
+2|ارسم لفريقك|سلحفاة
+3|ارسم لفريقك|إشارة مرور
+3|ارسم لفريقك|حديقة حيوان
+3|ارسم لفريقك|مخيم في البر
+3|ارسم لفريقك|مباراة كرة قدم
+3|ارسم لفريقك|عرس
+3|ارسم لفريقك|شاطئ
+3|ارسم لفريقك|عاصفة رملية
+3|ارسم لفريقك|حفلة عيد ميلاد`},
 {id:'caps',n:'عواصم العالم',ic:'pin',col:'#dc2626',gen:'caps'},
 {id:'curr',n:'عملات',ic:'coin',col:'#ca8a04',gen:'curr'},
 {id:'calc',n:'حساب ذهني',ic:'math',col:'#1d4ed8',gen:'calc'}
+];
+
+/* أعلام مرسومة بالكود (نسبة 3:2) */
+const _st=(cx,cy,r,c,rot=0)=>{let p=[];for(let i=0;i<10;i++){const a=Math.PI/5*i-Math.PI/2+rot,rr=i%2?r*.382:r;p.push((cx+rr*Math.cos(a)).toFixed(2)+','+(cy+rr*Math.sin(a)).toFixed(2))}return`<polygon points="${p.join(' ')}" fill="${c}"/>`};
+const _h=(...c)=>c.map((x,i)=>`<rect y="${20/c.length*i}" width="30" height="${20/c.length+.05}" fill="${x}"/>`).join('');
+const _v=(...c)=>c.map((x,i)=>`<rect x="${30/c.length*i}" width="${30/c.length+.05}" height="20" fill="${x}"/>`).join('');
+const _cr=(cx,cy,r,c,bg,dx)=>`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${c}"/><circle cx="${cx+dx}" cy="${cy}" r="${r*.8}" fill="${bg}"/>`;
+const _nord=(bg,c,c2)=>`<rect width="30" height="20" fill="${bg}"/>`+(c2?`<rect x="8" width="6" height="20" fill="${c}"/><rect y="7" width="30" height="6" fill="${c}"/><rect x="9.5" width="3" height="20" fill="${c2}"/><rect y="8.5" width="30" height="3" fill="${c2}"/>`:`<rect x="9" width="4" height="20" fill="${c}"/><rect y="8" width="30" height="4" fill="${c}"/>`);
+const flags=[
+['اليابان',1,`<rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="6" fill="#bc002d"/>`],
+['فرنسا',1,_v('#0055a4','#fff','#ef4135')],
+['إيطاليا',1,_v('#009246','#fff','#ce2b37')],
+['ألمانيا',1,_h('#000','#dd0000','#ffce00')],
+['تركيا',1,`<rect width="30" height="20" fill="#e30a17"/>`+_cr(11,10,5,'#fff','#e30a17',1.3)+_st(17.2,10,2.2,'#fff',-Math.PI/2)],
+['الكويت',1,_h('#007a3d','#fff','#ce1126')+`<polygon points="0,0 7,6.67 7,13.33 0,20" fill="#000"/>`],
+['الإمارات',1,_h('#00732f','#fff','#000')+`<rect width="7.5" height="20" fill="#ff0000"/>`],
+['البحرين',1,`<rect width="30" height="20" fill="#ce1126"/><polygon points="0,0 7.5,0 11,2 7.5,4 11,6 7.5,8 11,10 7.5,12 11,14 7.5,16 11,18 7.5,20 0,20" fill="#fff"/>`],
+['قطر',1,`<rect width="30" height="20" fill="#8a1538"/><polygon points="0,0 8,0 11,1.11 8,2.22 11,3.33 8,4.44 11,5.56 8,6.67 11,7.78 8,8.89 11,10 8,11.11 11,12.22 8,13.33 11,14.44 8,15.56 11,16.67 8,17.78 11,18.89 8,20 0,20" fill="#fff"/>`],
+['سويسرا',1,`<rect width="30" height="20" fill="#d52b1e"/><rect x="13" y="4" width="4" height="12" fill="#fff"/><rect x="9" y="8" width="12" height="4" fill="#fff"/>`],
+['البرازيل',1,`<rect width="30" height="20" fill="#009c3b"/><polygon points="15,2 28,10 15,18 2,10" fill="#ffdf00"/><circle cx="15" cy="10" r="4.3" fill="#002776"/>`],
+['الولايات المتحدة',1,_h('#b22234','#fff','#b22234','#fff','#b22234','#fff','#b22234','#fff','#b22234','#fff','#b22234','#fff','#b22234')+`<rect width="12" height="10.77" fill="#3c3b6e"/>`+[...Array(20)].map((_,i)=>`<circle cx="${1.2+(i%5)*2.4}" cy="${1.3+Math.floor(i/5)*2.6}" r=".45" fill="#fff"/>`).join('')],
+['لبنان',1,_h('#ed1c24','#fff','#fff','#ed1c24')+`<polygon points="15,5 20,13.5 10,13.5" fill="#00a651"/><rect x="14.4" y="13" width="1.2" height="2" fill="#00a651"/>`],
+['مصر',2,_h('#ce1126','#fff','#000')+`<rect x="13.5" y="7.6" width="3" height="4.8" rx=".6" fill="#c09300"/>`],
+['اليمن',2,_h('#ce1126','#fff','#000')],
+['السودان',2,_h('#d21034','#fff','#000')+`<polygon points="0,0 10,10 0,20" fill="#007229"/>`],
+['الأردن',2,_h('#000','#fff','#007a3d')+`<polygon points="0,0 15,10 0,20" fill="#ce1126"/>`+_st(5,10,1.6,'#fff')],
+['فلسطين',2,_h('#000','#fff','#007a3d')+`<polygon points="0,0 10,10 0,20" fill="#ce1126"/>`],
+['ليبيا',2,`<rect width="30" height="20" fill="#239e46"/><rect width="30" height="15" fill="#000"/><rect width="30" height="5" fill="#e70013"/>`+_cr(14.5,10,2.4,'#fff','#000',.7)+_st(17.6,10,1.1,'#fff',-Math.PI/2)],
+['تونس',2,`<rect width="30" height="20" fill="#e70013"/><circle cx="15" cy="10" r="5" fill="#fff"/>`+_cr(14.2,10,3.6,'#e70013','#fff',.9)+_st(15.9,10,1.9,'#e70013',-Math.PI/2)],
+['الجزائر',2,_v('#006233','#fff')+_cr(15,10,5,'#d21034','#fff',1.3)+_st(16.7,10,2.2,'#d21034',-Math.PI/2)],
+['المغرب',2,`<rect width="30" height="20" fill="#c1272d"/><polygon points="15,5.2 16.3,9.2 20.4,9.2 17.1,11.6 18.4,15.6 15,13.1 11.6,15.6 12.9,11.6 9.6,9.2 13.7,9.2" fill="none" stroke="#006233" stroke-width=".9"/>`],
+['باكستان',2,`<rect width="30" height="20" fill="#01411c"/><rect width="7.5" height="20" fill="#fff"/>`+_cr(18.5,10,5,'#fff','#01411c',1.4)+_st(21.6,8.4,1.6,'#fff',-.6)],
+['بنغلاديش',2,`<rect width="30" height="20" fill="#006a4e"/><circle cx="13.5" cy="10" r="5.4" fill="#f42a41"/>`],
+['الصين',2,`<rect width="30" height="20" fill="#de2910"/>`+_st(5,5,3,'#ffde00')+_st(10,2,1,'#ffde00',.3)+_st(12,4,1,'#ffde00',.6)+_st(12,7,1,'#ffde00',.1)+_st(10,9,1,'#ffde00',.4)],
+['فيتنام',2,`<rect width="30" height="20" fill="#da251d"/>`+_st(15,10,6,'#ffff00')],
+['الأرجنتين',2,_h('#74acdf','#fff','#74acdf')+`<circle cx="15" cy="10" r="2" fill="#f6b40e"/>`],
+['اليونان',2,_h('#0d5eaf','#fff','#0d5eaf','#fff','#0d5eaf','#fff','#0d5eaf','#fff','#0d5eaf')+`<rect width="11.1" height="11.1" fill="#0d5eaf"/><rect x="4.44" width="2.22" height="11.1" fill="#fff"/><rect y="4.44" width="11.1" height="2.22" fill="#fff"/>`],
+['السويد',2,_nord('#006aa7','#fecc00')],
+['هولندا',2,_h('#ae1c28','#fff','#21468b')],
+['روسيا',2,_h('#fff','#0039a6','#d52b1e')],
+['بلجيكا',2,_v('#000','#fdda24','#ef3340')],
+['أيرلندا',2,_v('#169b62','#fff','#ff883e')],
+['نيجيريا',2,_v('#008751','#fff','#008751')],
+['النمسا',2,_h('#ed2939','#fff','#ed2939')],
+['بولندا',2,_h('#fff','#dc143c')],
+['إندونيسيا/موناكو',2,_h('#ff0000','#fff')],
+['أوكرانيا',2,_h('#0057b7','#ffd700')],
+['الدنمارك',3,_nord('#c8102e','#fff')],
+['فنلندا',3,_nord('#fff','#002f6c')],
+['النرويج',3,_nord('#ba0c2f','#fff','#00205b')],
+['ساحل العاج',3,_v('#f77f00','#fff','#009e60')],
+['رومانيا/تشاد',3,_v('#002b7f','#fcd116','#ce1126')],
+['مالي',3,_v('#14b53a','#fcd116','#ce1126')],
+['غينيا',3,_v('#ce1126','#fcd116','#009460')],
+['المجر',3,_h('#ce2939','#fff','#477050')],
+['بلغاريا',3,_h('#fff','#00966e','#d62612')],
+['ليتوانيا',3,_h('#fdb913','#006a44','#c1272d')],
+['إستونيا',3,_h('#0072ce','#000','#fff')],
+['كولومبيا',3,`<rect width="30" height="20" fill="#ce1126"/><rect width="30" height="15" fill="#003893"/><rect width="30" height="10" fill="#fcd116"/>`],
+['الصومال',3,`<rect width="30" height="20" fill="#4189dd"/>`+_st(15,10,4.5,'#fff')],
+['جامايكا',3,`<rect width="30" height="20" fill="#009b3a"/><polygon points="0,0 15,10 0,20" fill="#000"/><polygon points="30,0 15,10 30,20" fill="#000"/><path d="M0 0L30 20M30 0L0 20" stroke="#fed100" stroke-width="2.6"/>`],
+['عُمان',3,_h('#fff','#db161b','#008000')+`<rect width="8" height="20" fill="#db161b"/>`]
 ];
 
 const CTRY=`السعودية|الرياض|آسيا|ريال سعودي|1
@@ -850,6 +1241,8 @@ const CTRY=`السعودية|الرياض|آسيا|ريال سعودي|1
 
 const top = [
 {t:'أكبر دول العالم مساحةً',a:'روسيا|كندا|الولايات المتحدة/أمريكا|الصين|البرازيل|أستراليا|الهند|الأرجنتين|كازاخستان|الجزائر|الكونغو الديمقراطية/الكونغو|السعودية|المكسيك'},
+{t:'أكثر دول العالم سكاناً (تقديرات 2025)',a:'الهند|الصين|الولايات المتحدة/أمريكا|إندونيسيا|باكستان|نيجيريا|البرازيل|بنغلاديش|روسيا|إثيوبيا|المكسيك|اليابان|مصر'},
+{t:'أكبر مدن السعودية سكاناً (تعداد 2022)',a:'الرياض|جدة|مكة المكرمة/مكة|المدينة المنورة/المدينة|الدمام|الهفوف/الأحساء|تبوك|بريدة|الطائف|خميس مشيط'},
 {t:'أكبر الدول العربية مساحةً',a:'الجزائر|السعودية|السودان|ليبيا|موريتانيا|مصر|الصومال|اليمن|المغرب|العراق|عمان|سوريا|تونس'},
 {t:'أكبر الدول الأفريقية مساحةً',a:'الجزائر|الكونغو الديمقراطية/الكونغو|السودان|ليبيا|تشاد|النيجر|أنغولا|مالي|جنوب أفريقيا|إثيوبيا|موريتانيا|مصر|تنزانيا'},
 {t:'أكبر الدول الآسيوية مساحةً (بدون روسيا)',a:'الصين|الهند|كازاخستان|السعودية|إندونيسيا|إيران|منغوليا|باكستان|تركيا|ميانمار|أفغانستان|اليمن|تايلاند'},
@@ -858,14 +1251,44 @@ const top = [
 {t:'أكبر الجزر في العالم',a:'غرينلاند/جرينلاند|غينيا الجديدة|بورنيو|مدغشقر|بافن|سومطرة|هونشو|جزيرة فيكتوريا|بريطانيا العظمى/بريطانيا|إليسمير|سولاويزي|الجزيرة الجنوبية (نيوزيلندا)|جاوة'},
 {t:'أكبر البحيرات في العالم',a:'بحر قزوين/قزوين|سوبيريور|فيكتوريا|هورون|ميشيغان|تنجانيقا|بايكال|الدب العظيم|ملاوي|البحيرة العظمى للعبيد/العبيد|إيري|وينيبيغ|أونتاريو'},
 {t:'أطول الأنهار في العالم (الترتيب الشائع)',a:'النيل|الأمازون|اليانغتسي|المسيسيبي/ميزوري|ينيسي|النهر الأصفر|أوب|بارانا|الكونغو|آمور|لينا|الميكونغ|ماكنزي'},
-{t:'عناصر الجدول الدوري بالترتيب',a:'الهيدروجين|الهيليوم|الليثيوم|البيريليوم|البورون|الكربون|النيتروجين|الأكسجين|الفلور|النيون|الصوديوم|المغنيسيوم|الألومنيوم'},
-{t:'سور القرآن الكريم بالترتيب',a:'الفاتحة|البقرة|آل عمران|النساء|المائدة|الأنعام|الأعراف|الأنفال|التوبة|يونس|هود|يوسف|الرعد'},
-{t:'الأعداد الأولية بالترتيب',a:'2|3|5|7|11|13|17|19|23|29|31|37|41'},
-{t:'الأشهر الهجرية بالترتيب',a:'محرم|صفر|ربيع الأول|ربيع الآخر/ربيع الثاني|جمادى الأولى|جمادى الآخرة/جمادى الثانية|رجب|شعبان|رمضان|شوال|ذو القعدة|ذو الحجة'},
-{t:'الحروف الهجائية بالترتيب',a:'أ/ألف/ا|ب/باء|ت/تاء|ث/ثاء|ج/جيم|ح/حاء|خ/خاء|د/دال|ذ/ذال|ر/راء|ز/زاي|س/سين|ش/شين'},
-{t:'الأشهر الميلادية بالترتيب',a:'يناير/كانون الثاني|فبراير/شباط|مارس/آذار|أبريل/نيسان|مايو/أيار|يونيو/حزيران|يوليو/تموز|أغسطس/آب|سبتمبر/أيلول|أكتوبر/تشرين الأول|نوفمبر/تشرين الثاني|ديسمبر/كانون الأول'},
-{t:'كواكب المجموعة الشمسية من الأقرب للشمس (8 فقط)',a:'عطارد|الزهرة|الأرض|المريخ|المشتري|زحل|أورانوس|نبتون'}
+{t:'أكبر الولايات الأمريكية مساحةً',a:'ألاسكا|تكساس|كاليفورنيا|مونتانا|نيو مكسيكو|أريزونا|نيفادا|كولورادو|وايومنغ|أوريغون|أيداهو|يوتا|كانساس'}
 ];
+const missions=`خل أحد يعطيك جواله لأي سبب
+قول كلمة "سبحان الله" بعد ما يتكلم شخص معين 3 مرات
+خل شخصين يتصورون معك
+اسأل نفس السؤال لثلاثة أشخاص مختلفين
+امدح ساعة أو جزمة أحد بدون ما يحس
+خل أحد يصب لك القهوة أو الشاي
+قول "والله ما أدري" كجواب على 3 أسئلة
+غيّر مكانك في المجلس 3 مرات بدون ما أحد ينتبه
+خل أحد يضحك على نكتة قديمة تقولها
+اسأل أحد عن مطعم ينصحك فيه وتظاهر إنك ما تعرفه
+قول اسم لاعب كرة في كل سالفة تشارك فيها
+خل أحد يقول لك "صدق؟"
+اطلب من أحد يقرأ لك شي من جوالك
+تكلم عن الطقس 3 مرات خلال السهرة
+خل أحد يوقف ويجيب لك شي
+اسأل أحد عن عمره بطريقة غير مباشرة
+قلّد حركة يدين أحد بدون ما ينتبه
+قول مثل شعبي في 3 مواقف مختلفة
+خل أحد يشرح لك قواعد لعبة يعرفها
+اطلب نصيحة في موضوع وهمي من شخصين
+قول "تذكرون لما..." وألّف موقف ما صار
+خل أحد يعدّل لك الشماغ أو الثوب
+اذكر أكلة معينة في 3 سوالف مختلفة
+خل أحد يقول اسمك 5 مرات
+ابتسم لأحد كل ما يكلمك لمدة 10 دقايق
+خل أحد يوعدك بشي
+اسأل 3 أشخاص عن آخر صورة في جوالهم
+خل أحد يقوم من مكانه عشانك
+قول كلمة "كفو" بعد كل جملة لأحد معين
+خل الشلة يصوتون على شي أنت تقترحه
+أقنع أحد يجرب شي من أكلك أو شرابك
+قول إنك تبي تسافر لمكان غريب وخلهم يناقشونك
+اطلب من أحد يسوي لك مساج خفيف للكتف
+خل أحد يقلد صوت شخص مشهور
+اسأل أحد "وش رأيك فيني؟" بشكل طبيعي
+خل أحد يكتب شي في جوالك`.split('\n');
 
 const intr = `كم ساعة تنام باليوم؟|كم ساعة تقضي على الجوال باليوم؟
 كم كوب قهوة تشرب باليوم؟|كم مرة تفتح الثلاجة باليوم؟
@@ -1055,8 +1478,21 @@ const CH_F=['تخسر نقاط هذا التحدي','تصب القهوة للك�
 const LET='ابتثجحخدذرزسشصضطظعغفقكلمنهوي'.split('');
 const LCATS=['اسم ولد','اسم بنت','حيوان','نبات','جماد','بلاد','مدينة','أكلة','مهنة','لون','ماركة','لاعب أو نادي','فاكهة أو خضار','شيء في البيت','طائر أو حشرة','شيء في البر'];
 
-return {I,cats,CTRY,CONTS:['آسيا','أفريقيا','أوروبا','أمريكا الشمالية','أمريكا الجنوبية','أوقيانوسيا'],top,intr,hard,WORDS,WYR,LIKELY,CH_A,CH_M,CH_F,LET,HARD:'ثذضظغ',LCATS};
+return {I,cats,flags,missions,CTRY,CONTS:['آسيا','أفريقيا','أوروبا','أمريكا الشمالية','أمريكا الجنوبية','أوقيانوسيا'],top,intr,hard,WORDS,WYR,LIKELY,CH_A,CH_M,CH_F,LET,HARD:'ثذضظغ',LCATS};
 })();
+
+</script>
+<script>
+/* محتوى الألعاب الجديدة */
+const NEW = {
+WAVE:[['بارد','حار'],['رخيص','غالي'],['ممل','ممتع'],['سهل','صعب'],['صحي','مضر'],['قديم','حديث'],['هادي','مزعج'],['مخيف','لطيف'],['أكلة فطور','أكلة عشا'],['مشهور شوي','مشهور مرة'],['موهبة عادية','موهبة خارقة'],['شي يحبه الشياب','شي يحبه الشباب'],['مضيعة وقت','يستاهل الوقت'],['مبالغ فيه','يستاهل الضجة'],['ريحة كريهة','ريحة حلوة'],['ضعيف','قوي'],['صغير','ضخم'],['بطيء','سريع'],['حزين','مفرح'],['خطير','آمن'],['ذوق سيئ','ذوق رفيع'],['أكلة خفيفة','أكلة ثقيلة'],['هواية للكسالى','هواية متعبة'],['لعبة للأطفال','لعبة للكبار'],['يقرف','يشهي'],['عادي تسويه قدام الناس','عيب تسويه قدام الناس'],['اختراع تافه','اختراع غيّر العالم'],['شي تسويه يومياً','شي تسويه مرة بالعمر'],['حيوان أليف','حيوان متوحش'],['مسلسل ممل','مسلسل ما ينترك'],['هدية بايخة','هدية خيالية'],['وظيفة مريحة','وظيفة متعبة'],['مكان للهدوء','مكان للزحمة'],['أكل الشارع','أكل فاخر'],['غلطة بسيطة','فضيحة'],['تطبيق ما له داعي','تطبيق ما تستغني عنه'],['سيارة عائلية','سيارة شباب'],['مشروب صيفي','مشروب شتوي'],['شي يُنسى بسرعة','شي ما يُنسى'],['كلام فاضي','حكمة'],['رياضة هادية','رياضة عنيفة'],['أكثر شي يرفع الضغط','أكثر شي يروّق'],['إنجاز صغير','إنجاز عظيم'],['شي حلال يُكره','شي مستحب'],['مقلب خفيف','مقلب ثقيل']],
+QUIP:['أسوأ شي تقوله لأبو زوجتك أول مرة تشوفه','اسم مطعم أكيد بيفلس','أغبى سبب ممكن تتأخر عشانه عن الدوام','رسالة ترسلها بالغلط لقروب العايلة','وش اللي مكتوب في الصفحة الأخيرة من دفتر أبو مشعل؟','اختراع جديد محد طلبه','أسوأ اسم لفريق كورة','وش يقول الجمل لو تكلم؟','أسوأ شي تسمعه من الكابتن وأنت في الطيارة','لقب يناسب أكثر واحد ينام في الشلة','وش أول شي بتسويه لو صرت وزير ليوم واحد؟','أغرب شي ممكن تلقاه في ثلاجة عزوبي','اسم عطر فاشل','أسوأ نصيحة ممكن تعطيها لعريس','وش يقول الحلاق وهو يخرب راسك؟','شعار حملة انتخابية لعمدة الحارة','أسوأ مكان تخطب فيه','شي ما تبي تسمعه من دكتور الأسنان','وش مكتوب على ظهر تيشيرت أبوك؟','عنوان لمسلسل رمضاني ما أحد بيتابعه','أسوأ اسم لمحل شاورما','وش يفكر فيه القط وهو يطالعك؟','أغبى شي ممكن تسويه في مقابلة وظيفة','رسالة صوتية مدتها 10 دقايق، وش فيها؟','أسوأ هدية تجيبها لأمك','وش السر اللي يخبيه الجيران؟','أغرب سؤال في اختبار القيادة','أسوأ شي يصير في الكشتة','اسم تطبيق جديد ما له أي فايدة','وش يقول الواي فاي لو تكلم؟','آخر كلمة تقولها قبل ما تنام في المسجد وقت الخطبة','أسوأ وصف لنفسك في السيرة الذاتية','لو الجوال تكلم عنك، وش بيقول؟','نكتة يقولها أبوك كل عزيمة','أسوأ شي تكتبه في بطاقة تهنئة زواج','عذر ما يُصدّق عشان ما تحضر العزيمة','وش أكثر شي يزعّل الثلاجة؟','شي يسويه السعوديين وما يفهمه أي أحد ثاني','أسوأ اسم لمولود','اسم دورة تدريبية ما تحتاجها البشرية','أسوأ وقت تعطس فيه','وش يدور في بال الحارس وقت ضربة الجزاء؟','نصيحة مضروبة من عمك','أسوأ شي ممكن تلقاه في كبسة','وش يقول الطفل في أول كلمة لو كان سعودي 100%؟','أسوأ إعلان لمكيف','لو صار لك برنامج طبخ، وش اسمه؟','وش تقول لو انقفل عليك الأسانسير مع مديرك؟'],
+HERD:['أكلة سعودية','شي تحطه في الشاي','لون سيارة','مدينة سعودية','فاكهة صيفية','لاعب كورة سعودي','مشروب الصباح','شي تاخذه للكشتة','اسم ولد شائع','اسم بنت شائع','تطبيق تفتحه أول ما تصحى','حيوان في الصحراء','ماركة جوال','مسلسل كويتي قديم','رقم من 1 إلى 10','حلى سعودي','نادي سعودي','دولة تسافر لها بالصيف','شي تلقاه في المطبخ','شي يزعّلك في الزحمة','أشهر بهار','وجبة بالعيد','رياضة غير الكورة','شي ريحته حلوة','حشرة تكرهها','نوع تمر','شي بالشنطة','لعبة بلايستيشن','جزء من السيارة','أكلة سريعة','شي تشوفه بالسماء','مهنة','آلة موسيقية','شي تسويه بالويكند','حرف عربي','لون','ماركة سيارة','فاكهة شتوية','شي بالحمام','ملعب سعودي'],
+CODE:['قمر','شمس','نخلة','بحر','جمل','صقر','قلم','كتاب','مفتاح','باب','سيف','درع','تاج','ملك','طيارة','قطار','سيارة','جسر','برج','قلعة','نجمة','ورقة','شجرة','وردة','ثلج','نار','ماء','رمل','جبل','وادي','قهوة','شاي','تمر','عسل','خبز','رز','ليمون','موز','تفاح','بطيخ','كرة','ملعب','حكم','هدف','ساعة','جوال','شاشة','كاميرا','رسالة','بريد','دكتور','مدرسة','معلم','طالب','مستشفى','سوق','مطعم','فندق','مطار','خيمة','بيت','شباك','سرير','كرسي','طاولة','مرآة','عين','يد','قلب','رأس','ظل','حلم','ليل','صباح','مطر','غيمة','رعد','ريح','ذهب','فضة','حديد','ماس','لؤلؤ','سفينة','قارب','شبكة','سمكة','حوت','قرش','أسد','ذئب','ثعلب','حصان','نحلة','نملة','عنكبوت','فراشة','بومة','غراب','حمامة','قطة','كلب','دب','فيل','زرافة','فأر','ثعبان','تمساح','صحراء','غابة','جزيرة','نهر','بئر','عمود','حبل','سلم','بالون','هدية','عيد','عرس','بشت','عقال','شماغ','خاتم','عطر','بخور','دلة','فنجال','صحن','ملعقة','سكين','قدر','فرن','ثلاجة','مكيف','لمبة','كهرباء','بطارية','صاروخ','فضاء','كوكب','روبوت','لغز','كنز','خريطة','بوصلة','قناع','شبح','ساحر','بطل','لص','شرطي','جندي','قائد','طباخ','فلاح','بحار','طيار','رسام','شاعر','مغني','ممثل'],
+BOMB:['شي تلقاه في المطبخ','اسم لاعب كورة','دولة عربية','ماركة سيارة','أكلة','حيوان','مدينة سعودية','مهنة','شي في الفصل','فاكهة أو خضار','اسم مسلسل','تطبيق جوال','شي في السيارة','نادي كورة','عاصمة','لاعب سعودي','شي أزرق','شي له عجلات','شي تلبسه','شي بالبقالة','شي يطير','شي في البحر','ماركة ملابس','رياضة','شي ريحته حلوة','شي يُشرب','شي له أرجل','جزء من الجسم','شي في الحمام','اسم ولد','اسم بنت','فيلم أو كرتون','شي حار','شي بارد','شي يُكسر بسهولة','آلة أو جهاز','شي ذهبي','شي في المدرسة','حلويات','عمارة أو معلم مشهور'],
+BOMBX:['قل كلمة فيها حرف "{L}"','قل كلمة تبدأ بـ "{L}"','قل كلمة تخلص بـ "{L}"']
+};
+const NW=NEW;
 
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
@@ -1077,20 +1513,23 @@ function same(g,item){const ng=norm(g);if(!ng)return false;return String(item).s
 const CFG=window.WK_CONFIG||{};
 const IN_CLAUDE=!!(window.claude&&window.claude.use);
 const BASE='https://claude.ai/artifact/9F5GUkj1EWZ9mDVc3o1xMH';
-const TCOL=['#ff5a3c','#2563eb','#13795b','#7a3cff','#d97706','#e11d48'];
+const TCOL=['#ff4f79','#2563eb','#13795b','#7a3cff','#d97706','#e11d48'];
 const LVL={1:['سهل','#16a06a'],2:['متوسط','#d97706'],3:['صعب','#e23b3b']};
 
 /* ---------- الصوت ---------- */
 let AC;
 function beep(f,d,t){if(!S.sound)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.type=t||'sine';o.frequency.value=f;o.connect(g);g.connect(AC.destination);g.gain.setValueAtTime(.18,AC.currentTime);g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);o.start();o.stop(AC.currentTime+d)}catch(e){}}
-const sWin=()=>{beep(660,.12);setTimeout(()=>beep(990,.22),110)},sLose=()=>beep(180,.4,'sawtooth');
+const sWin=()=>{[523,659,784,1047].forEach((f,i)=>setTimeout(()=>beep(f,.16,'triangle'),i*90))},sLose=()=>{beep(220,.25,'sawtooth');setTimeout(()=>beep(160,.4,'sawtooth'),180)};
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function flash(t,c){if(RM)return;const d=document.createElement('div');d.className='flash';d.style.background=(c||'#2b1055')+'e6';d.innerHTML=`<b>${esc(t)}</b>`;document.body.appendChild(d);setTimeout(()=>d.remove(),1450)}
+function confetti(){if(RM)return;const cv=$('#confetti');cv.hidden=false;const ctx=cv.getContext('2d');cv.width=innerWidth;cv.height=innerHeight;const cols=['#ff4f79','#ffd23f','#16a06a','#2563eb','#7a3cff','#e11d48'];const ps=[...Array(160)].map(()=>({x:Math.random()*cv.width,y:-20-Math.random()*cv.height*.5,vx:(Math.random()-.5)*3,vy:2+Math.random()*4,r:Math.random()*6.28,s:5+Math.random()*7,c:pick(cols)}));let t=0;const step=()=>{ctx.clearRect(0,0,cv.width,cv.height);ps.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.r+=.1;ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.r);ctx.fillStyle=p.c;ctx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);ctx.restore()});if(++t<220)requestAnimationFrame(step);else{cv.hidden=true}};step()}
 
 /* ---------- الحالة ---------- */
 const DEF={rounds:3,pts:100,pen:0,timer:30,sound:true,shuf:false,
  hjSel:[],hjN:6,hjPer:2,hjTime:60,hjSteal:20,hjHelp:true,hjBuzz:true,
  ttStr:5,ttTrap:5,ttMul:1,ttMode:'alt',discuss:120,bfDecoy:1,drawTime:80,
  spies:1,spyCats:Object.keys(D.WORDS),chCats:Object.keys(D.WORDS),chMode:'عشوائي',chTime:60,
- lCount:5,lTime:90,hard:false,chTimer:true,mDiff:2,ops:['+','-','×','÷']};
+ lCount:5,lTime:90,hard:false,chTimer:true,mDiff:2,ops:['+','-','×','÷'],raceCats:[],qTime:60,bombMin:20,bombMax:55,raceT:20,raceN:10,msMin:60,msPts:200};
 const S=Object.assign({},DEF,LS.get('set',{}));
 let P=LS.get('p',{mode:'teams',teams:[{n:'الفريق الأول',m:[]},{n:'الفريق الثاني',m:[]}],solo:[]});
 let CU=LS.get('custom',{cats:[],tops:[]});
@@ -1112,6 +1551,9 @@ function drawInf(g,gen){for(let i=0;i<400;i++){const it=gen();if(!isUsed(g,it.ke
 const IDB={db:null,async open(){if(this.db)return this.db;return new Promise(res=>{try{const r=indexedDB.open('wk-media',1);r.onupgradeneeded=()=>r.result.createObjectStore('m');r.onsuccess=()=>{this.db=r.result;res(r.result)};r.onerror=()=>res(null)}catch(e){res(null)}})},
  async tx(mode,fn){const db=await this.open();if(!db)return null;return new Promise(res=>{try{const t=db.transaction('m',mode);const st=t.objectStore('m');const r=fn(st);t.oncomplete=()=>res(r&&r.result);t.onerror=()=>res(null)}catch(e){res(null)}})},
  put(k,v){return this.tx('readwrite',s=>s.put(v,k))},get(k){return this.tx('readonly',s=>s.get(k))},del(k){return this.tx('readwrite',s=>s.delete(k))}};
+function ytId(u){const m=/(?:youtu\.be\/|[?&]v=|shorts\/|embed\/)([\w-]{11})/.exec(u);return m?m[1]:null}
+function ytStart(u){const m=/[?&](?:t|start)=(\d+)/.exec(u);return m?+m[1]:0}
+function showUrl(el,u){if(!el||!/^https:\/\//i.test(u||''))return;const id=ytId(u);if(id){const st=ytStart(u);el.innerHTML=`<iframe src="https://www.youtube.com/embed/${id}?autoplay=1&rel=0${st?'&start='+st:''}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="مقطع"></iframe>`;return}const p=u.split('?')[0].toLowerCase();const e=esc(u);if(/\.(jpe?g|png|gif|webp|svg|avif)$/.test(p))el.innerHTML=`<img alt="" src="${e}">`;else if(/\.(mp3|wav|ogg|m4a|aac)$/.test(p))el.innerHTML=`<audio controls autoplay src="${e}"></audio>`;else if(/\.(mp4|webm|mov|m4v)$/.test(p))el.innerHTML=`<video controls autoplay playsinline src="${e}"></video>`;else el.innerHTML=`<a href="${e}" target="_blank" rel="noopener">افتح المقطع</a>`}
 async function showMedia(el,key,type){const b=await IDB.get(key);if(!b||!el)return;const u=URL.createObjectURL(b);el.innerHTML=type==='image'?`<img alt="" src="${u}">`:type==='audio'?`<audio controls src="${u}"></audio>`:`<video controls playsinline src="${u}"></video>`}
 
 /* ---------- المؤقت ---------- */
@@ -1137,7 +1579,7 @@ const Net={
     peer.on('error',e=>{if(e.type==='unavailable-id'){peer.destroy();rej(e)}else if(!st&&!conns.size&&e.type!=='peer-unavailable')rej(e)});
     peer.on('disconnected',()=>{setTimeout(()=>{try{if(!peer.destroyed)peer.reconnect()}catch(e){}},1500)});
     peer.on('connection',cn=>{conns.set(cn.peer,cn);cn.on('open',()=>{if(st)try{cn.send({t:'h',s:st})}catch(e){}});
-     cn.on('data',d=>{if(d&&d.t==='p'&&d.p&&typeof d.p==='object'){const p={};for(const k of['p','n','tm','a'])if(k in d.p)p[k]=d.p[k];pres.set(cn.peer,{p,at:Date.now()});emit()}});
+     cn.on('data',d=>{if(d&&d.t==='p'&&d.p&&typeof d.p==='object'){const p={};for(const k of['p','n','tm','a','rc','tok','cmd'])if(k in d.p)p[k]=d.p[k];pres.set(cn.peer,{p,at:Date.now()});emit()}});
      cn.on('close',()=>{if(conns.get(cn.peer)===cn){conns.delete(cn.peer);pres.delete(cn.peer);emit()}});cn.on('error',()=>{})})});return h}catch(e){if(e.type!=='unavailable-id')throw e}}
   throw{code:'no-id'}},
  async join(code,onHost,onState){const k=this.kind();if(!k)throw{code:'no-network'};
@@ -1155,15 +1597,26 @@ const Net={
 const joinLink=(code,extra)=>IN_CLAUDE?BASE+'#join-'+code+(extra?'-'+extra:''):location.origin+location.pathname+'?join='+code+(extra?'&k='+extra:'')+(new URLSearchParams(location.search).get('ps')?'&ps='+new URLSearchParams(location.search).get('ps'):'');
 
 /* ---------- غرفة الجوالات (المضيف) ---------- */
-const R={h:null,code:'',peers:[],ask:null,err:'',busy:false};
+const R={h:null,code:'',peers:[],ask:null,err:'',busy:false,tok:'',ctlEls:[],last:{},rc:null};
+const remotes=()=>R.peers.filter(p=>p.presence&&p.presence.rc&&p.presence.tok===R.tok);
+function ctlLabel(e){if(e.dataset.play)return'العب: '+GM[e.dataset.play].n;if(e.dataset.act==='sc')return(+e.dataset.s>0?'+ ':'− ')+e.dataset.p;return(e.getAttribute('aria-label')||e.textContent||'').replace(/\s+/g,' ').trim().slice(0,34)}
+function buildCtl(){const scope=!ov.hidden?md:(!$('#game').hidden?document.querySelector('#game'):document.querySelector('#host'));const els=[...scope.querySelectorAll('[data-act],[data-play],[data-go]'+(!ov.hidden?'':',#tmP,#tmA'))].filter(e=>!e.disabled&&e.offsetParent!==null&&e.id!=='peek'&&ctlLabel(e)&&!e.classList.contains('sw'));R.ctlEls=els.slice(0,48);
+ const inp=[...scope.querySelectorAll('input:not([type=checkbox]):not([type=file]):not([type=number]):not([type=range]),textarea')].find(e=>e.offsetParent!==null);let info='';
+ if(G.id==='hj'&&G.q&&G.q.cell)info=G.q.cell.q.q+' — الجواب: '+G.q.cell.q.a;else if(G.id==='race'&&G.it&&G.it.a)info=G.it.q+' — الجواب: '+G.it.a;else{const q=stage.querySelector('.q');info=(G.id?GM[G.id].n+': ':'')+(q?q.textContent.trim():'الصفحة الرئيسية')}
+ return{ctl:R.ctlEls.map(e=>({t:ctlLabel(e),c:e.classList.contains('pri')?1:e.classList.contains('sun')?2:e.classList.contains('ok')?3:0})),inp:inp?(inp.placeholder||'اكتب هنا').slice(0,40):'',info:info.slice(0,220),tm:$('#tmBox').hidden?'':$('#tm').textContent}}
+let rcT=0;function rcPush(){clearTimeout(rcT);rcT=setTimeout(()=>{if(R.h&&remotes().length)pushHost()},180)}
+new MutationObserver(rcPush).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['disabled','hidden','class']});
+function remoteCmds(){for(const p of remotes()){const c=p.presence.cmd;if(!c||R.last[p.peer]===c.id)continue;R.last[p.peer]=c.id;
+ if(typeof c.i==='number'){let el=R.ctlEls[c.i];if(!el||ctlLabel(el)!==c.l)el=R.ctlEls.find(e=>ctlLabel(e)===c.l);if(el){if(el.id==='peek'){flash('الكلمة في جوال المقدم','#334155')}else el.click()}}
+ else if(typeof c.v==='string'){const scope=!ov.hidden?md:stage;const inp=[...scope.querySelectorAll('input:not([type=checkbox]):not([type=file]):not([type=number]),textarea')].find(e=>e.offsetParent!==null);if(inp){inp.value=c.v.slice(0,90);inp.dispatchEvent(new Event('input',{bubbles:true}));const f=inp.closest('form');if(f){if(f.requestSubmit)f.requestSubmit();else f.dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}))}}}}}
 const phones=()=>R.peers.filter(p=>!p.sameTab&&p.presence&&p.presence.p&&p.presence.n).map(p=>({n:String(p.presence.n).slice(0,24),tm:String(p.presence.tm||'').slice(0,40),a:p.presence.a,at:p.updatedAt}));
 function answers(){if(!R.ask)return[];return phones().filter(x=>x.a&&x.a.id===R.ask.id).map(x=>({n:x.n,tm:x.tm,v:x.a.v,at:x.at,part:x.tm&&parts().includes(x.tm)?x.tm:partOf(x.n)})).sort((a,b)=>a.at-b.at)}
-function pushHost(){if(!R.h)return;let st={h:1,g:G.id?GM[G.id].n:'',tms:P.mode==='teams'?P.teams.map(t=>t.n):[],cols:P.mode==='teams'?P.teams.map((t,i)=>TCOL[i%6]):[],ppl:people().slice(0,40),pt:P.mode==='teams'?people().slice(0,40).map(partOf):[],ask:R.ask};if(JSON.stringify(st).length>3600&&R.ask)st.ask={...R.ask,o:(R.ask.o||[]).map(x=>String(x).slice(0,60))};R.h.presence(st)}
+function pushHost(){if(!R.h)return;let st={h:1,rc:remotes().length?buildCtl():null,g:G.id?GM[G.id].n:'',tms:P.mode==='teams'?P.teams.map(t=>t.n):[],cols:P.mode==='teams'?P.teams.map((t,i)=>TCOL[i%6]):[],ppl:people().slice(0,40),pt:P.mode==='teams'?people().slice(0,40).map(partOf):[],ask:R.ask};if(JSON.stringify(st).length>3600&&st.rc){st.rc.info=st.rc.info.slice(0,80);st.rc.ctl=st.rc.ctl.slice(0,24)}if(JSON.stringify(st).length>3600&&R.ask)st.ask={...R.ask,o:(R.ask.o||[]).map(x=>String(x).slice(0,60))};R.h.presence(st)}
 function setAsk(k,q,x){R.ask={id:Date.now().toString(36)+rnd(999),k,q:String(q||'').slice(0,300),...(x||{})};pushHost()}
 function clearAsk(){if(R.ask){R.ask=null;pushHost()}}
 function mergePhones(){let ch=false;for(const x of phones()){if(P.mode==='teams'){const t=P.teams.find(t=>t.n===x.tm);if(t&&!t.m.includes(x.n)){P.teams.forEach(o=>o.m=o.m.filter(m=>m!==x.n));t.m.push(x.n);ch=true}}else if(!P.solo.includes(x.n)){P.solo.push(x.n);ch=true}}if(ch){save();drawHome();drawBoard();pushHost()}}
-function onPeers(list){R.peers=list;mergePhones();const n=phones().length;for(const id of['#phN','#phN2']){$(id).hidden=!n;$(id).textContent=n}if(!ov.hidden&&$('#roomList'))drawRoomList();G.onRoom&&G.onRoom()}
-async function openRoom(){if(R.h||R.busy)return;R.busy=true;R.err='';openRoomModal();try{const h=await Net.host(onPeers);R.h=h;R.code=h.code;pushHost()}catch(e){R.err=(e&&(e.type||e.code))||'error'}R.busy=false;openRoomModal()}
+function onPeers(list){const hadR=remotes().length;R.peers=list;remoteCmds();if(remotes().length&&!hadR)pushHost();mergePhones();const n=phones().length;for(const id of['#phN','#phN2']){$(id).hidden=!n;$(id).textContent=n}if(!ov.hidden&&$('#roomList'))drawRoomList();G.onRoom&&G.onRoom()}
+async function openRoom(){if(R.h||R.busy)return;R.busy=true;R.err='';openRoomModal();try{const h=await Net.host(onPeers);R.h=h;R.code=h.code;R.tok=Math.random().toString(36).slice(2,8);pushHost()}catch(e){R.err=(e&&(e.type||e.code))||'error'}R.busy=false;openRoomModal()}
 const phoneMode=()=>!!R.h&&phones().length>0;
 const phonesOf=p=>phones().filter(x=>(x.tm&&x.tm===p)||partOf(x.n)===p).map(x=>x.n);
 const inboxHtml=(list,btn)=>list.length?`<div class="inbox">${list.map((a,i)=>`<div style="--c:${colOf(a.part)}" class="${a.yes?'yes':''}"><b>${esc(a.n)}</b><span>${esc(a.txt??a.v)}</span>${btn?btn(a,i):''}</div>`).join('')}</div>`:'';
@@ -1180,29 +1633,45 @@ document.addEventListener('change',e=>{const k=e.target.dataset&&e.target.datase
 function reopts(){document.querySelectorAll('[data-optbox]').forEach(el=>{const f=el.dataset.optbox;el.innerHTML=f==='global'?globalOpts(el.dataset.short==='1'):GM[f].opts()})}
 
 /* ---------- مولدات ---------- */
-const allCats=()=>D.cats.concat(CU.cats.map(c=>({id:c.id,n:c.n,ic:c.ic||'star',col:c.col||'#0b464d',custom:1,_p:c.q.map((x,i)=>({lvl:+x.lvl||1,q:x.q,a:x.a,m:x.m,mt:x.mt,key:c.id+':'+(x.k||i)}))})));
+const allCats=()=>D.cats.concat(CU.cats.map(c=>({id:c.id,n:c.n,ic:c.ic||'star',col:c.col||'#2b1055',custom:1,_p:c.q.map((x,i)=>({lvl:+x.lvl||1,q:x.q,a:x.a,m:x.m,mt:x.mt,u:x.u,key:c.id+':'+(x.k||i)}))})));
 const catPool=c=>{if(c._p)return c._p;let p=[];
  if(c.gen==='caps'){D.CTRY.forEach(r=>{p.push({lvl:+r[4],q:`ما عاصمة ${r[0]}؟`,a:r[1],key:'cap'+r[0]});if(r[0]!==r[1])p.push({lvl:Math.min(3,+r[4]+1),q:`${r[1]} عاصمة أي دولة؟`,a:r[0],key:'rcap'+r[0]})})}
  else if(c.gen==='curr'){D.CTRY.filter(r=>r[3]).forEach(r=>p.push({lvl:+r[4],q:`ما عملة ${r[0]}؟`,a:r[3],key:'cur'+r[0]}))}
  else if(c.gen==='calc'){p=null}
+ else if(c.gen==='flags'){D.flags.forEach(f=>p.push({lvl:f[1],q:'علم أي دولة هذا؟',a:f[0].replace('/',' أو '),svg:f[2],key:'flag'+f[0]}))}
  else p=c.q.split('\n').map((l,i)=>{const[a,b,cc]=l.split('|');return{lvl:+a,q:b,a:cc,key:c.id+i}});
  return c._p=p};
 function calcQ(l){const r=(a,b)=>a+rnd(b-a+1);let a,b,e,ans;if(l===1){a=r(2,9);b=r(2,5);e=`${a} + ${b}`;ans=a+b;if(Math.random()<.5){a=r(2,5);b=r(2,5);e=`${a} × ${b}`;ans=a*b}}else if(l===2){a=r(6,12);b=r(6,12);e=`${a} × ${b}`;ans=a*b;if(Math.random()<.5){a=r(25,95);b=r(15,60);e=`${a} + ${b}`;ans=a+b}}else{a=r(13,49);b=r(6,9);const c2=r(11,60);e=`${a} × ${b} + ${c2}`;ans=a*b+c2}return{lvl:l,q:`كم ناتج ${e}؟`,a:String(ans),key:'calc'+e}}
-function mathGen(){const ops=S.ops.length?S.ops:['+'],d=+S.mDiff,o=pick(ops),r=(a,b)=>a+rnd(b-a+1);let a,b,ans;
- if(o==='+'){[a,b]=d===1?[r(1,20),r(1,20)]:d===2?[r(10,99),r(10,99)]:[r(100,999),r(100,999)];ans=a+b}
- else if(o==='-'){[a,b]=d===1?[r(5,20),r(1,10)]:d===2?[r(30,150),r(10,99)]:[r(300,999),r(100,499)];if(b>a)[a,b]=[b,a];ans=a-b}
- else if(o==='×'){[a,b]=d===1?[r(2,9),r(2,9)]:d===2?[r(3,12),r(3,12)]:[r(12,99),r(3,9)];ans=a*b}
- else{b=d===1?r(2,5):d===2?r(2,12):r(3,15);ans=d===1?r(2,10):d===2?r(2,12):r(5,25);a=b*ans}
- let e=`${a} ${o} ${b}`;if(d===3&&Math.random()<.3){const c=r(2,30);e+=` + ${c}`;ans+=c}return{key:e,q:e,a:ans}}
 const bfPool=()=>D.cats.filter(c=>!c.gen&&!c.t&&c.id!=='hrf').flatMap(c=>catPool(c).filter(x=>x.a.length<=28).map(x=>({key:x.key,q:x.q,a:x.a})));
 const wordPool=cats=>(cats.length?cats:Object.keys(D.WORDS)).flatMap(c=>(D.WORDS[c]||[]).map(w=>({key:c+':'+w,w,c})));
 const topLists=()=>D.top.map((l,i)=>({key:'t'+i,l})).concat(CU.tops.map((l,i)=>({key:'u'+(l.k||i),l})));
 
 /* ---------- قائمة الألعاب ---------- */
 const GAMES=[
-{id:'hj',n:'هات الجواب',ic:'star',col:'#ff5a3c',ph:'جرس، وكلمة سرية للممثل والرسام',d:'لوحة تصنيفات مصورة: 200 سهل، 400 متوسط، 600 صعب. فيها معلومات، مسلسلات، أفلام، سبيستون، حروف، تمثيل، أصوات ورسم.',
+{id:'hj',n:'هات الجواب',ic:'star',col:'#ff4f79',ph:'جرس، وكلمة سرية للممثل والرسام',d:'لوحة تصنيفات مصورة: 200 سهل، 400 متوسط، 600 صعب. فيها معلومات، مسلسلات، أفلام، سبيستون، حروف، تمثيل، أصوات ورسم.',
  rules:['كل فريق يختار تصنيفاته بالدور لين يكتمل العدد اللي حددتوه.','الفريق اللي عليه الدور يختار سؤال: 200 سهل، 400 متوسط، 600 صعب.','عنده وقت للإجابة، وإذا ما عرف ينتقل السؤال للفريق الثاني بوقت أقصر.','تصنيفات التمثيل والأصوات والرسم: واحد من الفريق يشوف الكلمة في جواله (أو يضغط مطولاً على الشاشة) ويمثلها أو يقلدها أو يرسمها، وفريقه يخمن.','المقدم يكشف الإجابة ويضغط على الفريق اللي جاوب صح.','وسائل المساعدة مرة وحدة لكل فريق: الحفرة (إذا جاوبتوا صح ينخصم نفس الرصيد من الخصم)، جوابين، وقت إضافي (+30 ثانية).','بالجوالات: يطلع للكل زر جرس، وأول من يضغط يظهر على الشاشة.','تقدرون تضيفون تصنيفاتكم الخاصة بصور وأصوات وفيديوهات من "محتواك الخاص".'],
  count:()=>allCats().reduce((s,c)=>s+(c.gen==='calc'?0:catPool(c).length),0),opts:hjOpts,start:hjStart},
+{id:'race',n:'سباق المعلومات',ic:'bulb',col:'#f59e0b',ph:'كل واحد يجاوب من جواله',d:'سؤال بأربع خيارات يطلع على الشاشة والجوالات، والأسرع في الجواب الصح ياخذ نقاط أكثر. على طريقة لعبة كَلَك.',
+ rules:['اختاروا التصنيفات وعدد الأسئلة.','يطلع السؤال بأربع خيارات على الشاشة، وكل لاعب يختار جوابه من جواله.','الجواب الصح ياخذ 100 نقطة، وفوقها لين 100 نقطة زيادة حسب سرعتك.','بعد كل سؤال تطلع قائمة الأسرع والأقوى.','بدون جوالات: الفرق تجاوب بصوت، والمقدم يحدد مين جاوب صح.'],
+ count:()=>racePool().length,grp:1,opts:()=>chips('raceCats','التصنيفات (بدون اختيار = الكل)',allCats().filter(raceOk).map(c=>[c.id,c.n]),true)+num('raceN','عدد الأسئلة',3,50,1)+num('raceT','وقت السؤال (ثانية)',5,60,5),card:raceCard},
+{id:'bomb',n:'القنبلة',ic:'bomb',col:'#ff4f79',ph:'القنبلة تطلع في جوال اللي ماسكها',d:'تصنيف وحرف، وكل واحد يقول كلمة ويمرّر القنبلة بسرعة. محد يعرف متى تنفجر، واللي تنفجر عنده يخسر!',
+ rules:['يطلع طلب مثل "حيوان يبدأ بحرف الميم".','اضغطوا "شغّل القنبلة". تبدأ تتكتك، وكل ما قرب الانفجار يسرع الصوت.','اللي ماسك القنبلة يقول جواب صحيح ما انقال قبل، ويضغط "مرّرها" للي بعده.','وقت الانفجار عشوائي ومخفي. اللي تنفجر عنده يخسر النقاط.','ممنوع تكرار جواب انقال، والشلة تحكم.'],
+ count:()=>NW.BOMB.length*30,inf:1,grp:1,opts:()=>num('bombMin','أقل وقت للانفجار (ثانية)',10,120,5)+num('bombMax','أكثر وقت للانفجار (ثانية)',15,180,5)+roundsOpt(),card:bombCard},
+{id:'quip',n:'ضحّكني',ic:'laugh',col:'#f59e0b',ph:'الكل يكتب ويصوّت من جواله',d:'سؤال غريب، وكل واحد يكتب أطرف جواب من جواله. الأجوبة تطلع بدون أسماء والشلة تصوّت للأطرف.',
+ rules:['يطلع سؤال مثل "اسم مطعم أكيد بيفلس".','كل واحد يكتب أطرف جواب من جواله.','الأجوبة تطلع على الشاشة بدون أسماء، والكل يصوّت لأطرف جواب (ما تقدر تصوّت لنفسك).','كل صوت نص النقاط، والأطرف ياخذ النقاط كاملة فوقها.','بدون جوالات: كل واحد يقول جوابه بصوت، والمقدم يختار الأطرف.'],
+ count:()=>NW.QUIP.length,grp:1,opts:()=>num('qTime','وقت الكتابة (ثانية)',20,300,10)+roundsOpt(),card:quipCard},
+{id:'wave',n:'الموجة',ic:'wave',col:'#7a3cff',ph:'الهدف السري يطلع بجوال الملمّح',d:'مقياس بين شيين (بارد ↔ حار) وهدف سري. الملمّح يقول كلمة وحدة، وفريقه يحاول يوقف المؤشر على الهدف.',
+ rules:['يطلع مقياس بين طرفين، مثل "رخيص ↔ غالي".','واحد من الفريق (الملمّح) يشوف رقم الهدف من 0 إلى 100 في جواله.','الملمّح يقول شي واحد مكانه على المقياس قريب من الهدف، مثل "شاورما" لو الهدف قريب من رخيص.','الفريق يتناقش ويحرك المؤشر، وبعدين يثبّت.','في الصميم: 3 أضعاف النقاط. قريب: ضعفين. حواليه: نقاط عادية.'],
+ count:()=>NW.WAVE.length*93,inf:1,opts:()=>roundsOpt(),card:waveCard},
+{id:'herd',n:'رأي الأغلبية',ic:'herd',col:'#16a06a',ph:'الكل يكتب من جواله',d:'سؤال مفتوح، والهدف إنك تكتب نفس جواب الأغلبية. واللي يطير برا السرب لحاله يخسر!',
+ rules:['يطلع سؤال مثل "أكلة سعودية".','كل واحد يكتب جواب واحد من جواله بدون ما يشوف الباقين.','الهدف تكتب نفس اللي يكتبه أكثر الشلة، مو أصح جواب.','اللي في الأغلبية ياخذون النقاط. وإذا فيه شخص واحد بس جوابه لحاله، يخسر النقاط.','المقدم يقدر يدمج الأجوبة المتشابهة قبل الحساب.'],
+ count:()=>NW.HERD.length,grp:1,need:3,opts:()=>num('timer','وقت الكتابة (ثانية)',10,120,5)+roundsOpt(),card:herdCard},
+{id:'code',n:'كلمة السر',ic:'key',col:'#2563eb',ph:'المفتاح السري يطلع بجوال القائد',d:'25 كلمة على الشاشة. قائد كل فريق يعرف كلمات فريقه، ويعطي تلميح بكلمة ورقم. انتبهوا من الكلمة القاتلة!',
+ rules:['فريقين، ولكل فريق قائد يشوف المفتاح السري في جواله (أو بزر "المفتاح" والباقين يغمضون).','القائد يقول كلمة واحدة ورقم، مثل "بحر 2" يعني كلمتين لها علاقة بالبحر.','فريقه يضغط على الكلمات على الشاشة. كلمة فريقك: كمّل. كلمة محايدة أو للخصم: ينتقل الدور.','أول فريق يكشف كل كلماته يفوز.','الكلمة القاتلة (السودا): اللي يختارها يخسر اللعبة فوراً!'],
+ count:()=>NW.CODE.length,inf:1,grp:1,opts:()=>roundsOpt(),card:codeCard},
+{id:'mission',n:'المهمة السرية',ic:'mic',col:'#334155',ph:'كل واحد يختار مهمته من جواله',d:'كل واحد تجيه 3 مهام سرية ويختار وحدة، ينفذها خلال السهرة بدون ما أحد ينتبه. وفي آخر السهرة تنكشف المهام.',
+ rules:['كل شخص يطلع له في جواله 3 مهام، يختار وحدة بدون ما أحد يعرف.','حددوا مدة السهرة (مثلاً ساعة). المهمات تبقى شغالة وأنتم تلعبون ألعاب ثانية.','كل واحد يحاول ينفذ مهمته بدون ما ينكشف. ومهمته تبقى محفوظة في جواله.','لما يخلص الوقت أو تضغطون "اكشف المهمات"، تنكشف مهمة كل واحد.','اللي نفّذها وما أحد انتبه له ياخذ النقاط. بدون جوالات تمررون الجهاز عشان كل واحد يختار مهمته.'],
+ count:()=>D.missions.length,grp:1,need:2,opts:()=>num('msMin','مدة المهمات (دقيقة)',5,240,5)+num('msPts','نقاط المهمة الناجحة',10,1000,10),start:msStart},
 {id:'top',n:'توب تن',ic:'trophy',col:'#d97706',ph:'كل فريق يكتب تخمينه من جواله',d:'قائمة مرتبة من 1 إلى 10. المركز 1 بنقطة، المركز 10 بعشر نقاط، والمراكز 11 و12 و13 فخاخ تخصم منك.',
  rules:['تطلع قائمة مرتبة، مثل "أكبر دول العالم مساحة"، وخاناتها العشر مخفية.','الفرق تجاوب بالتناوب، جواب واحد لكل دور (أو الفريق يكمل لين يغلط، حسب الإعداد).','نقاط الجواب = ترتيبه في القائمة: المركز الأول نقطة، والثاني نقطتين... والعاشر 10 نقاط. يعني الأصعب يعطي أكثر.','المراكز 11 و12 و13 فخاخ: اللي يجيبها ينخصم منه وتنحسب عليه غلطة.','الجواب اللي مو في القائمة غلطة. اللي يوصل لحد الأغلاط يطلع من الجولة.','الجولة تخلص إذا انكشفت العشر خانات أو طلعت كل الفرق.','بالجوالات: الفريق اللي عليه الدور يكتب جوابه من جواله، والموقع يصححه مباشرة.'],
  count:()=>topLists().length,opts:()=>num('ttStr','عدد الأغلاط المسموحة لكل فريق',1,10,1)+num('ttTrap','خصم الفخ (المراكز 11-13)',1,20,1)+chips('ttMul','قيمة النقاط',[[1,'حسب الترتيب (1 إلى 10)'],[10,'مضروبة في 10 (10 إلى 100)']],false)+chips('ttMode','نظام الأدوار',[['alt','بالتناوب: جواب لكل فريق'],['cont','الفريق يكمل لين يغلط']],false)+roundsOpt(),card:topCard},
@@ -1218,7 +1687,7 @@ const GAMES=[
 {id:'draw',n:'ارسم وخمّن',ic:'puzzle',col:'#0e7490',ph:'الكلمة للرسام، والتخمين من الجوالات',d:'واحد يرسم على الشاشة والباقين يخمنون قبل نهاية الوقت.',
  rules:['الرسام يشوف الكلمة في جواله (أو يضغط مطولاً على زر الكلمة).','يرسم على اللوحة بدون حروف ولا أرقام.','الباقين يخمنون من جوالاتهم، والموقع يلوّن التخمين الصح.','اللي يخمن صح ياخذ النقاط، وفريق الرسام ياخذ نص النقاط.'],
  count:()=>wordPool(Object.keys(D.WORDS)).length,opts:()=>chips('chCats','الكلمات من',Object.keys(D.WORDS),true)+num('drawTime','وقت الرسم (ثانية)',20,300,10)+roundsOpt(),card:drawCard},
-{id:'spy',n:'برا السالفة',ic:'mic',col:'#0b464d',ph:'الدور يطلع في الجوال، والتصويت منه',d:'الكل يعرف الكلمة إلا واحد. تسألون بعض وتحاولون تكشفونه قبل ما يعرف السالفة.',
+{id:'spy',n:'برا السالفة',ic:'mic',col:'#2b1055',ph:'الدور يطلع في الجوال، والتصويت منه',d:'الكل يعرف الكلمة إلا واحد. تسألون بعض وتحاولون تكشفونه قبل ما يعرف السالفة.',
  rules:['كل لاعب يشوف دوره في جواله: الكلمة، أو "أنت برا السالفة" مع التصنيف فقط.','كل واحد يسأل اللي بعده سؤال عن الكلمة بدون ما يفضحها.','بعد النقاش تصوتون من الجوال على المشتبه فيه.','إذا انكشف: الباقين ياخذون النقاط، ويقدر يخمن الكلمة لنقاط إضافية. إذا ما انكشف: ياخذ ضعف النقاط.'],
  count:()=>wordPool(Object.keys(D.WORDS)).length,grp:1,need:3,opts:()=>chips('spyCats','تصنيفات الكلمات',Object.keys(D.WORDS),true)+chips('spies','عدد اللي برا السالفة',[[1,'واحد'],[2,'اثنين']],false)+num('discuss','وقت النقاش (ثانية)',30,600,30)+roundsOpt(),card:spyCard},
 {id:'letters',n:'حروف',ic:'letter',col:'#ca8a04',ph:'الحرف والتصنيفات تطلع بالجوال',d:'اسم، حيوان، نبات، جماد، بلاد... حرف عشوائي وتصنيفات متغيرة كل جولة.',
@@ -1233,20 +1702,61 @@ const GAMES=[
  count:()=>comb(D.WYR.length,2),inf:1,grp:1,opts:()=>roundsOpt(),card:wyrCard},
 {id:'likely',n:'مين فينا',ic:'heart',col:'#16a06a',ph:'تصويت من الجوال',d:'"مين فينا الأكثر احتمال إنه..." الكل يصوّت على واحد من الشلة.',
  rules:['تطلع عبارة، وكل واحد يصوّت من جواله على أكثر شخص تنطبق عليه.','اللي ياخذ أكثر أصوات يدافع عن نفسه 30 ثانية.'],
- count:()=>D.LIKELY.length,grp:1,need:2,opts:()=>roundsOpt(),card:likelyCard},
-{id:'chal',n:'تحديات',ic:'trophy',col:'#c2410c',ph:'التحدي يطلع بالجوال',d:'تحدي لكل دور مع شرط يصعّبه، وعقوبة خفيفة إذا فشلت.',
- rules:['يطلع لصاحب الدور تحدي، وأحياناً شرط إضافي.','نجح: ياخذ النقاط. فشل: ينفذ العقوبة.','"تخطي" يغير التحدي.'],
- count:()=>D.CH_A.length*D.CH_M.length*D.CH_F.length,inf:1,opts:()=>tog('chTimer','مؤقت مع كل تحدي')+num('timer','وقت التحدي (ثانية)',5,300,5)+roundsOpt(),card:chalCard},
-{id:'math',n:'تحدي الحساب',ic:'math',col:'#1d4ed8',ph:'سباق إجابات من الجوال',d:'عمليات حسابية بثلاث مستويات. بالجوالات: أول جواب صح يفوز.',
- rules:['المسألة تطلع مع مؤقت.','بدون جوالات: صاحب الدور يختار من الخيارات.','بالجوالات: الكل يكتب الجواب، وأول جواب صح يتلوّن ويضغط المقدم "اعتمد".'],
- count:()=>0,inf:1,opts:()=>chips('mDiff','المستوى',[[1,'سهل'],[2,'متوسط'],[3,'صعب']],false)+chips('ops','العمليات',['+','-','×','÷'],true)+num('timer','الوقت (ثانية)',5,300,5)+roundsOpt(),card:mathCard}
+ count:()=>D.LIKELY.length,grp:1,need:2,opts:()=>roundsOpt(),card:likelyCard}
 ];
 const GM=Object.fromEntries(GAMES.map(g=>[g.id,g]));
 const roundsOpt=()=>num('rounds','عدد الجولات',1,30,1);
 
+/* ===== سباق المعلومات ===== */
+const raceOk=c=>!c.t&&c.id!=='hrf'&&c.gen!=='calc';
+function racePool(){const cs=allCats().filter(raceOk).filter(c=>!S.raceCats.length||S.raceCats.includes(c.id));return cs.flatMap(c=>(catPool(c)||[]).map(x=>({...x,cat:c})))}
+function raceOpts(x){const a=x.a,ca=catPool(x.cat)||[];const isNum=/^\d+(\.\d+)?$/.test(a.trim());let w=[];
+ if(isNum){const n=+a,s=new Set([a]);let g=0;while(s.size<4&&g<200){g++;const d=n>1800&&n<2100?pick([1,2,3,5,7,10,12,15]):n<=20?1+rnd(Math.max(3,Math.ceil(n/2))):Math.max(1,Math.round(Math.abs(n)*(.08+Math.random()*.35)));const v=String(n+pick([-1,1])*d);if(+v>=0)s.add(v)}w=[...s].filter(v=>v!==a)}
+ else{const seen=new Set([norm(a)]);for(const y of shuffle(ca)){const n=norm(y.a);if(!seen.has(n)&&!/^\d+$/.test(y.a)){seen.add(n);w.push(y.a)}if(w.length>=3)break}
+  if(w.length<3)for(const y of shuffle(racePool())){const n=norm(y.a);if(!seen.has(n)){seen.add(n);w.push(y.a)}if(w.length>=3)break}}
+ return shuffle([a,...w.slice(0,3)])}
+const RC=['#e23b3b','#2563eb','#d97706','#16a06a'];
+function raceCard(){const p=drawFin('race',racePool().map(x=>({...x,key:'r'+x.key})));if(!p)return done('race');const o=raceOpts(p);G.rp=G.rp||{};G.it={...p,o,ci:o.indexOf(p.a),t0:Date.now(),ph:'ask',man:{}};
+ const ph=phoneMode();stage.innerHTML=`<div class="card"><div class="qhead"><div class="im" style="background:${p.cat.col}">${ico(p.cat.ic)}</div><b style="font-size:20px">${esc(p.cat.n)}</b></div><h2 class="q">${esc(p.q)}</h2>${p.svg?`<div class="flag" style="margin-bottom:14px"><svg viewBox="0 0 30 20" style="max-width:300px">${p.svg}</svg></div>`:''}
+ <div class="ropts" id="rop">${o.map((x,i)=>`<div style="background:${RC[i]}"><i>${'أبجد'[i]}</i><span>${esc(x)}</span></div>`).join('')}</div>
+ <div class="fb" id="rfb">${ph?'جاوبوا من جوالاتكم!':''}</div>${ph?'':`<div class="opt-g"><span class="lb">مين جاوب صح؟ (اضغط قبل الكشف)</span><div class="ppl">${parts().map(x=>`<button data-act="rMan" data-p="${esc(x)}">${esc(x)}</button>`).join('')}</div></div>`}<div id="rlead"></div>
+ <div class="row end" id="rbt"><button class="pri" data-act="rRev">اكشف الجواب</button></div></div>`;
+ tStart(S.raceT,()=>ACT.rRev());if(ph){setAsk('choice',p.q,{o});G.onRoom=raceUpd}}
+function raceUpd(){if(G.it.ph!=='ask')return;const n=answers().length,t=phones().length;$('#rfb').textContent=`جاوب ${n} من ${t}`;if(t&&n>=t)ACT.rRev()}
+ACT.rMan=b=>{const p=b.dataset.p;G.it.man[p]=!G.it.man[p];b.classList.toggle('good',G.it.man[p])};
+ACT.rRev=()=>{const s=G.it;if(s.ph!=='ask')return;s.ph='rev';tStop();G.onRoom=null;const T=+S.raceT;const res=[];
+ answers().forEach(a=>{if(a.v===s.ci){const dt=Math.max(0,(a.at-s.t0)/1000);const pts=100+Math.round(100*Math.max(0,T-dt)/T);res.push({n:a.n,pts,dt});add(a.part,pts);G.rp[a.n]=(G.rp[a.n]||0)+pts}else G.rp[a.n]=G.rp[a.n]||0});
+ Object.entries(s.man).forEach(([p,v])=>{if(v){add(p,100);res.push({n:p,pts:100})}});
+ document.querySelectorAll('#rop div').forEach((d,i)=>d.classList.add(i===s.ci?'yes':'no'));
+ setAsk('show','الجواب: '+s.a,{});if(res.length){sWin();flash(res.sort((a,b)=>b.pts-a.pts)[0].n+' الأسرع!',RC[s.ci])}else sLose();
+ const lead=Object.entries(G.rp).sort((a,b)=>b[1]-a[1]).slice(0,6);
+ $('#rfb').innerHTML=res.length?`جاوب صح: ${res.map(r=>`${esc(r.n)} (+${r.pts})`).join('، ')}`:'ما أحد جاوب صح';
+ $('#rlead').innerHTML=lead.length?`<p class="lb" style="margin:12px 0 0">الترتيب</p><div class="lead">${lead.map(([n,v],i)=>`<div><span>${i+1}. ${esc(n)}</span><span>${v}</span></div>`).join('')}</div>`:'';
+ $('#rbt').innerHTML=nextBtn('السؤال اللي بعده')};
+
+/* ===== المهمة السرية ===== */
+let MS=LS.get('ms',null);
+const msLeft=()=>MS?Math.max(0,Math.round((MS.end-Date.now())/1000)):0;
+const mmss=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+setInterval(()=>{if(!MS)return;const l=msLeft();document.querySelectorAll('[data-msleft]').forEach(e=>e.textContent=mmss(l));if(l===0&&!MS.rang){MS.rang=1;LS.set('ms',MS);sWin();flash('خلص وقت المهمات السرية!','#334155')}},1000);
+function msStart(){const ppl=gamePeople();const pool=shuffle(D.missions);const offer={};ppl.forEach((n,i)=>offer[n]=pool.slice(i*3,i*3+3).length===3?pool.slice(i*3,i*3+3):sample(D.missions,3));G.ms={ppl,offer,pick:{}};
+ if(phones().length>=2&&ppl.every(n=>phones().some(x=>x.n===n))){setAsk('choice','اختر مهمتك السرية (لا تفضحها!)',{po:offer,who:ppl});G.onRoom=msPickUpd;msPickUpd()}
+ else passFlow(ppl,n=>`<p class="mut">مهامك يا ${esc(n)}، اختر وحدة:</p><div class="opts">${offer[n].map((m,i)=>`<button data-act="msPick" data-n="${esc(n)}" data-i="${i}">${esc(m)}</button>`).join('')}</div>`,msRun)}
+ACT.msPick=b=>{const n=b.dataset.n;G.ms.pick[n]=G.ms.offer[n][+b.dataset.i];b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('real',x===b))};
+function msPickUpd(){const s=G.ms;answers().forEach(a=>{if(s.offer[a.n]&&typeof a.v==='number')s.pick[a.n]=s.offer[a.n][a.v]});const n=Object.keys(s.pick).length;
+ stage.innerHTML=`<div class="card"><span class="chip" style="background:#334155">المهمة السرية</span><h2 class="q">كل واحد يختار مهمته من جواله</h2><div class="ppl">${s.ppl.map(p=>`<button class="${s.pick[p]?'good':''}" disabled>${esc(p)} ${s.pick[p]?'✓':'…'}</button>`).join('')}</div><div class="row end"><button class="pri" data-act="msGo">${n>=s.ppl.length?'الكل اختار! ':''}ابدأ المهمات (${n}/${s.ppl.length})</button></div></div>`}
+ACT.msGo=()=>msRun();
+function msRun(){const s=G.ms;s.ppl.forEach(n=>{if(!s.pick[n])s.pick[n]=s.offer[n][0]});MS={end:Date.now()+S.msMin*60000,ppl:s.ppl,pick:s.pick};LS.set('ms',MS);G.onRoom=null;
+ if(phones().length)setAsk('show','مهمتك السرية',{sec:s.pick,who:s.ppl,keep:1,secTitle:'مهمتك السرية:'});
+ stage.innerHTML=`<div class="card" style="text-align:center"><span class="chip" style="background:#334155">المهمات شغّالة</span><div class="big-tm" data-msleft>${mmss(msLeft())}</div><p style="font-size:18px">كل واحد عنده مهمة سرية. تقدرون الحين تلعبون أي لعبة ثانية، والوقت يمشي.<br>العداد يطلع في الصفحة الرئيسية.</p><div class="row c"><button data-go="home">رجوع للألعاب</button><button class="pri" data-act="msReveal">اكشف المهمات الحين</button></div></div>`}
+ACT.msReveal=()=>{if(!MS)return;if(G.id!=='mission'){G={id:'mission',ph:'reveal',turn:0};$('#gName').textContent=GM.mission.n;view('game');hdr()}G.ph='reveal';MS.res=MS.res||{};msRevDraw()};
+function msRevDraw(){const r=MS.res;stage.innerHTML=`<div class="card"><h2 class="q">كشف المهمات السرية</h2><div class="mscard">${MS.ppl.map(n=>`<div style="--c:${colOf(partOf(n))}"><b style="font-size:20px">${esc(n)}</b><p style="margin:4px 0 8px;font-size:18px">${esc(MS.pick[n]||'')}</p>${r[n]?`<b style="color:${r[n]==='ok'?'var(--ok)':'var(--mut)'}">${r[n]==='ok'?'نجح +'+S.msPts:r[n]==='caught'?'انكشف':'ما نفّذها'}</b>`:`<div class="row" style="margin:0"><button class="ok" data-act="msRes" data-n="${esc(n)}" data-r="ok">نفّذها وما انكشف</button><button data-act="msRes" data-n="${esc(n)}" data-r="caught">انكشف</button><button data-act="msRes" data-n="${esc(n)}" data-r="no">ما نفّذها</button></div>`}</div>`).join('')}</div><div class="row end"><button class="sun" data-act="msEnd">خلصنا</button></div></div>`}
+ACT.msRes=b=>{const n=b.dataset.n,r=b.dataset.r;MS.res[n]=r;LS.set('ms',MS);if(r==='ok'){add(partOf(n),+S.msPts);sWin();flash(n+' نجح!',colOf(partOf(n)))}msRevDraw()};
+ACT.msEnd=()=>{MS=null;LS.set('ms',null);clearAsk();results()};
+
 /* ---------- الرئيسية ---------- */
-function countTxt(g){if(g.id==='math')return'مسائل غير محدودة';const t=g.count();if(g.inf)return`${fmt(t)} تركيبة`;return`${fmt(Math.max(t-usedN(g.id),0))} متبقي من ${fmt(t)}`}
-function drawHome(){
+function countTxt(g){const t=g.count();if(g.inf)return`${fmt(t)} تركيبة`;return`${fmt(Math.max(t-usedN(g.id),0))} متبقي من ${fmt(t)}`}
+function drawHome(){$('#msBan').innerHTML=MS?`<div class="msban">المهمات السرية شغّالة · باقي <span data-msleft>${mmss(msLeft())}</span><button class="pri" data-act="msReveal">اكشف المهمات</button></div>`:'';
  $('#games').innerHTML=GAMES.map(g=>`<div class="g"><div class="ic" style="background:${g.col}">${ico(g.ic)}</div><h3>${g.n}</h3><p>${g.d}</p>${g.ph?`<div class="ph">بالجوال: ${g.ph}</div>`:''}<div class="n">${countTxt(g)}</div><button class="pri" data-play="${g.id}">العب</button></div>`).join('');
  const ps=parts();$('#teamsum').innerHTML=ps.length?ps.map(p=>`<span style="background:${colOf(p)}">${esc(p)}${P.mode==='teams'?` · ${membersOf(p).length}`:''}</span>`).join(''):'<span style="background:#ffffff26">ما أضفتوا أحد للحين</span>';
  $('#who').textContent=P.mode==='teams'?`${parts().length} فرق · ${people().length} لاعبين`:`${parts().length} لاعبين`;
@@ -1254,13 +1764,15 @@ function drawHome(){
 function view(v){$('#host').hidden=v==='player';$('#player').hidden=v!=='player';$('#home').hidden=$('#hero').hidden=v!=='home';$('#game').hidden=v!=='game';window.scrollTo(0,0);if(v==='home'){tHide();clearAsk();G={};drawHome();pushHost()}}
 
 /* ---------- النقاط ---------- */
-function drawBoard(){const cur=G.cur;$('#board').innerHTML=parts().map(p=>`<div class="sc ${p===cur?'on':''}" style="--c:${colOf(p)}"><span>${esc(p)}</span><b>${scores[p]||0}</b><button data-act="sc" data-p="${esc(p)}" data-s="-1" aria-label="خصم">−</button><button data-act="sc" data-p="${esc(p)}" data-s="1" aria-label="إضافة">+</button></div>`).join('');if(G.id==='hj')hjTeams();if(G.id==='top'&&$('#strk'))topStrk()}
+let lastSc={};
+function drawBoard(){const cur=G.cur;$('#board').innerHTML=parts().map(p=>`<div class="sc ${p===cur?'on':''}" style="--c:${colOf(p)}"><span>${esc(p)}</span><b>${scores[p]||0}</b><button data-act="sc" data-p="${esc(p)}" data-s="-1" aria-label="خصم">−</button><button data-act="sc" data-p="${esc(p)}" data-s="1" aria-label="إضافة">+</button></div>`).join('');if(G.id==='hj')hjTeams();if(G.id==='top'&&$('#strk'))topStrk();document.querySelectorAll('#board .sc').forEach((el,i)=>{const p=parts()[i];if(lastSc[p]!==undefined&&lastSc[p]!==(scores[p]||0))el.querySelector('b').classList.add('bump')});parts().forEach(p=>lastSc[p]=scores[p]||0)}
 ACT.sc=b=>add(b.dataset.p,+b.dataset.s*(G.id==='hj'?100:G.id==='top'?+S.ttMul:S.pts));
+ACT.undoM=()=>{ov.hidden=true;$('#undo').click();flash('تم التراجع')};
 $('#undo').onclick=()=>{const h=hist.pop();if(!h)return;scores[h[0]]=(scores[h[0]]||0)-h[1];save();drawBoard()};
 
 /* ---------- تشغيل لعبة ---------- */
 const stage=$('#stage');
-function hdr(){const g=GM[G.id];const o=G.order||[];let t='';if(G.ph==='intro')t='التجهيز';else if(G.id==='hj')t='اللوحة';else{const per=g.grp||G.id==='top'?1:Math.max(o.length,1);t=`الجولة ${Math.min(Math.floor(G.turn/per)+1,S.rounds)} من ${S.rounds}`}$('#gRound').textContent=t;$('#gTurn').textContent=G.cur?'الدور: '+G.cur:'';$('#gTurn').hidden=!G.cur;drawBoard()}
+function hdr(){const g=GM[G.id];const o=G.order||[];let t='';if(G.ph==='intro')t='التجهيز';else if(G.id==='hj')t='اللوحة';else{const per=g.grp||G.id==='top'?1:Math.max(o.length,1);t=G.id==='race'?`السؤال ${Math.min(G.turn+1,S.raceN)} من ${S.raceN}`:`الجولة ${Math.min(Math.floor(G.turn/per)+1,S.rounds)} من ${S.rounds}`}$('#gRound').textContent=t;$('#gTurn').textContent=G.cur?'· الدور: '+G.cur:'';$('#gTurn').hidden=!G.cur;drawBoard()}
 const rulesHtml=id=>`<div class="rules"><b>طريقة اللعب</b><ol>${GM[id].rules.map(r=>`<li>${r}</li>`).join('')}</ol></div>`;
 function intro(id){const g=GM[id];tHide();clearAsk();G={id,ph:'intro',turn:0};$('#gName').textContent=g.n;view('game');stage.classList.toggle('wide',id==='hj');hdr();pushHost();
  stage.innerHTML=`<div class="card"><div class="qhead"><div class="im" style="background:${g.col}">${ico(g.ic)}</div><div><h2 class="q" style="margin:0">${g.n}</h2><span class="mut">${countTxt(g)}</span></div></div><p style="font-size:18px">${g.d}</p>${rulesHtml(id)}
@@ -1275,13 +1787,13 @@ ACT.start=()=>{const g=GM[G.id];const err=t=>{$('#ifb').innerHTML=`<span style="
  if(g.need&&gamePeople().length<g.need)return err(`هذي اللعبة تحتاج ${g.need} أشخاص على الأقل بأسمائهم. أضف أعضاء للفرق أو خلهم يدخلون بالباركود.`);
  if($('#rs').checked){scores={};hist=[];save()}
  G.order=S.shuf?shuffle(parts()):parts();G.turn=0;G.ph='play';sWin();if(g.start)g.start();else next()};
-function next(){tHide();clearAsk();G.onRoom=null;const g=GM[G.id],o=G.order;const total=g.grp||G.id==='top'?+S.rounds:S.rounds*o.length;if(G.turn>=total)return results();G.cur=g.grp||G.id==='top'?'':o[G.turn%o.length];G.it=null;hdr();g.card();window.scrollTo(0,0)}
+function next(){tHide();clearAsk();G.onRoom=null;const g=GM[G.id],o=G.order;const total=G.id==='race'?+S.raceN:g.grp||G.id==='top'?+S.rounds:S.rounds*o.length;if(G.turn>=total)return results();G.cur=g.grp||G.id==='top'?'':o[G.turn%o.length];G.it=null;hdr();g.card();window.scrollTo(0,0)}
 ACT.next=()=>{G.turn++;next()};
 function done(id){stage.innerHTML=`<div class="card"><h2 class="q">خلصت الأسئلة لهذي الإعدادات!</h2><p class="mut">غيّروا التصنيفات، أو صفّروا ذاكرة اللعبة عشان ترجع الأسئلة.</p><div class="row"><button class="pri" data-act="resetOne" data-g="${id}">تصفير ذاكرة ${GM[id].n}</button><button data-act="toIntro">رجوع للإعدادات</button></div></div>`}
 ACT.resetOne=b=>{delete used[b.dataset.g];LS.set('used',used);if(G.ph==='play'&&G.id!=='hj')next();else if(!ov.hidden)openSettings();else intro(G.id)};
 ACT.toIntro=()=>intro(G.id);
 const nextBtn=(t='التالي')=>`<button class="sun" data-act="next">${t}</button>`;
-function results(){tHide();G.cur='';G.ph='res';hdr();$('#gRound').textContent='النتائج';const ps=parts().sort((a,b)=>(scores[b]||0)-(scores[a]||0));const mx=Math.max(1,...ps.map(p=>scores[p]||0));sWin();
+function results(){tHide();G.cur='';G.ph='res';hdr();$('#gRound').textContent='النتائج';const ps=parts().sort((a,b)=>(scores[b]||0)-(scores[a]||0));const mx=Math.max(1,...ps.map(p=>scores[p]||0));sWin();confetti();
  setAsk('show','الفائز: '+(ps[0]||''),{});
  stage.innerHTML=`<div class="card"><p class="mut">خلصت اللعبة</p><h2 class="q">الفائز: <span style="color:${colOf(ps[0])}">${esc(ps[0]||'')}</span></h2><div class="res">${ps.map(p=>`<div><span>${esc(p)}</span><i style="width:${Math.max(2,100*Math.max(scores[p]||0,0)/mx)}%;background:${colOf(p)}"></i><b>${fmt(scores[p]||0)}</b></div>`).join('')}</div><div class="row end"><button data-go="home">لعبة ثانية</button><button class="pri" data-act="toIntro">نفس اللعبة مرة ثانية</button></div></div>`}
 
@@ -1309,16 +1821,16 @@ ACT.hjOpen=b=>{const col=G.hb[+b.dataset.c],cell=col.cells[+b.dataset.i];use('hj
  <h2 class="q" id="hjQ">${esc(q.q)}${special?` <span style="color:${colOf(G.cur)}">(${esc(doer)})</span>`:''}</h2>${c.note?`<p class="mut">${esc(c.note)}</p>`:''}<div class="media" id="hjM"></div>
  ${special?`<div class="row c"><button class="sun" id="peek" style="min-width:240px;min-height:64px;font-size:20px">اضغط مطولاً للكلمة (للمؤدي فقط)</button></div>${special==='drw'?`<canvas class="cv" id="cv" aria-label="لوحة الرسم" style="margin-top:12px"></canvas><div class="tools" id="tools"></div>`:''}`:''}
  <div class="fb" id="hjInfo">يجاوب: <span style="color:${colOf(G.cur)}">${esc(G.cur)}</span></div><div id="hjA"></div><div id="buzz"></div><div class="row end" id="hjR"><button data-act="hjBack">رجوع للوحة بدون احتساب</button><button class="pri" data-act="hjReveal">اكشف الإجابة</button></div></div><div class="tp" id="hjt"></div>`;
- if(q.m)showMedia($('#hjM'),q.m,q.mt);
+ if(q.m)showMedia($('#hjM'),q.m,q.mt);if(q.u)showUrl($('#hjM'),q.u);if(q.svg)$('#hjM').innerHTML=`<div class="flag"><svg viewBox="0 0 30 20" role="img" aria-label="علم">${q.svg}</svg></div>`;
  if(special){peekBind(q.a);if(special==='drw'){G.it={strokes:[],col:PAL[0],sz:6};toolsHtml();cvInit()}}
  hjTeams();tStart(S.hjTime,hjTimeUp);
  if(phoneMode()){if(special)setAsk('show',q.q,{sec:{[doer]:q.a},who:[doer]});else if(S.hjBuzz){setAsk('buzz',q.q,{});G.onRoom=hjBuzz}else setAsk('show',q.q,{})}};
-function hjBuzz(){const el=$('#buzz');if(!el)return;const a=answers().filter(x=>x.v==='bz');const seen=new Set();const l=a.filter(x=>!seen.has(x.n)&&seen.add(x.n));if(l.length&&!G.q.bz){G.q.bz=1;beep(1200,.2,'square')}el.innerHTML=l.length?'<b>الجرس:</b>'+inboxHtml(l.map((x,i)=>({...x,txt:i===0?'أول واحد ضغط!':'ضغط '+(i+1)}))):''}
+function hjBuzz(){const el=$('#buzz');if(!el)return;const a=answers().filter(x=>x.v==='bz');const seen=new Set();const l=a.filter(x=>!seen.has(x.n)&&seen.add(x.n));if(l.length&&!G.q.bz){G.q.bz=1;beep(1200,.2,'square');flash(l[0].n,colOf(l[0].part))}el.innerHTML=l.length?'<b>الجرس:</b>'+inboxHtml(l.map((x,i)=>({...x,txt:i===0?'أول واحد ضغط!':'ضغط '+(i+1)}))):''}
 function hjTimeUp(){if(!G.q||G.q.ph!=='ask')return;const ps=parts();if(!G.q.steal&&ps.length>1){G.q.steal=true;const o=ps.filter(p=>p!==G.cur);$('#hjInfo').innerHTML=`انتهى الوقت! الفرصة الحين لـ ${o.map(p=>`<span style="color:${colOf(p)}">${esc(p)}</span>`).join('، ')}`;tStart(S.hjSteal,hjTimeUp)}else $('#hjInfo').textContent='انتهى الوقت!'}
 ACT.hjHelp=b=>{const p=b.dataset.p,k=b.dataset.k;if(!G.q||!G.help[p][k])return;G.help[p][k]=0;G.q.help=k;G.q.by=p;if(k==='time'){T.left+=30;T.max=Math.max(T.max,T.left);tDraw()}const t={hole:'الحفرة: لو جاوبتوا صح ينخصم نفس الرصيد من الخصم',two:'جوابين: عندكم محاولتين',time:'وقت إضافي: +30 ثانية'}[k];$('#hjInfo').innerHTML+=` · <span style="color:var(--acc)">${t}</span>`;hjTeams()};
 ACT.hjBack=()=>{G.q.cell.q&&used.hj&&delete used.hj[G.q.cell.q.key];LS.set('used',used);G.ph='board';hjBoard()};
 ACT.hjReveal=()=>{tStop();G.q.ph='rev';const ps=parts();$('#hjA').innerHTML=`<div class="ans">${esc(G.q.cell.q.a)}</div><p class="lb" style="text-align:center">مين جاوب صح؟</p>`;$('#hjR').innerHTML=ps.map(p=>`<button style="background:${colOf(p)};border-color:${colOf(p)};color:#fff" data-act="hjWin" data-p="${esc(p)}">${esc(p)}</button>`).join('')+`<button data-act="hjWin" data-p="">ولا أحد</button>`;$('#hjR').className='row c';setAsk('show','الجواب: '+G.q.cell.q.a,{})};
-ACT.hjWin=b=>{const p=b.dataset.p,c=G.q.cell;c.done=p||'-';if(p){add(p,c.pts);sWin();if(G.q.help==='hole'&&G.q.by===p)parts().filter(o=>o!==p).forEach(o=>add(o,-c.pts))}else sLose();G.ti=(G.ti+1)%parts().length;G.ph='board';hjBoard()};
+ACT.hjWin=b=>{const p=b.dataset.p,c=G.q.cell;c.done=p||'-';if(p){add(p,c.pts);sWin();flash(p+' +'+c.pts,colOf(p));if(G.q.help==='hole'&&G.q.by===p)parts().filter(o=>o!==p).forEach(o=>add(o,-c.pts))}else sLose();G.ti=(G.ti+1)%parts().length;G.ph='board';hjBoard()};
 
 /* ===== توب تن ===== */
 function topCard(){const p=drawFin('top',topLists());if(!p)return done('top');const l=p.l;const items=l.a.split('|').map(s=>s.trim()).filter(Boolean);const ps=G.order;G.it={l,items,n10:Math.min(10,items.length),rv:{},x:{},out:{},wrong:[],ti:G.turn%ps.length,seen:{},ended:false,log:''};ps.forEach(p=>G.it.x[p]=0);topAsk();topDraw()}
@@ -1394,7 +1906,7 @@ function bfEnd(){const s=G.it;const who=i=>Object.entries(s.final).filter(([p,k]
  stage.innerHTML=`<div class="card"><h2 class="q">${esc(s.q)}</h2><div class="opts">${s.opts.map((o,i)=>`<button class="${o.by===null?'real':''}" disabled><b>${i+1}</b>${esc(o.t)}<small>${o.by===null?'الجواب الصح':'كتبه: '+esc(o.by)}${who(i).length?' · اختاره: '+who(i).map(esc).join('، '):''}</small></button>`).join('')}</div><p class="mut">الجواب الصح يعطي ${S.pts}، وكل من ينخدع بجوابك يعطيك ${Math.round(S.pts/2)}.</p><div class="row end">${nextBtn('السؤال اللي بعده')}</div></div>`}
 
 /* ===== لوحة الرسم ===== */
-const PAL=['#10282b','#e23b3b','#ff8a00','#ffc83d','#16a06a','#2563eb','#7a3cff','#8b5a2b','#ffffff'];
+const PAL=['#1d1033','#e23b3b','#ff8a00','#ffd23f','#16a06a','#2563eb','#7a3cff','#8b5a2b','#ffffff'];
 function toolsHtml(){const s=G.it;$('#tools').innerHTML=`${PAL.map(c=>`<button class="sw ${c===s.col?'on':''}" style="background:${c}" data-act="drCol" data-c="${c}" aria-label="لون"></button>`).join('')}<span style="width:8px"></span>${[3,6,14,28].map(z=>`<button class="${z===s.sz?'pri':''}" data-act="drSz" data-z="${z}" style="min-width:44px">${z}</button>`).join('')}<button data-act="drUndo">تراجع</button><button data-act="drClr">مسح</button>`}
 function cvInit(){const cv=$('#cv'),s=G.it;const ctx=cv.getContext('2d');let cur=null;
  const fit=()=>{const r=cv.getBoundingClientRect(),d=devicePixelRatio||1;cv.width=r.width*d;cv.height=r.height*d;ctx.setTransform(d,0,0,d,0,0);redraw()};
@@ -1480,24 +1992,102 @@ function likelyDraw(){const s=G.it;const pv={};answers().forEach(a=>{if(s.ppl.in
 ACT.lk=b=>{const p=b.dataset.p;G.it.v[p]=(G.it.v[p]||0)+1;beep(700,.05);likelyDraw()};
 ACT.lkShow=()=>{G.it.show=true;likelyDraw()};
 
-/* ===== تحديات ===== */
-function chalCard(){const it=drawInf('chal',()=>{const a=rnd(D.CH_A.length),m=rnd(D.CH_M.length),f=rnd(D.CH_F.length);return{key:a+'.'+m+'.'+f,a,m,f}});if(!it)return done('chal');const mem=membersOf(G.cur);const doer=mem.length?pick(mem):G.cur;const others=people().filter(p=>p!==doer);
- const txt=D.CH_A[it.a].replace(/\{L\}/g,pick(D.LET.filter(x=>!D.HARD.includes(x)))).replace(/\{P\}/g,others.length?pick(others):'واحد من الشلة')+(D.CH_M[it.m]?' '+D.CH_M[it.m]:'');
- setAsk('show','تحدي '+doer+': '+txt,{});
- stage.innerHTML=`<div class="card"><span class="chip" style="background:${colOf(G.cur)}">المنفذ: ${esc(doer)}</span><h2 class="q">${esc(txt)}</h2><p class="rules" style="margin:0"><b>لو فشلت:</b> ${esc(D.CH_F[it.f])}</p><div class="fb" id="fb"></div><div class="row end" id="chr"><button data-act="chalSkip">تخطي</button><button data-act="chalR" data-ok="0">فشل</button><button class="ok" data-act="chalR" data-ok="1">نجح</button></div></div>`;
- if(S.chTimer)tStart(S.timer,()=>{})}
-ACT.chalSkip=()=>{tHide();chalCard()};
-ACT.chalR=b=>{tStop();const ok=b.dataset.ok==='1';if(ok){add(G.cur,+S.pts);sWin()}else{add(G.cur,-S.pen);sLose()}$('#chr').innerHTML=nextBtn();$('#fb').textContent=ok?'كفو! +'+S.pts:'نفّذ العقوبة!'};
+/* ===== الموجة ===== */
+function waveCard(){const it=drawInf('wave',()=>{const i=rnd(NW.WAVE.length),t=4+rnd(93);return{key:i+'.'+t,i,t}});if(!it)return done('wave');const pr=NW.WAVE[it.i];const mem=membersOf(G.cur).filter(Boolean);const giver=mem.length?pick(mem):G.cur;
+ G.it={pr,t:it.t,giver,g:50,ph:'clue',peek:false};
+ if(phoneMode())setAsk('show','الموجة: '+pr[0]+' ← → '+pr[1],{sec:{[giver]:String(it.t)},secTitle:`أنت الملمّح! المقياس من ${pr[0]} (0) إلى ${pr[1]} (100). الهدف:`});
+ waveDraw()}
+const WB=(s,w,c)=>{const a=Math.max(0,s.t-w),b=Math.min(100,s.t+w);return`<i style="inset-inline-start:${a}%;width:${b-a}%;background:${c}"></i>`};
+function waveDraw(){const s=G.it,rev=s.ph==='rev',show=rev||s.peek;
+ stage.innerHTML=`<div class="card"><span class="chip" style="background:${colOf(G.cur)}">${esc(G.cur)} · الملمّح: ${esc(s.giver)}</span>
+ <p class="mut" style="margin:10px 0 0">الملمّح يقول شي واحد مكانه على المقياس قريب من الهدف السري. ${phoneMode()?'الهدف طالع في جواله.':'يشوف الهدف من زر "اعرض الهدف" والباقين يغمضون.'} وفريقه يحرك المؤشر.</p>
+ <div class="wv"><div class="wl"><b>${esc(s.pr[0])}</b><b>${esc(s.pr[1])}</b></div><div class="wt">${show?WB(s,18,'#ffd23f')+WB(s,10,'#ff8fab')+WB(s,4,'#ff4f79'):''}<span class="wn" id="wn" style="inset-inline-start:${s.g}%"></span></div>
+ <input type="range" id="wvR" min="0" max="100" value="${s.g}" ${rev?'disabled':''} aria-label="المؤشر">
+ ${rev?'':`<div class="row c" style="margin-top:6px"><button data-act="wvM" data-d="-5">5 ←</button><button data-act="wvM" data-d="-1">1 ←</button><b id="wvV" style="min-width:3ch;text-align:center;font-size:22px">${s.g}</b><button data-act="wvM" data-d="1">→ 1</button><button data-act="wvM" data-d="5">→ 5</button></div>`}</div>
+ <div class="fb">${rev?s.res:''}</div>
+ <div class="row end">${rev?nextBtn():`<button data-act="wvPeek">${s.peek?'خبّ الهدف':'اعرض الهدف (للملمّح بس)'}</button><button class="pri" data-act="wvRev">ثبّتوا واكشف</button>`}</div></div>`;
+ const r=$('#wvR');if(r)r.oninput=()=>{s.g=+r.value;$('#wn').style.insetInlineStart=s.g+'%';$('#wvV').textContent=s.g}}
+ACT.wvM=b=>{const s=G.it;s.g=Math.min(100,Math.max(0,s.g+(+b.dataset.d)));$('#wvR').value=s.g;$('#wn').style.insetInlineStart=s.g+'%';$('#wvV').textContent=s.g};
+ACT.wvPeek=()=>{G.it.peek=!G.it.peek;waveDraw()};
+ACT.wvRev=()=>{const s=G.it;if(s.ph==='rev')return;s.ph='rev';s.peek=false;const d=Math.abs(s.g-s.t);const m=d<=4?3:d<=10?2:d<=18?1:0;const p=m*S.pts;add(G.cur,p);
+ s.res=`الهدف ${s.t} ومؤشركم ${s.g}: ${m===3?'في الصميم!':m?'قريب!':'بعيد'} ${p?'+'+p:''}`;setAsk('show','الهدف كان '+s.t,{});
+ if(m===3){sWin();confetti();flash('في الصميم!','#ff4f79')}else if(m)sWin();else sLose();waveDraw()};
 
-/* ===== حساب ===== */
-function mathCard(){const it=drawInf('math',mathGen);if(!it)return done('math');const s=new Set([it.a]);let g=0;while(s.size<4&&g<99){g++;const v=it.a+pick([-1,1])*(1+rnd(Math.max(3,Math.round(Math.abs(it.a)*.15))));if(v>=0)s.add(v)}const o=shuffle([...s]);G.it={...it,o,lock:false};const ph=phoneMode();
- stage.innerHTML=`<div class="card" style="text-align:center"><span class="chip">${ph?'سباق: الكل يكتب الجواب في جواله':'دور '+esc(G.cur)}</span><div class="big" dir="ltr" style="margin:20px 0">${esc(it.q)} = ?</div>${ph?'':`<div class="opts" style="grid-template-columns:1fr 1fr">${o.map(x=>`<button data-act="mAns" data-v="${x}" style="justify-content:center;font-size:24px">${x}</button>`).join('')}</div>`}<div class="fb" id="fb"></div><div id="inbox"></div><div class="row end"><button data-act="mRev">اكشف</button>${nextBtn()}</div></div>`;
- tStart(S.timer,()=>{if(!G.it.lock){G.it.lock=true;$('#fb').textContent='انتهى الوقت! الجواب: '+G.it.a}});
- if(ph){setAsk('text',it.q+' = ?',{pl:'الجواب',num:1});G.onRoom=mInbox}}
-function mInbox(){const el=$('#inbox');if(!el)return;const s=G.it;const a=answers().map(x=>({...x,yes:norm(x.v)===String(s.a)}));if(a.some(x=>x.yes)&&!s.lock){s.lock=true;tStop();sWin()}el.innerHTML=inboxHtml(a,x=>x.yes&&!s.aw?`<button class="ok" data-act="mAw" data-p="${esc(x.part)}">اعتمد +${S.pts}</button>`:'')}
-ACT.mAw=b=>{G.it.aw=1;add(b.dataset.p,+S.pts);mInbox();$('#fb').textContent=b.dataset.p+' أخذ النقاط!'};
-ACT.mAns=b=>{if(G.it.lock)return;G.it.lock=true;tStop();const ok=+b.dataset.v===G.it.a;document.querySelectorAll('[data-act="mAns"]').forEach(x=>{x.disabled=true;if(+x.dataset.v===G.it.a)x.classList.add('real')});if(ok){add(G.cur,+S.pts);sWin();$('#fb').textContent='صح!'}else{add(G.cur,-S.pen);sLose();$('#fb').textContent='غلط. الجواب: '+G.it.a}};
-ACT.mRev=()=>{tStop();G.it.lock=true;$('#fb').textContent='الجواب: '+G.it.a};
+/* ===== القنبلة ===== */
+function bombCard(){const it=drawInf('bomb',()=>{const L=pick(D.LET.filter(x=>!D.HARD.includes(x))),k=rnd(4);const t=k<2?pick(NW.BOMB):k===2?pick(NW.BOMB)+' يبدأ بحرف «'+L+'»':pick(NW.BOMBX).replace('{L}','«'+L+'»');return{key:t,t}});if(!it)return done('bomb');
+ const ppl=gamePeople();G.it={t:it.t,ph:'ready',ppl,h:rnd(Math.max(ppl.length,1)),loser:null};bombDraw()}
+function bombAsk(){const s=G.it;if(!phoneMode())return;const who=s.ppl[s.h];setAsk('show',s.t,s.ph==='run'&&who?{sec:{[who]:'القنبلة عندك! جاوب ومرّرها'},secTitle:s.t}:{})}
+function bombDraw(){const s=G.it;const who=s.ppl[s.h]||'';
+ stage.innerHTML=`<div class="card" style="text-align:center"><p class="mut" style="margin:0">قولوا بالدور:</p><h2 class="q">${esc(s.t)}</h2>
+ <div class="bomb ${s.ph==='run'?'run':''} ${s.ph==='boom'?'boom':''}" id="bomb">${s.ph==='boom'?'<b>بووم!</b>':`<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="28" cy="38" r="20" fill="#1d1033" stroke="#ffd23f" stroke-width="2.5"/><circle cx="21" cy="31" r="5" fill="#ffffff30"/><path d="M40 22l7-7" stroke="#ffd23f" stroke-width="6" stroke-linecap="round"/><path d="M47 15c3-5 8-5 10-2" stroke="#8b6b3d" stroke-width="3" fill="none"/>${s.ph==='run'?'<circle cx="58" cy="12" r="5" fill="#ffd23f"/>':''}</svg>`}</div>
+ ${s.ph==='boom'?`<h2 class="q">انفجرت عند <span style="color:var(--acc)">${esc(s.loser||'')}</span> (−${S.pts})</h2><p class="mut">مو هو؟ اضغط على اللي انفجرت عنده:</p>`:s.ph==='run'?`<p class="mut">القنبلة عند:</p><div class="disp" style="font-size:40px;color:var(--acc)">${esc(who)}</div>`:`<p class="mut">محد يعرف متى تنفجر! اللي تنفجر عنده يخسر ${S.pts}.</p>`}
+ ${s.ph!=='ready'?`<div class="ppl" style="justify-content:center;margin-top:10px">${s.ppl.map((p,i)=>`<button class="${s.ph==='boom'?(p===s.loser?'bad':''):(i===s.h?'hi':'')}" data-act="${s.ph==='boom'?'bmL':'bmH'}" data-i="${i}">${esc(p)}</button>`).join('')}</div>`:''}
+ <div class="row c">${s.ph==='ready'?'<button class="pri big-btn" data-act="bmGo">شغّل القنبلة</button>':s.ph==='run'?'<button class="ok big-btn" data-act="bmPass">جاوب ← مرّرها</button>':nextBtn('قنبلة جديدة')}</div></div>`}
+ACT.bmGo=()=>{const s=G.it;s.ph='run';const a=+S.bombMin,b=Math.max(a,+S.bombMax);s.end=Date.now()+(a+Math.random()*(b-a))*1000;bombAsk();bombDraw();const me=s;(function tk(){if(G.it!==me||me.ph!=='run')return;const left=me.end-Date.now();if(left<=0)return bombBoom();beep(left<5000?1300:900,.035);const e=$('#bomb');if(e){e.classList.remove('tk');void e.offsetWidth;e.classList.add('tk')}setTimeout(tk,left<4000?160:left<10000?330:620)})()};
+ACT.bmPass=()=>{const s=G.it;if(s.ph!=='run')return;s.h=(s.h+1)%Math.max(s.ppl.length,1);beep(600,.05);bombAsk();bombDraw()};
+ACT.bmH=b=>{const s=G.it;if(s.ph!=='run')return;s.h=+b.dataset.i;bombAsk();bombDraw()};
+function bombBoom(){const s=G.it;s.ph='boom';s.loser=s.ppl[s.h]||'';add(partOf(s.loser),-S.pts);beep(110,.9,'sawtooth');try{navigator.vibrate&&navigator.vibrate([200,80,300])}catch(e){}flash('بووووم!','#ff4f79');setAsk('show','انفجرت عند '+s.loser,{});bombDraw()}
+ACT.bmL=b=>{const s=G.it;const n=s.ppl[+b.dataset.i];if(n===s.loser)return;add(partOf(s.loser),+S.pts);s.loser=n;add(partOf(n),-S.pts);bombDraw()};
+
+/* ===== ضحّكني ===== */
+function quipCard(){const p=drawFin('quip',NW.QUIP.map((t,i)=>({key:'q'+i,t})));if(!p)return done('quip');G.it={t:p.t,ph:'write',ans:{}};
+ if(phoneMode()){setAsk('text',p.t,{pl:'اكتب أطرف جواب'});G.onRoom=quipW}quipW(true);if(phoneMode())tStart(S.qTime,()=>{if(G.it&&G.it.ph==='write')ACT.qShow()})}
+function quipW(full){const s=G.it;if(s.ph!=='write')return;answers().forEach(a=>{if(a.v!=null&&a.v!=='')s.ans[a.n]={v:String(a.v).slice(0,90),p:a.part}});const ph=phoneMode(),ps=phones().map(x=>x.n),n=Object.keys(s.ans).length;
+ const st=`<div class="ppl" id="qPpl">${ps.map(x=>`<button class="${s.ans[x]?'good':''}" disabled>${esc(x)} ${s.ans[x]?'✓':'✎'}</button>`).join('')}</div>`;
+ if(full!==true&&$('#qPpl')){$('#qPpl').outerHTML=st;$('#qCnt').textContent=n+'/'+ps.length;if(ps.length&&n>=ps.length)ACT.qShow();return}
+ stage.innerHTML=`<div class="card"><span class="chip" style="background:#f59e0b">ضحّكني</span><h2 class="q">${esc(s.t)}</h2>${ph?`<p class="mut">كل واحد يكتب أطرف جواب من جواله. بعدين الأجوبة تطلع بدون أسماء والكل يصوّت.</p>${st}<div class="row end"><button class="pri" data-act="qShow">اعرض الأجوبة (<span id="qCnt">${n}/${ps.length}</span>)</button></div>`
+ :`<p class="mut">بدون جوالات: كل واحد يقول جوابه بصوت، وبعدين اختاروا أطرف جواب.</p><div class="ppl">${people().map(x=>`<button data-act="qWin" data-p="${esc(x)}">${esc(x)}</button>`).join('')}</div><div class="fb" id="qfb"></div><div class="row end">${nextBtn()}</div>`}</div>`}
+ACT.qWin=b=>{const n=b.dataset.p;add(partOf(n),+S.pts);sWin();flash(n+' الأطرف!','#f59e0b');$('#qfb').textContent=n+' +'+S.pts};
+ACT.qShow=()=>{const s=G.it;if(s.ph!=='write')return;tStop();s.list=shuffle(Object.entries(s.ans).map(([n,x])=>({n,v:x.v,p:x.p})));if(!s.list.length){s.ph='end';stage.innerHTML=`<div class="card"><h2 class="q">ما أحد كتب شي!</h2><div class="row end">${nextBtn()}</div></div>`;return}
+ s.ph='vote';setAsk('choice','صوّت لأطرف جواب (مو جوابك)',{o:s.list.map(x=>x.v)});G.onRoom=quipV;quipV()};
+function quipV(){const s=G.it;if(s.ph!=='vote')return;const v=s.list.map(()=>0);let n=0;answers().forEach(a=>{if(typeof a.v==='number'&&s.list[a.v]&&s.list[a.v].n!==a.n){v[a.v]++;n++}});s.v=v;const t=phones().length;
+ if($('#qOpts')){$('#qVc').textContent=n+'/'+t;return}
+ stage.innerHTML=`<div class="card"><span class="chip" style="background:#f59e0b">صوّتوا من الجوال</span><h2 class="q">${esc(s.t)}</h2><div class="qopts" id="qOpts">${s.list.map((x,i)=>`<div><i>${i+1}</i><span>${esc(x.v)}</span></div>`).join('')}</div><div class="row end"><button class="pri" data-act="qRev">النتيجة (<span id="qVc">${n}/${t}</span>)</button></div></div>`}
+ACT.qRev=()=>{const s=G.it;if(s.ph!=='vote')return;s.ph='end';G.onRoom=null;const v=s.v||s.list.map(()=>0);const mx=Math.max(...v);const half=Math.round(S.pts/2);
+ s.list.forEach((x,i)=>{let p=v[i]*half;if(mx>0&&v[i]===mx)p+=+S.pts;add(x.p,p);x.pts=p});setAsk('show','الأطرف: '+s.list.filter((x,i)=>mx>0&&v[i]===mx).map(x=>x.n).join('، '),{});
+ if(mx>0){sWin();const w=s.list.filter((x,i)=>v[i]===mx);if(w.length===1&&mx>=2&&mx===v.reduce((a,b)=>a+b,0))confetti();flash(w.map(x=>x.n).join(' و ')+' الأطرف!','#f59e0b')}
+ stage.innerHTML=`<div class="card"><h2 class="q">${esc(s.t)}</h2><div class="qopts">${s.list.map((x,i)=>`<div class="${mx>0&&v[i]===mx?'win':''}"><i>${v[i]}</i><span>${esc(x.v)}<small>${esc(x.n)} · +${x.pts}</small></span></div>`).sort((a,b)=>0).join('')}</div><div class="row end">${nextBtn()}</div></div>`};
+
+/* ===== رأي الأغلبية ===== */
+function herdCard(){const p=drawFin('herd',NW.HERD.map((t,i)=>({key:'h'+i,t})));if(!p)return done('herd');G.it={t:p.t,ph:'write',ans:{}};
+ if(phoneMode()){setAsk('text','اكتب '+p.t,{pl:'جواب واحد. حاول توافق الأغلبية!'});G.onRoom=herdW}herdW(true);tStart(S.timer,()=>{})}
+function herdW(full){const s=G.it;if(s.ph!=='write')return;answers().forEach(a=>{if(a.v)s.ans[a.n]=String(a.v).slice(0,40)});const ps=[...new Set([...phones().map(x=>x.n),...(phoneMode()?[]:people())])];const n=Object.keys(s.ans).length;
+ const st=`<div class="ppl" id="hdPpl">${ps.map(x=>`<button class="${s.ans[x]?'good':''}" data-act="hdW" data-p="${esc(x)}">${esc(x)} ${s.ans[x]?'✓':'✎'}</button>`).join('')}</div>`;
+ if(full!==true&&$('#hdPpl')){$('#hdPpl').outerHTML=st;$('#hdCnt').textContent=n+'/'+ps.length;return}
+ stage.innerHTML=`<div class="card"><span class="chip" style="background:#16a06a">رأي الأغلبية</span><p class="mut" style="margin:10px 0 0">اكتب أول شي يجي في بالك، والهدف إنك تكتب نفس اللي تكتبه الأغلبية:</p><h2 class="q">${esc(s.t)}</h2>
+ <p class="mut">${phoneMode()?'الكل يكتب من جواله.':'اضغط على اسمك واكتب جوابك مخفي، ومرر الجهاز.'}</p>${st}<div id="hdIn"></div>
+ <div class="row end"><button class="pri" data-act="hdShow">اكشف الأجوبة (<span id="hdCnt">${n}/${ps.length}</span>)</button></div></div>`}
+ACT.hdW=b=>{const p=b.dataset.p;$('#hdIn').innerHTML=`<form class="row" id="hdF"><input id="hdV" type="password" placeholder="جواب ${esc(p)} (مخفي)" autocomplete="off" style="flex:1"><button class="pri">احفظ</button></form>`;$('#hdV').focus();$('#hdF').onsubmit=e=>{e.preventDefault();const v=$('#hdV').value.trim();if(v)G.it.ans[p]=v.slice(0,40);$('#hdIn').innerHTML='';herdW()}};
+ACT.hdShow=()=>{const s=G.it;if(s.ph!=='write')return;tStop();G.onRoom=null;s.ph='group';const gs=[];for(const[n,v]of Object.entries(s.ans)){const g=gs.find(g=>same(g.v,v)||norm(g.v)===norm(v));if(g)g.ppl.push(n);else gs.push({v,ppl:[n]})}s.gs=gs;s.sel=-1;herdDraw()};
+function herdDraw(){const s=G.it;s.gs.sort((a,b)=>b.ppl.length-a.ppl.length);const end=s.ph==='end';
+ stage.innerHTML=`<div class="card"><h2 class="q">${esc(s.t)}</h2>${end?'':'<p class="mut">لو فيه جوابين نفس المعنى (مثل "كبسة" و"كبسه دجاج")، اضغط على الأول ثم الثاني عشان تدمجهم.</p>'}
+ <div class="hgs">${s.gs.map((g,i)=>`<button class="${i===s.sel?'on':''} ${end&&g.win?'win':''} ${end&&g.cow?'cow':''}" data-act="hdSel" data-i="${i}" ${end?'disabled':''}><b>${esc(g.v)}</b><span>${g.ppl.length}</span><small>${g.ppl.map(esc).join('، ')}</small></button>`).join('')}</div>
+ <div class="fb">${end?s.res:''}</div><div class="row end">${end?nextBtn():'<button class="pri" data-act="hdCalc">احسب النقاط</button>'}</div></div>`}
+ACT.hdSel=b=>{const s=G.it,i=+b.dataset.i;if(s.sel<0||s.sel===i){s.sel=s.sel===i?-1:i;return herdDraw()}const a=s.gs[s.sel],c=s.gs[i];c.ppl.push(...a.ppl);s.gs.splice(s.sel,1);s.sel=-1;herdDraw()};
+ACT.hdCalc=()=>{const s=G.it;s.ph='end';const gs=s.gs;const top=gs[0];let res=[];
+ if(top&&top.ppl.length>=2&&!(gs[1]&&gs[1].ppl.length===top.ppl.length)){top.win=1;top.ppl.forEach(n=>add(partOf(n),+S.pts));res.push(`الأغلبية "${top.v}": +${S.pts} لكل واحد`)}else res.push('ما فيه أغلبية واضحة، محد ياخذ نقاط');
+ const ones=gs.filter(g=>g.ppl.length===1);if(gs.length>1&&ones.length===1){ones[0].cow=1;add(partOf(ones[0].ppl[0]),-S.pts);res.push(`${ones[0].ppl[0]} طاير برا السرب: −${S.pts}`)}
+ s.res=res.map(esc).join(' · ');if(top&&top.win){sWin();flash('الأغلبية: '+top.v,'#16a06a')}else sLose();setAsk('show','الأغلبية: '+(top&&top.win?top.v:'ما فيه'),{});herdDraw()};
+
+/* ===== كلمة السر ===== */
+function codeCard(){const ps=parts();if(P.mode!=='teams'||ps.length<2){stage.innerHTML=`<div class="card"><h2 class="q">كلمة السر تحتاج فريقين</h2><p class="mut">رتّبوا اللاعبين في فريقين أو أكثر (يلعب أول فريقين).</p><div class="row"><button class="pri" data-go="players">الفرق والأسماء</button></div></div>`;return}
+ const A=ps[0],B=ps[1],first=G.turn%2;const w=sample(NW.CODE,25);const k=shuffle([...Array(first?8:9).fill('A'),...Array(first?9:8).fill('B'),...Array(7).fill('N'),'X']);
+ const cap=t=>{const m=membersOf(t).filter(Boolean);const ph=phones().map(x=>x.n).filter(n=>m.includes(n));return ph.length?pick(ph):m.length?pick(m):t};
+ G.it={A,B,w,k,r:Array(25).fill(0),turn:first?'B':'A',capA:cap(A),capB:cap(B),key:false,ph:'play',msg:''};codeAsk();codeDraw()}
+function codeAsk(){const s=G.it;if(!phoneMode())return;setAsk('show','كلمة السر: تابع الشاشة',{cw:s.w,ck:s.k.join(''),cr:s.r.join(''),cap:[s.capA,s.capB]})}
+function codeDraw(){const s=G.it,end=s.ph==='end';const tn=x=>x==='A'?s.A:s.B;const col={A:colOf(s.A),B:colOf(s.B),N:'#c9b98f',X:'#111'};const left=x=>s.k.filter((c,i)=>c===x&&!s.r[i]).length;
+ stage.innerHTML=`<div class="card"><div class="row" style="margin:0;justify-content:space-between"><span class="chip" style="background:${col.A}">${esc(s.A)}: باقي ${left('A')}</span>${end?'':`<b>الدور: <span style="color:${col[s.turn]}">${esc(tn(s.turn))}</span></b>`}<span class="chip" style="background:${col.B}">${esc(s.B)}: باقي ${left('B')}</span></div>
+ <p class="mut" style="margin:8px 0">القادة: ${esc(s.capA)} و${esc(s.capB)}. القائد يقول كلمة واحدة ورقم (مثلاً "بحر 2") وفريقه يختار الكلمات. ${phoneMode()?'المفتاح طالع في جوالات القادة.':''}</p>
+ <div class="cng">${s.w.map((x,i)=>{const c=s.k[i],rv=s.r[i]||end;return`<button data-act="cnP" data-i="${i}" class="${s.r[i]?'rv':''}" style="${rv||s.key?`background:${col[c]};color:${c==='N'?'#1d1033':'#fff'};border-color:${col[c]}`:''}${s.key&&!rv?';opacity:.75':''}" ${s.r[i]||end?'disabled':''}>${esc(x)}</button>`}).join('')}</div>
+ <div class="fb">${esc(s.msg)}</div>
+ <div class="row end">${end?nextBtn('لعبة جديدة'):`<button data-act="cnKey">${s.key?'خبّ المفتاح':'المفتاح (للقادة بس)'}</button><button class="sun" data-act="cnEnd">خلّص دورنا</button>`}</div></div>`}
+ACT.cnKey=()=>{G.it.key=!G.it.key;codeDraw()};
+ACT.cnEnd=()=>{const s=G.it;s.turn=s.turn==='A'?'B':'A';s.msg='الدور انتقل';codeDraw()};
+ACT.cnP=b=>{const s=G.it,i=+b.dataset.i;if(s.r[i]||s.ph!=='play')return;s.r[i]=1;const c=s.k[i];const tn=x=>x==='A'?s.A:s.B;const other=s.turn==='A'?'B':'A';
+ if(c==='X'){s.ph='end';const w=tn(other);add(w,S.pts*3);sLose();flash('القاتلة! '+w+' فاز','#111');s.msg=`${tn(s.turn)} اختار الكلمة القاتلة! ${w} فاز (+${S.pts*3})`}
+ else if(c===s.turn){sWin();s.msg='صح! كمّلوا'}else{sLose();s.msg=c==='N'?'كلمة محايدة، الدور انتقل':'كلمة الخصم! الدور انتقل';s.turn=other}
+ for(const t of['A','B'])if(s.ph==='play'&&!s.k.some((c,j)=>c===t&&!s.r[j])){s.ph='end';add(tn(t),S.pts*3);sWin();confetti();s.msg=`${tn(t)} كشف كل كلماته وفاز! +${S.pts*3}`}
+ codeAsk();codeDraw()};
 
 /* ---------- النوافذ ---------- */
 const ov=$('#ov'),md=$('#md');
@@ -1537,14 +2127,14 @@ let qrTab=LS.get('qrTab','team');
 function openRoomModal(){
  if(!Net.kind())return modal(`<h2>باركود الجوالات</h2><p>ما قدرنا نحمّل مكتبة الاتصال. تأكد إن الإنترنت شغال وحدّث الصفحة.</p><p class="mut">كل الألعاب تشتغل بدون جوالات على جهاز واحد.</p>`);
  if(!R.h)return modal(`<h2>باركود الجوالات</h2><p>افتح غرفة، ويطلع باركود لكل فريق أو لكل شخص. الشلة يصورونه بكاميرا الجوال ويدخلون مباشرة${IN_CLAUDE?'':' بدون أي تسجيل'}.</p>${IN_CLAUDE?'<p class="mut">ملاحظة: داخل Claude لازم كل واحد يكون مسجل دخول ومدعو للصفحة. على موقعك الخاص يدخلون بدون تسجيل.</p>':''}${R.busy?'<p>جاري فتح الغرفة...</p>':''}${R.err?`<p style="color:var(--bad)">ما قدرنا نفتح الغرفة (${esc(R.err)}). تأكد من الإنترنت وجرب مرة ثانية.</p>`:''}<div class="row"><button class="pri" data-act="roomOpen" ${R.busy?'disabled':''}>افتح غرفة</button></div>`);
- const tm=P.mode==='teams';const tabs=[['team',tm?'باركود لكل فريق':'باركود لكل لاعب'],['person','باركود لكل شخص'],['one','باركود واحد للكل']].filter(t=>tm||t[0]!=='person');if(!tabs.some(t=>t[0]===qrTab))qrTab=tabs[0][0];
- let cards=[];if(qrTab==='one')cards=[{t:'للكل',c:'#0b464d',x:''}];else if(qrTab==='team')cards=(tm?P.teams.map((t,i)=>({t:t.n,c:TCOL[i%6],x:'t'+i})):P.solo.map((n,i)=>({t:n,c:TCOL[i%6],x:'p'+i})));else{const ppl=people();cards=ppl.map((n,i)=>({t:n,c:colOf(partOf(n)),x:'p'+i,sub:partOf(n)}))}
+ const tm=P.mode==='teams';const tabs=[['team',tm?'باركود لكل فريق':'باركود لكل لاعب'],['person','باركود لكل شخص'],['one','باركود واحد للكل'],['host','جوال المقدم']].filter(t=>tm||t[0]!=='person');if(!tabs.some(t=>t[0]===qrTab))qrTab=tabs[0][0];
+ let cards=[];if(qrTab==='host')cards=[{t:'جوال المقدم',c:'#334155',x:'r'+R.tok,sub:'تحكم باللعبة كاملة من جوالك. لا تعطيه لأحد.'}];else if(qrTab==='one')cards=[{t:'للكل',c:'#2b1055',x:''}];else if(qrTab==='team')cards=(tm?P.teams.map((t,i)=>({t:t.n,c:TCOL[i%6],x:'t'+i})):P.solo.map((n,i)=>({t:n,c:TCOL[i%6],x:'p'+i})));else{const ppl=people();cards=ppl.map((n,i)=>({t:n,c:colOf(partOf(n)),x:'p'+i,sub:partOf(n)}))}
  modal(`<h2>باركود الجوالات</h2><p class="mut" style="margin:0">رمز الغرفة</p><div class="code">${esc(R.code.toUpperCase())}</div><p style="text-align:center;margin:0">صوّروا الباركود، أو افتحوا الموقع واضغطوا "أنا لاعب، معي رمز".</p>
  <div class="chips" style="justify-content:center;margin-top:12px">${tabs.map(([k,t])=>`<button class="${qrTab===k?'on':''}" data-act="qrTab" data-v="${k}">${t}</button>`).join('')}</div>
  ${cards.length?`<div class="qrs">${cards.map((c,i)=>`<div class="qrc"><h3 style="background:${c.c}">${esc(c.t)}</h3>${c.sub?`<small class="mut">${esc(c.sub)}</small>`:''}<div class="q2" id="qr${i}"></div><button data-act="copyLink" data-x="${c.x}" style="margin-top:8px;min-height:36px;font-size:13px">نسخ الرابط</button></div>`).join('')}</div>`:'<p class="mut">أضف أسماء أول من "الفرق والأسماء".</p>'}
  <p id="cpd" class="mut" style="text-align:center"></p><h3 style="font-size:24px;margin-top:16px">المتصلين</h3><div id="roomList"></div><div class="row end"><button data-go="players">الفرق والأسماء</button><button class="sun" data-act="close">تم</button></div>`);
  drawRoomList();cards.forEach((c,i)=>{const el=$('#qr'+i);try{if(window.QRCode)new QRCode(el,{text:joinLink(R.code,c.x),width:150,height:150,correctLevel:QRCode.CorrectLevel.M});else el.textContent='انسخ الرابط'}catch(e){el.textContent='انسخ الرابط'}})}
-function drawRoomList(){const l=phones();$('#roomList').innerHTML=l.length?`<div class="inbox">${l.map(x=>`<div style="--c:${colOf(x.tm||x.n)}"><b>${esc(x.n)}</b><span>${esc(x.tm||'')}</span></div>`).join('')}</div>`:'<p class="mut">ما دخل أحد للحين.</p>'}
+function drawRoomList(){const l=phones();const rn=remotes().length;$('#roomList').innerHTML=l.length?`<div class="inbox">${l.map(x=>`<div style="--c:${colOf(x.tm||x.n)}"><b>${esc(x.n)}</b><span>${esc(x.tm||'')}</span></div>`).join('')}</div>`:'<p class="mut">ما دخل أحد للحين.</p>';if(rn)$('#roomList').innerHTML+=`<p style="color:var(--ok);font-weight:700">جوال المقدم متصل ✓</p>`}
 ACT.roomOpen=()=>openRoom();
 ACT.qrTab=b=>{qrTab=b.dataset.v;LS.set('qrTab',qrTab);openRoomModal()};
 ACT.copyLink=b=>{const t=joinLink(R.code,b.dataset.x);const ok=()=>{$('#cpd').textContent='انسخ: '+t},bad=()=>{$('#cpd').textContent=t};try{navigator.clipboard.writeText(t).then(ok,bad)}catch(e){bad()}};
@@ -1554,15 +2144,15 @@ let cuOpen=null;
 function saveCU(){LS.set('custom',CU)}
 function openCustom(){const ICS=Object.keys(D.I);const c=cuOpen&&CU.cats.find(x=>x.id===cuOpen);
  if(c)return modal(`<h2>${esc(c.n)}</h2><button data-act="cuBack" style="margin-bottom:10px">رجوع للتصنيفات</button>
- <form id="cuQ" class="card" style="margin:0"><h3 style="font-size:22px">أضف سؤال</h3><div class="grid2"><div><label class="lb" for="cuL">المستوى</label><select id="cuL"><option value="1">200 سهل</option><option value="2">400 متوسط</option><option value="3">600 صعب</option></select></div><div><label class="lb" for="cuF">صورة أو صوت أو فيديو (اختياري)</label><input type="file" id="cuF" accept="image/*,audio/*,video/*"></div></div><label class="lb" for="cuQq" style="margin-top:8px">السؤال</label><input id="cuQq" required maxlength="200" placeholder="مثلاً: من صاحب هذا الصوت؟"><label class="lb" for="cuA" style="margin-top:8px">الجواب</label><input id="cuA" required maxlength="80"><div class="row end"><button class="pri">إضافة السؤال</button></div></form>
- <table class="tbl">${c.q.map((x,i)=>`<tr><td><span class="lvl" style="background:${LVL[x.lvl][1]}">${x.lvl*200}</span></td><td>${esc(x.q)}<br><b>${esc(x.a)}</b>${x.m?` <span class="chip">${{image:'صورة',audio:'صوت',video:'فيديو'}[x.mt]||'ملف'}</span>`:''}</td><td><button data-act="cuDelQ" data-i="${i}">حذف</button></td></tr>`).join('')||'<tr><td class="mut">ما فيه أسئلة للحين.</td></tr>'}</table>`);
+ <form id="cuQ" class="card" style="margin:0"><h3 style="font-size:22px">أضف سؤال</h3><div class="grid2"><div><label class="lb" for="cuL">المستوى</label><select id="cuL"><option value="1">200 سهل</option><option value="2">400 متوسط</option><option value="3">600 صعب</option></select></div><div><label class="lb" for="cuF">صورة أو صوت أو فيديو (اختياري)</label><input type="file" id="cuF" accept="image/*,audio/*,video/*"></div></div><label class="lb" for="cuU" style="margin-top:8px">أو رابط: يوتيوب أو صورة أو صوت أو فيديو (اختياري)</label><input id="cuU" type="url" inputmode="url" placeholder="https://youtu.be/... (تقدر تضيف ?t=30 للبداية من الثانية 30)" dir="ltr"><label class="lb" for="cuQq" style="margin-top:8px">السؤال</label><input id="cuQq" required maxlength="200" placeholder="مثلاً: من صاحب هذا الصوت؟"><label class="lb" for="cuA" style="margin-top:8px">الجواب</label><input id="cuA" required maxlength="80"><div class="row end"><button class="pri">إضافة السؤال</button></div></form>
+ <table class="tbl">${c.q.map((x,i)=>`<tr><td><span class="lvl" style="background:${LVL[x.lvl][1]}">${x.lvl*200}</span></td><td>${esc(x.q)}<br><b>${esc(x.a)}</b>${x.m?` <span class="chip">${{image:'صورة',audio:'صوت',video:'فيديو'}[x.mt]||'ملف'}</span>`:''}${x.u?` <span class="chip">${ytId(x.u)?'يوتيوب':'رابط'}</span>`:''}</td><td><button data-act="cuDelQ" data-i="${i}">حذف</button></td></tr>`).join('')||'<tr><td class="mut">ما فيه أسئلة للحين.</td></tr>'}</table>`);
  modal(`<h2>محتواك الخاص</h2><p class="mut">سوّ تصنيفاتك بأسئلتك وصورك وأصواتك وفيديوهاتك، وتطلع في لوحة "هات الجواب". وأضف قوائم "توب تن" خاصة. كل شيء ينحفظ في هذا الجهاز، وتقدر تصدّره وتنقله لجهاز ثاني.</p>
- <form id="cuC" class="card" style="margin:0"><h3 style="font-size:22px">تصنيف جديد</h3><label class="lb" for="cuN">اسم التصنيف</label><input id="cuN" required maxlength="24" placeholder="مثلاً: صور الشلة"><p class="lb" style="margin-top:10px">الأيقونة</p><div class="chips" id="cuIc">${ICS.map((k,i)=>`<button type="button" class="${i===0?'on':''}" data-act="cuIc" data-v="${k}" style="background:${i===0?'':'var(--teal)'};width:48px;height:48px;padding:6px" aria-label="${k}">${ico(k)}</button>`).join('')}</div><p class="lb" style="margin-top:10px">اللون</p><div class="chips">${['#ff5a3c','#2563eb','#13795b','#7a3cff','#d97706','#e11d48','#0e7490','#334155'].map((c2,i)=>`<button type="button" class="${i===0?'on':''}" data-act="cuCol" data-v="${c2}" style="background:${c2};width:44px" aria-label="لون"></button>`).join('')}</div><div class="row end"><button class="pri">إنشاء</button></div></form>
+ <form id="cuC" class="card" style="margin:0"><h3 style="font-size:22px">تصنيف جديد</h3><label class="lb" for="cuN">اسم التصنيف</label><input id="cuN" required maxlength="24" placeholder="مثلاً: صور الشلة"><p class="lb" style="margin-top:10px">الأيقونة</p><div class="chips" id="cuIc">${ICS.map((k,i)=>`<button type="button" class="${i===0?'on':''}" data-act="cuIc" data-v="${k}" style="background:${i===0?'':'var(--teal)'};width:48px;height:48px;padding:6px" aria-label="${k}">${ico(k)}</button>`).join('')}</div><p class="lb" style="margin-top:10px">اللون</p><div class="chips">${['#ff4f79','#2563eb','#13795b','#7a3cff','#d97706','#e11d48','#0e7490','#334155'].map((c2,i)=>`<button type="button" class="${i===0?'on':''}" data-act="cuCol" data-v="${c2}" style="background:${c2};width:44px" aria-label="لون"></button>`).join('')}</div><div class="row end"><button class="pri">إنشاء</button></div></form>
  <table class="tbl">${CU.cats.map(c=>`<tr><td><span class="chip" style="background:${c.col}">${esc(c.n)}</span></td><td>${c.q.length} سؤال</td><td><button data-act="cuOpen" data-id="${c.id}">تعديل</button> <button data-act="cuDel" data-id="${c.id}">حذف</button></td></tr>`).join('')}</table>
  <form id="cuT" class="card" style="margin-top:16px"><h3 style="font-size:22px">قائمة توب تن جديدة</h3><label class="lb" for="cuTt">العنوان</label><input id="cuTt" required maxlength="80" placeholder="مثلاً: أكثر المطاعم زيارة عند الشلة"><label class="lb" for="cuTa" style="margin-top:8px">الأجوبة بالترتيب، كل جواب في سطر (10 أجوبة، وإذا تبي فخاخ أضف 11 و12 و13). للأسماء البديلة استخدم / مثل: أمريكا/الولايات المتحدة</label><textarea id="cuTa" rows="8" required></textarea><div class="row end"><button class="pri">حفظ القائمة</button></div></form>
  <table class="tbl">${CU.tops.map((t,i)=>`<tr><td>${esc(t.t)}</td><td>${t.a.split('|').length} جواب</td><td><button data-act="cuDelT" data-i="${i}">حذف</button></td></tr>`).join('')}</table>
  <div class="card" style="margin-top:16px"><h3 style="font-size:22px">نقل المحتوى</h3><p class="mut">صدّر محتواك (مع الملفات) كملف، واستورده في جهاز ثاني.</p><div class="row"><button data-act="cuExp">تصدير</button><label class="lb" style="margin:0"><span class="chip" style="padding:10px 16px">استيراد ملف</span><input type="file" id="cuImp" accept=".json,application/json" hidden></label><span id="cuMsg" class="mut"></span></div></div>`)}
-let cuIc='bulb',cuCol='#ff5a3c';
+let cuIc='bulb',cuCol='#ff4f79';
 ACT.cuIc=b=>{cuIc=b.dataset.v;md.querySelectorAll('[data-act="cuIc"]').forEach(x=>{x.classList.toggle('on',x===b);x.style.background=x===b?'':'var(--teal)'})};
 ACT.cuCol=b=>{cuCol=b.dataset.v;md.querySelectorAll('[data-act="cuCol"]').forEach(x=>x.classList.toggle('on',x===b));md.querySelectorAll('[data-act="cuCol"]').forEach(x=>x.style.outline=x===b?'3px solid var(--ink)':'')};
 ACT.cuOpen=b=>{cuOpen=b.dataset.id;openCustom()};
@@ -1571,21 +2161,21 @@ ACT.cuDel=b=>{const c=CU.cats.find(x=>x.id===b.dataset.id);if(c)c.q.forEach(x=>x
 ACT.cuDelQ=b=>{const c=CU.cats.find(x=>x.id===cuOpen);const x=c.q.splice(+b.dataset.i,1)[0];if(x&&x.m)IDB.del(x.m);saveCU();openCustom()};
 ACT.cuDelT=b=>{CU.tops.splice(+b.dataset.i,1);saveCU();openCustom()};
 md.addEventListener('submit',async e=>{const f=e.target;if(f.id==='cuC'){e.preventDefault();CU.cats.push({id:'u'+Date.now().toString(36),n:$('#cuN').value.trim(),ic:cuIc,col:cuCol,q:[]});saveCU();cuOpen=CU.cats[CU.cats.length-1].id;openCustom()}
- else if(f.id==='cuQ'){e.preventDefault();const c=CU.cats.find(x=>x.id===cuOpen);const file=$('#cuF').files[0];const it={k:Date.now().toString(36),lvl:+$('#cuL').value,q:$('#cuQq').value.trim(),a:$('#cuA').value.trim()};if(file){if(file.size>60e6){alertMsg('الملف كبير، الحد 60 ميغا');return}const k='m'+it.k;await IDB.put(k,file);it.m=k;it.mt=file.type.split('/')[0]}c.q.push(it);saveCU();openCustom();const l=$('#cuL');if(l)l.value=it.lvl}
+ else if(f.id==='cuQ'){e.preventDefault();const c=CU.cats.find(x=>x.id===cuOpen);const file=$('#cuF').files[0];const it={k:Date.now().toString(36),lvl:+$('#cuL').value,q:$('#cuQq').value.trim(),a:$('#cuA').value.trim()};const uu=$('#cuU').value.trim();if(/^https:\/\//i.test(uu))it.u=uu.slice(0,400);if(file){if(file.size>60e6){alertMsg('الملف كبير، الحد 60 ميغا');return}const k='m'+it.k;await IDB.put(k,file);it.m=k;it.mt=file.type.split('/')[0]}c.q.push(it);saveCU();openCustom();const l=$('#cuL');if(l)l.value=it.lvl}
  else if(f.id==='cuT'){e.preventDefault();const items=$('#cuTa').value.split('\n').map(x=>x.trim()).filter(Boolean);if(items.length<3)return;CU.tops.push({k:Date.now().toString(36),t:$('#cuTt').value.trim(),a:items.slice(0,13).join('|')});saveCU();openCustom()}});
 function alertMsg(t){const m=$('#cuMsg');if(m)m.textContent=t}
 const toData=b=>new Promise(r=>{const fr=new FileReader();fr.onload=()=>r(fr.result);fr.onerror=()=>r(null);fr.readAsDataURL(b)});
 ACT.cuExp=async()=>{const out={v:1,cats:[],tops:CU.tops};for(const c of CU.cats){const q=[];for(const x of c.q){const y={...x};if(x.m){const b=await IDB.get(x.m);if(b)y.data=await toData(b)}q.push(y)}out.cats.push({...c,q})}const blob=new Blob([JSON.stringify(out)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='weekend-games-content.json';document.body.appendChild(a);a.click();a.remove();alertMsg('انحفظ الملف. إذا ما نزل، جرّب من متصفح ثاني.')};
-md.addEventListener('change',async e=>{if(e.target.id!=='cuImp')return;const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());for(const c of d.cats||[]){const nc={id:'u'+Date.now().toString(36)+rnd(99),n:String(c.n||'تصنيف').slice(0,24),ic:D.I[c.ic]?c.ic:'star',col:/^#[0-9a-f]{6}$/i.test(c.col)?c.col:'#0b464d',q:[]};for(const x of c.q||[]){const it={k:Date.now().toString(36)+rnd(999),lvl:Math.min(3,Math.max(1,+x.lvl||1)),q:String(x.q||'').slice(0,200),a:String(x.a||'').slice(0,80)};if(x.data&&/^data:(image|audio|video)\//.test(x.data)){const b=await(await fetch(x.data)).blob();const k='m'+it.k;await IDB.put(k,b);it.m=k;it.mt=b.type.split('/')[0]}nc.q.push(it)}CU.cats.push(nc)}for(const t of d.tops||[])if(t&&t.t&&t.a)CU.tops.push({k:Date.now().toString(36)+rnd(99),t:String(t.t).slice(0,80),a:String(t.a).split('|').slice(0,13).join('|')});saveCU();openCustom();alertMsg('تم الاستيراد')}catch(err){alertMsg('الملف غير صالح')}});
+md.addEventListener('change',async e=>{if(e.target.id!=='cuImp')return;const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());for(const c of d.cats||[]){const nc={id:'u'+Date.now().toString(36)+rnd(99),n:String(c.n||'تصنيف').slice(0,24),ic:D.I[c.ic]?c.ic:'star',col:/^#[0-9a-f]{6}$/i.test(c.col)?c.col:'#2b1055',q:[]};for(const x of c.q||[]){const it={k:Date.now().toString(36)+rnd(999),lvl:Math.min(3,Math.max(1,+x.lvl||1)),q:String(x.q||'').slice(0,200),a:String(x.a||'').slice(0,80)};if(/^https:\/\//i.test(x.u||''))it.u=String(x.u).slice(0,400);if(x.data&&/^data:(image|audio|video)\//.test(x.data)){const b=await(await fetch(x.data)).blob();const k='m'+it.k;await IDB.put(k,b);it.m=k;it.mt=b.type.split('/')[0]}nc.q.push(it)}CU.cats.push(nc)}for(const t of d.tops||[])if(t&&t.t&&t.a)CU.tops.push({k:Date.now().toString(36)+rnd(99),t:String(t.t).slice(0,80),a:String(t.a).split('|').slice(0,13).join('|')});saveCU();openCustom();alertMsg('تم الاستيراد')}catch(err){alertMsg('الملف غير صالح')}});
 
 /* ---------- الربط ---------- */
 document.addEventListener('click',e=>{const a=e.target.closest('[data-act]');if(a&&ACT[a.dataset.act]&&!a.disabled){ACT[a.dataset.act](a);return}
- const g=e.target.closest('[data-go]');if(g){const v=g.dataset.go;if(v==='home')view('home');else if(v==='players')openPlayers();else if(v==='settings')openSettings();else if(v==='room')openRoomModal();else if(v==='custom'){cuOpen=null;openCustom()}else if(v==='joinme')playerMain('','');else if(v==='rules'&&G.id)modal(`<h2>${GM[G.id].n}</h2>${rulesHtml(G.id)}`);return}
+ const g=e.target.closest('[data-go]');if(g){const v=g.dataset.go;if(v==='home')view('home');else if(v==='players')openPlayers();else if(v==='settings')openSettings();else if(v==='room')openRoomModal();else if(v==='menu')modal(`<h2>القائمة</h2><div class="mnu">${G.id?`<button data-go="rules">شرح ${GM[G.id].n}</button>`:''}<button data-act="undoM">تراجع عن آخر نقاط</button><button data-go="room">الباركود والجوالات</button><button data-go="players">الفرق والأسماء</button><button data-go="settings">الإعدادات</button><button data-go="home">الصفحة الرئيسية</button></div>`);else if(v==='custom'){cuOpen=null;openCustom()}else if(v==='joinme')playerMain('','');else if(v==='rules'&&G.id)modal(`<h2>${GM[G.id].n}</h2>${rulesHtml(G.id)}`);return}
  const p=e.target.closest('[data-play]');if(p)intro(p.dataset.play)});
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.cat[data-act]')){e.preventDefault();ACT.hjPick(e.target)}});
 
 /* ---------- وضع الجوال (اللاعب) ---------- */
-function playerMain(code,extra){view('player');const box=$('#player');const me=LS.get('me',{n:'',tm:''});let net=null,host=null,joined=false,lastKey='',mine=null,state='',pre=extra||'';
+function playerMain(code,extra){if(/^r[a-z0-9]+$/.test(extra||''))return remoteMain(code,extra.slice(1));view('player');const box=$('#player');const me=LS.get('me',{n:'',tm:''});let net=null,host=null,joined=false,lastKey='',mine=null,state='',pre=extra||'';
  const shell=h=>`<h1>ألعاب الويكند</h1><div class="who">${joined?`${esc(me.n)}${me.tm?' · '+esc(me.tm):''} · غرفة ${esc(code.toUpperCase())} <button data-pl="edit" style="min-height:30px;padding:0 10px;font-size:13px;background:#ffffff1a;color:#fff;border-color:#ffffff44">تعديل</button>`:(code?'غرفة '+esc(code.toUpperCase()):'')}</div>${state==='nohost'?'<p class="who" style="color:var(--sun)">ما لقينا الغرفة. تأكد من الرمز وإن شاشة المضيف مفتوحة. نحاول مرة ثانية...</p>':state==='retry'?'<p class="who" style="color:var(--sun)">انقطع الاتصال، نعيد الاتصال...</p>':state==='net'?'<p class="who" style="color:var(--sun)">مشكلة في الإنترنت. نحاول مرة ثانية...</p>':''}<div class="pc" id="pc">${h}</div>`;
  const color=()=>{const hp=host;let c='';if(hp&&Array.isArray(hp.tms)){const i=hp.tms.indexOf(me.tm);if(i>=0&&hp.cols)c=hp.cols[i]}box.style.setProperty('--pc',/^#[0-9a-f]{6}$/i.test(c)?c:'')};
  const send=v=>{if(!net||!host||!host.ask)return;mine={id:host.ask.id,v};net.presence({a:mine});beep(880,.08);try{navigator.vibrate&&navigator.vibrate(30)}catch(e){}render(true)};
@@ -1599,12 +2189,13 @@ function playerMain(code,extra){view('player');const box=$('#player');const me=L
   if(!a){box.innerHTML=shell(`<h2 style="font-size:26px">${esc(hp.g||'استعدوا')}</h2><p class="mut">تابعوا الشاشة الكبيرة، وأول ما يجي شي لك بيطلع هنا.</p>`);return}
   const sec=a.sec&&typeof a.sec==='object'?a.sec[me.n]:null;const allowed=!Array.isArray(a.who)||a.who.includes(me.n);const ans=mine&&mine.id===a.id?mine.v:undefined;let h='';
   if(sec)h+=`<p class="mut">${esc(a.secTitle||'لك أنت بس:')}</p><div class="sec">${esc(sec)}</div>`;
+  if(a.cw&&Array.isArray(a.cap)&&a.cap.includes(me.n)){const cl={A:(hp.cols||[])[0]||'#ff4f79',B:(hp.cols||[])[1]||'#2563eb',N:'#c9b98f',X:'#111'};const ck=String(a.ck||''),cr=String(a.cr||'');h+=`<p class="mut">أنت القائد. فريقك: <b style="color:${cl[me.n&&a.cap[0]===me.n?'A':'B']}">هذا اللون</b>. السودا = القاتلة.</p><div class="cng">${a.cw.map((w,i)=>`<button disabled style="background:${cl[ck[i]]||'#999'};color:${ck[i]==='N'?'#1d1033':'#fff'};opacity:${cr[i]==='1'?.3:1}">${esc(w)}</button>`).join('')}</div>`;keepMs();box.innerHTML=shell(h);return}
   if(a.q&&!(sec&&a.k==='show'))h+=`<h2 style="font-size:24px;margin:8px 0 14px">${esc(a.q)}</h2>`;
   if(!allowed&&!sec)h+='<p class="mut">مو دورك هالمرة، تابع الشاشة.</p>';
   else if(allowed){if(a.k==='buzz')h+=ans==='bz'?'<p class="sec" style="color:var(--ok)">ضغطت!</p>':`<button class="buzz" data-pl="bz">اضغط!</button>`;
    else if(a.k==='text')h+=`<form id="pf" class="row" style="margin:0"><input id="pv" placeholder="${esc(a.pl||'جوابك')}" ${a.num?'inputmode="numeric"':''} autocomplete="off" maxlength="90" value="${ans!==undefined?esc(ans):''}" style="flex:1"><button class="pri">إرسال</button></form>${ans!==undefined?'<p style="color:var(--ok);font-weight:700">انرسل ✓ تقدر تعدّل وترسل مرة ثانية</p>':''}`;
-   else if(a.k==='choice'||a.k==='vote'){const o=Array.isArray(a.o)?a.o:[];h+=`<div class="opts">${o.map((x,i)=>{const v=a.k==='vote'?String(x):i;if(a.k==='vote'&&String(x)===me.n)return'';return`<button class="${ans===v?'on':''}" data-pl="ch" data-i="${i}">${a.k==='choice'?`<b>${i+1}</b>`:''}${esc(x)}</button>`}).join('')}</div>${ans!==undefined?'<p style="color:var(--ok);font-weight:700">اخترت ✓</p>':''}`}}
-  box.innerHTML=shell(h||'<p class="mut">تابع الشاشة.</p>');const f=$('#pf');if(f)f.onsubmit=e=>{e.preventDefault();const v=$('#pv').value.trim();if(v)send(v.slice(0,90))}}
+   else if(a.k==='choice'||a.k==='vote'){const o=a.po&&Array.isArray(a.po[me.n])?a.po[me.n]:Array.isArray(a.o)?a.o:[];h+=`<div class="opts">${o.map((x,i)=>{const v=a.k==='vote'?String(x):i;if(a.k==='vote'&&String(x)===me.n)return'';return`<button class="${ans===v?'on':''}" data-pl="ch" data-i="${i}">${a.k==='choice'?`<b>${i+1}</b>`:''}${esc(x)}</button>`}).join('')}</div>${ans!==undefined?'<p style="color:var(--ok);font-weight:700">اخترت ✓</p>':''}`}}
+  keepMs();box.innerHTML=shell(h||'<p class="mut">تابع الشاشة.</p>')+(me.mission?`<details><summary>مهمتي السرية</summary><p style="font-size:18px">${esc(me.mission)}</p></details>`:'');const f=$('#pf');if(f)f.onsubmit=e=>{e.preventDefault();const v=$('#pv').value.trim();if(v)send(v.slice(0,90))}}
  box.onclick=e=>{const b=e.target.closest('[data-pl]');if(!b)return;const k=b.dataset.pl;
   if(k==='tm'){me.n=($('#pn')||{}).value||me.n;me.tm=b.dataset.v;render(true)}
   else if(k==='join'){const n=($('#pn').value||'').trim().slice(0,24);if(!n){$('#pn').focus();return}me.n=n;LS.set('me',me);joined=true;net.presence({p:1,n:me.n,tm:me.tm||null});render(true)}
@@ -1612,11 +2203,22 @@ function playerMain(code,extra){view('player');const box=$('#player');const me=L
   else if(k==='back'){history.replaceState(null,'',location.pathname);view('home')}
   else if(k==='bz')send('bz');
   else if(k==='ch'){const a=host.ask;send(a.k==='vote'?String(a.o[+b.dataset.i]):+b.dataset.i)}};
+ const keepMs=()=>{const a=host&&host.ask;if(a&&a.keep&&a.sec&&a.sec[me.n]){me.mission=String(a.sec[me.n]);LS.set('me',me)}};
  async function start(){render(true);try{net=await Net.join(code,h=>{host=h;render()},s=>{state=s==='ok'?'':s;lastKey='';render(true)})}catch(e){box.innerHTML=shell(`<h2 style="font-size:24px">ما قدرنا نتصل</h2><p>${IN_CLAUDE?'داخل Claude لازم تكون مسجل دخول ومدعو للصفحة. ':''}تأكد من الإنترنت وافتح الرابط مرة ثانية.</p>`);return}if(joined)net.presence({p:1,n:me.n,tm:me.tm||null});render(true)}
  if(code)start();else render(true)}
 
+/* ---------- جوال المقدم ---------- */
+function remoteMain(code,tok){view('player');const box=$('#player');let net=null,host=null,state='',seq=0,last='';
+ const draw=()=>{const rc=host&&host.rc;const key=JSON.stringify(rc)+state;if(key===last)return;last=key;
+  if(!host){box.innerHTML=`<h1>جوال المقدم</h1><div class="pc"><p>${state==='nohost'?'ما لقينا الغرفة، تأكد إن شاشة المضيف مفتوحة...':'جاري الاتصال بالشاشة...'}</p></div>`;return}
+  if(!rc){box.innerHTML=`<h1>جوال المقدم</h1><div class="pc"><p>متصل. ننتظر الشاشة...</p></div>`;return}
+  box.innerHTML=`<h1>جوال المقدم</h1><div class="who">غرفة ${esc(code.toUpperCase())}${rc.tm?' · ⏱ '+esc(rc.tm):''}</div><div class="pc"><div class="rinfo">${esc(rc.info)}</div>${rc.inp?`<form id="rf" class="row" style="margin:0"><input id="rv" placeholder="${esc(rc.inp)}" autocomplete="off" style="flex:1"><button class="pri">إرسال</button></form>`:''}<div class="rbtns">${(rc.ctl||[]).map((c,i)=>`<button data-ri="${i}" class="${['','pri','sun','ok'][c.c]||''}">${esc(c.t)}</button>`).join('')}</div></div>`;
+  const f=$('#rf');if(f)f.onsubmit=e=>{e.preventDefault();const v=$('#rv').value.trim();if(v){net.presence({cmd:{id:++seq+'-'+Date.now(),v}});$('#rv').value='';try{navigator.vibrate&&navigator.vibrate(20)}catch(e){}}}};
+ box.onclick=e=>{const b=e.target.closest('[data-ri]');if(!b||!host||!host.rc)return;const i=+b.dataset.ri;net.presence({cmd:{id:++seq+'-'+Date.now(),i,l:host.rc.ctl[i].t}});try{navigator.vibrate&&navigator.vibrate(20)}catch(e){}};
+ draw();(async()=>{try{net=await Net.join(code,h=>{host=h;draw()},s=>{state=s==='ok'?'':s;last='';draw()});net.presence({rc:1,tok})}catch(e){box.innerHTML='<h1>جوال المقدم</h1><div class="pc"><p>ما قدرنا نتصل. تأكد من الإنترنت وافتح الرابط مرة ثانية.</p></div>'}})()}
+
 /* ---------- البداية ---------- */
-const qs=new URLSearchParams(location.search);const jm=/^#join-([a-z0-9]{3,8})(?:-([tp]\d+))?$/.exec(location.hash);
+const qs=new URLSearchParams(location.search);const jm=/^#join-([a-z0-9]{3,8})(?:-([tpr][a-z0-9]+))?$/.exec(location.hash);
 if(qs.get('join'))playerMain(qs.get('join').toLowerCase().replace(/[^a-z0-9]/g,''),qs.get('k')||'');
 else if(jm)playerMain(jm[1],jm[2]||'');
 else if(qs.has('play'))playerMain('','');
